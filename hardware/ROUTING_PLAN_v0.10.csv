@@ -1,0 +1,20 @@
+Net,Endpoints,Routing priority,Status
+5V,U1.4 U1.31 U1.32 J1.A4 J1.A9 J1.B4 J1.B9 J2.1 J3.2 R5.2 R6.2 C2.1 C3.1 C4.1 C5.1 D1.5,Power/return,Unrouted; verify footprints
+CC1,J1.A5 R1.1,Signal,Unrouted; verify footprints
+CC2,J1.B5 R2.1,Signal,Unrouted; verify footprints
+GND,U1.3 U1.28 J1.A1 J1.A12 J1.B1 J1.B12 J1.S1 J2.7 J3.6 R1.2 R2.2 C1.2 C2.2 C3.2 C4.2 C5.2 C6.2 C7.2 SW1.2 SW2.2 D1.2,Power/return,Unrouted; verify footprints
+HWB,U1.13 R6.1 SW2.1,Signal,Unrouted; verify footprints
+MCU_DM,U1.30 R4.2,USB pair,Unrouted; verify footprints
+MCU_DP,U1.29 R3.2,USB pair,Unrouted; verify footprints
+MISO,U1.17 J3.1,Signal,Unrouted; verify footprints
+MOSI,U1.16 J3.4,Signal,Unrouted; verify footprints
+RESET,U1.24 J3.5 R5.1 SW1.1,Signal,Unrouted; verify footprints
+SCK,U1.15 J3.3,Signal,Unrouted; verify footprints
+SNES_CLK,U1.6 J2.2,Signal,Unrouted; verify footprints
+SNES_DATA,U1.8 J2.4,Signal,Unrouted; verify footprints
+SNES_LATCH,U1.7 J2.3,Signal,Unrouted; verify footprints
+UCAP,U1.27 C1.1,Power/return,Unrouted; verify footprints
+USB_DM,J1.A7 J1.B7 R4.1 D1.3 D1.4,USB pair,Unrouted; verify footprints
+USB_DP,J1.A6 J1.B6 R3.1 D1.1 D1.6,USB pair,Unrouted; verify footprints
+XTAL1,U1.1 C6.1 Y1.1,Clock,Unrouted; verify footprints
+XTAL2,U1.2 C7.1 Y1.2,Clock,Unrouted; verify footprints

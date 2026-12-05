@@ -1,0 +1,21 @@
+Reference,Value,Notes
+U1,ATmega16U2-AU,TQFP-32
+J1,USB-C_USB2,Footprint and shield pads TBD
+J2,SNES_SOCKET_TBD,Provisional numbering verify physical socket
+J3,AVR_ISP,Standard AVR 2x3
+R1,5.1k,
+R2,5.1k,
+R3,22R,
+R4,22R,
+R5,10k,
+R6,10k,
+C1,1uF,
+C2,100nF,
+C3,100nF,
+C4,100nF,
+C5,4.7uF,
+C6,18pF_TBD,
+C7,18pF_TBD,
+Y1,16MHz,Load capacitors depend on selected crystal
+SW1,RESET,
+SW2,BOOT,

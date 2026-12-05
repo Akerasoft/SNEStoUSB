@@ -1,0 +1,78 @@
+ERC report (2026-12-04T22:34:00, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(88.90 mm, 88.90 mm): Symbol U1 [SNEStoUSB_U1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(88.90 mm, 172.72 mm): Symbol C1 [SNEStoUSB_C1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(88.90 mm, 195.58 mm): Symbol C5 [SNEStoUSB_C5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(88.90 mm, 228.60 mm): Symbol SW1 [SNEStoUSB_SW1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(165.10 mm, 66.04 mm): Symbol J1 [SNEStoUSB_J1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(165.10 mm, 111.76 mm): Symbol R1 [SNEStoUSB_R1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(165.10 mm, 134.62 mm): Symbol R4 [SNEStoUSB_R4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(165.10 mm, 172.72 mm): Symbol C2 [SNEStoUSB_C2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(165.10 mm, 195.58 mm): Symbol C6 [SNEStoUSB_C6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(165.10 mm, 228.60 mm): Symbol SW2 [SNEStoUSB_SW2]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Nintendo'
+    ; warning
+    @(241.30 mm, 58.42 mm): Symbol J2 [SNES_Controller_Socket]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Nintendo'
+    ; warning
+    @(241.30 mm, 58.42 mm): Symbol J2 [SNES_Controller_Socket]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(241.30 mm, 111.76 mm): Symbol R2 [SNEStoUSB_R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(241.30 mm, 134.62 mm): Symbol R5 [SNEStoUSB_R5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(241.30 mm, 172.72 mm): Symbol C3 [SNEStoUSB_C3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(241.30 mm, 195.58 mm): Symbol C7 [SNEStoUSB_C7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(241.30 mm, 228.60 mm): Symbol D1 [SNEStoUSB_D1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(317.50 mm, 58.42 mm): Symbol J3 [SNEStoUSB_J3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(317.50 mm, 111.76 mm): Symbol R3 [SNEStoUSB_R3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(317.50 mm, 134.62 mm): Symbol R6 [SNEStoUSB_R6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(317.50 mm, 172.72 mm): Symbol C4 [SNEStoUSB_C4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Draft'
+    ; warning
+    @(317.50 mm, 195.58 mm): Symbol Y1 [SNEStoUSB_Y1]
+
+ ** ERC messages: 22  Errors 0  Warnings 22
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

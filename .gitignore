@@ -1,0 +1,4 @@
+firmware/src/*.o
+firmware/build/*
+*.kicad_prl
+*.kicad_lck

@@ -1,0 +1,4 @@
+"Check","Status","Detail"
+"Schematic ERC","FAIL","The term 'kicad-cli' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again."
+"PCB DRC","FAIL","The term 'kicad-cli' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again."
+"Firmware build","FAIL","Missing tool on PATH: avr-gcc"

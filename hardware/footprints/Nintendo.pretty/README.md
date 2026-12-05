@@ -1,0 +1,1 @@
+Download the original footprint from https://raw.githubusercontent.com/pdaehne/SNES-Userport-Adapter/main/Nintendo.pretty/SNES_Controller_Socket.kicad_mod and save as SNES_Controller_Socket.kicad_mod. Check upstream license and pin the revision before redistribution. Assign Nintendo:SNES_Controller_Socket to J2 after symbol and physical pin verification.

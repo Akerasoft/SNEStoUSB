@@ -1,0 +1,4 @@
+"Check","Status","Detail"
+"Schematic ERC","FAIL","kicad-cli exit code 5"
+"PCB DRC","FAIL","kicad-cli exit code 5"
+"Firmware build","FAIL","make failed with exit code 2"
