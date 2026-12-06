@@ -1,0 +1,59 @@
+{
+  "source_and_filled_hash_matches": {
+    "source_board_sha256": "c194190e4b4adf59b91c30b818014cc033d38984888d4d062ecee0be2f8dee4d",
+    "source_project_sha256": "88d27fd131c31007295df28f6699dc208ea35833e637f0591f6add553646e599",
+    "source_rules_sha256": "1d6940ccf8d3d457ebc8b39b0036ca63f70568085e07fa46f6f9ae46e05ce1d7",
+    "filled_board_sha256": "8c3c8c2ff751ad229c2dfcdbcb376575eaa5c94f4d1ee813c391ba259a946efc"
+  },
+  "standard_validation": [
+    {
+      "Check": "Schematic ERC",
+      "Status": "PASS",
+      "Detail": "Command completed"
+    },
+    {
+      "Check": "PCB DRC",
+      "Status": "PASS",
+      "Detail": "Command completed"
+    },
+    {
+      "Check": "Firmware build",
+      "Status": "PASS",
+      "Detail": "Command completed"
+    },
+    {
+      "Check": "Compiler/linker warnings",
+      "Status": "PASS",
+      "Detail": "Count: 0; build must pass"
+    },
+    {
+      "Check": "Compiler/linker errors",
+      "Status": "PASS",
+      "Detail": "Count: 0; build must pass"
+    }
+  ],
+  "both_DRC_reports_zero": true,
+  "ERC_zero": true,
+  "audit_exact_json_matches": 3,
+  "flash_bytes": 4304,
+  "static_SRAM_bytes": 50,
+  "evidence_sha256": {
+    "filled-drc(7).rpt": "419ed35d74d3d0f91d298c53c849f7783fc0b7b90edd7bcd8816aa85ea18eef4",
+    "SNEStoUSB_PCB.step": "debe65f4bcbca02ee9cd2e2a3d4a674129b8358a18415f7438baa45b235fbc54",
+    "erc(20261205-213327).rpt": "5aaca819576a4619230ae7defcd3642a529e582808b04e96461a070fc64f7bf9",
+    "firmware-build(20261205-213328).log": "860bd445f49b286f637c421bfa81e5ec93c167b727a03ec10dc19c329281e33c",
+    "ground-capture(6).json": "281e4aa50d21d634557b3e1a5044459da1fb937ee6579cc91542c1caa3247687",
+    "drc(20261205-213328).rpt": "88272b7e4460dec620872146daff973e0d31f8e7d1c3060ac42e307e465699d5",
+    "ground-fill-audit(8).json": "59e46115a6e5a1a03cca698c42e9cc74d38c079a1542eb2e405628a0bebd6f2c",
+    "oscillator-ground-audit(6).json": "cc2c3134de9ceaab7b8f6131df570b67d788528d936c1ef5ec468d7c4bdfd924",
+    "combined-power-audit(2).json": "70c2eda1d8af1e17b4606aa27fb54f7b85262146754cae5f4184c8e6b84d6110",
+    "SNEStoUSB(20261205-213352).kicad_pcb": "8c3c8c2ff751ad229c2dfcdbcb376575eaa5c94f4d1ee813c391ba259a946efc",
+    "summary(20261205-213327).csv": "6f373322ae3a3dd42acb349d25d93ee5354270a07add7d25897a74d06f9124bc"
+  },
+  "duplicate_STEP_uploads": [
+    "SNEStoUSB_PCB(1).step",
+    "SNEStoUSB_PCB(2).step"
+  ],
+  "canonical_STEP": "SNEStoUSB_PCB.step",
+  "note": "STEP uploads identical byte-for-byte; one canonical copy retained. Capture manifest verifies board/project/rules, not STEP origin or standard reports."
+}

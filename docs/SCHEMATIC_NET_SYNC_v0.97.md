@@ -1,0 +1,7 @@
+# v0.97 schematic-to-PCB net synchronization
+
+The v0.96 Windows report has 0 physical DRC violations, 0 unconnected pads, 107 net_conflict footprint warnings, and clean ERC. All 89 named-pad conflicts differ only by a root-sheet slash; 18 unused pins need their exact individually named unconnected nets. The report is archived under validation/v0.96/windows.
+
+Use design-candidates/combined-v0.97, not active hardware. All 20 original routed net IDs preserved; 18 new isolated nets assigned to exactly the report-specified unused pads. Both zone names and both ground-specific rule conditions now use /GND. No other board record changed after stripping net metadata. Audit tools canonicalize only known root-net aliases and reject ambiguous collisions. Existing rule severities, physical geometry, schematic, libraries, firmware, and BOM unchanged. Prior filled-board audit compatibility and synthetic alias-only saved-fill fixture pass; synthetic data is not a newly generated fill.
+
+Run validate-combined-pcb.ps1 on Windows and upload combined-erc.rpt, combined-filled-drc.rpt, combined-pcb-capture.json, SNEStoUSB.kicad_pcb, ground-fill-audit.json, oscillator-ground-audit.json, combined-power-audit.json. Require zero ERC/DRC/parity/unconnected/footprint violations and unchanged USB coverage. Active v0.89 rollback stays unchanged until real validation. No physical test or fabrication approval.

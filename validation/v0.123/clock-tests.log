@@ -1,0 +1,11 @@
+test_lufa_pll_source (test_clock_candidate_v114.ClockCandidateTests.test_lufa_pll_source) ... ok
+test_main_only_clock_difference (test_clock_candidate_v114.ClockCandidateTests.test_main_only_clock_difference) ... ok
+test_makefile_only_clock_difference (test_clock_candidate_v114.ClockCandidateTests.test_makefile_only_clock_difference) ... ok
+test_manifest (test_clock_candidate_v114.ClockCandidateTests.test_manifest) ... ok
+test_materialization (test_clock_candidate_v114.ClockCandidateTests.test_materialization) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.382s
+
+OK
+Clock-only experimental workspace: /tmp/tmpr2qhzy50/candidate

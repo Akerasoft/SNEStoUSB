@@ -1,0 +1,50 @@
+{
+  "nets": {
+    "MCU_DM": {
+      "front_mm": 11.417904953268755,
+      "back_mm": 0.0,
+      "signal_vias": 0
+    },
+    "MCU_DP": {
+      "front_mm": 10.856970838883548,
+      "back_mm": 0.0,
+      "signal_vias": 0
+    },
+    "USB_DM": {
+      "front_mm": 10.8564363032428,
+      "back_mm": 10.596410983190122,
+      "signal_vias": 2
+    },
+    "USB_DP": {
+      "front_mm": 25.23448669470382,
+      "back_mm": 1.595305613354374,
+      "signal_vias": 0
+    }
+  },
+  "paths": {
+    "D+": {
+      "connector_A_to_ESD_in_mm": 5.004222754732373,
+      "connector_B_to_A_mm": 1.595305613354374,
+      "ESD_pad_bridge_mm": 2.2750000000000057,
+      "ESD_out_to_resistor_mm": 17.955263939971438,
+      "resistor_to_MCU_mm": 10.856970838883548,
+      "A_path_mm": 36.091457533587366,
+      "B_path_mm": 37.68676314694174
+    },
+    "D-": {
+      "connector_A_to_ESD_in_mm": 4.786129046526015,
+      "connector_B_to_A_mm": 1.595305613354374,
+      "ESD_pad_bridge_mm": 2.2750000000000057,
+      "ESD_out_to_resistor_mm": 12.796412626552527,
+      "resistor_to_MCU_mm": 11.417904953268755,
+      "A_path_mm": 31.275446626347303,
+      "B_path_mm": 32.87075223970168
+    }
+  },
+  "mismatch_mm": {
+    "resistor_to_MCU_mm": 0.5609341143852067,
+    "A_path_mm": 4.816010907240063,
+    "B_path_mm": 4.816010907240063
+  },
+  "total_signal_vias": 2
+}

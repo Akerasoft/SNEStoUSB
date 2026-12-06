@@ -1,0 +1,77 @@
+{
+  "FCStd_sha256": "28dac60ccad605cb61675574bfac943b2470547829b499d75423542d5490f368",
+  "screenshot_sha256": "4369947697f6aa5b934bce0d19df5dda0d9ba0d52aafbb7a5581422ecf8f8e7a",
+  "archive_integrity": "PASS",
+  "solid_counts": {
+    "Base": 1,
+    "Lid": 1,
+    "PCB_reference": 109,
+    "SNES_connector_envelope": 1
+  },
+  "all_shapes_valid": true,
+  "comparison": {
+    "Base": {
+      "source_volume_mm3": 17251.615425642638,
+      "packaged_volume_mm3": 17251.615425642736,
+      "source_bounds_mm": [
+        0.0,
+        65.0,
+        0.0,
+        60.0,
+        0.0,
+        23.0
+      ],
+      "packaged_bounds_mm": [
+        0.0,
+        65.0,
+        0.0,
+        60.0,
+        0.0,
+        23.0
+      ],
+      "symmetric_difference_mm3": 0.0
+    },
+    "Lid": {
+      "source_volume_mm3": 7725.56114588565,
+      "packaged_volume_mm3": 7725.561145885664,
+      "source_bounds_mm": [
+        -1e-07,
+        65.0000001,
+        -1e-07,
+        60.0000001,
+        23.0,
+        25.0000001
+      ],
+      "packaged_bounds_mm": [
+        -1e-07,
+        65.0000001,
+        -1e-07,
+        60.0000001,
+        23.0,
+        25.0000001
+      ],
+      "symmetric_difference_mm3": 0.0
+    },
+    "PCB_reference": {
+      "source_volume_mm3": 9428.310474310872,
+      "packaged_volume_mm3": 9428.310474310863,
+      "source_bounds_mm": [
+        -0.01000000000000651,
+        62.5,
+        2.5,
+        60.0,
+        4.6,
+        21.6
+      ],
+      "packaged_bounds_mm": [
+        -0.01000000000000651,
+        62.5,
+        2.5,
+        60.0,
+        4.6,
+        21.6
+      ]
+    }
+  },
+  "visual": "Owner screenshot confirms close-fitting curved opening; native FCStd is user-generated. Physical fit not verified."
+}

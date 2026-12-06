@@ -1,0 +1,45 @@
+{
+  "status": "PROVISIONAL_MECHANICAL_SCREEN",
+  "source_STEP_sha256": "91f3f09510d04d66377daa3a147f9ac67a72753a30a73f6ba50c6f01391ff5b0",
+  "source_STEP_solids": 109,
+  "J2_move_mm": [
+    0,
+    4.5,
+    0
+  ],
+  "front_outer_wall_y_mm": 60,
+  "J2_face_y_mm": 60.00000000000002,
+  "J2_face_setback_mm": -2.1316282072803006e-14,
+  "PCB_front_edge_y_mm": 57.5,
+  "connector_overhang_mm": 2.5000000000000213,
+  "J2_lid_vertical_clearance_mm": 1.3999999999999986,
+  "J2_floor_vertical_clearance_mm": 2.5999999999999996,
+  "J2_bbox_mm": [
+    12.0,
+    56.0,
+    45.6,
+    60.00000000000002,
+    4.6,
+    21.6
+  ],
+  "checks": {
+    "base_intersections_mm3": {},
+    "lid_intersections_mm3": {},
+    "J2_vs_board_intersections_mm3": {},
+    "J2_other_components_mm3": {},
+    "H1_head_hits_mm3": {},
+    "H1_driver_hits_mm3": {},
+    "H2_head_hits_mm3": {},
+    "H2_driver_hits_mm3": {},
+    "H3_head_hits_mm3": {},
+    "H3_driver_hits_mm3": {},
+    "H4_head_hits_mm3": {},
+    "H4_driver_hits_mm3": {}
+  },
+  "PCB_substrate_bores_relocated": 7,
+  "base_lid_unchanged": true,
+  "limitations": [
+    "Derived from v0.107 KiCad STEP export with J2 and seven substrate bores translated; not a new KiCad export.",
+    "Nominal CAD only; actual connector/plug, tolerances, screw hardware and FreeCAD macro execution unverified."
+  ]
+}

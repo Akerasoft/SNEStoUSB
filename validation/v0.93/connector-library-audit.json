@@ -1,0 +1,159 @@
+{
+  "status": "STATIC_ONLY",
+  "source_sha256": {
+    "SNES_CONN.kicad_mod": "2641ec21d1c660e951c4d31ce4a2bc841da22ec002ca635bd3f19dfed0cb5489",
+    "New_Library.kicad_sym": "79165379b3d2bf1c60badcc8d56594a6a32495d7e5b7dea6307f725e8c5932b6"
+  },
+  "number_only_sha256": "d48e110512f4b46eafe60ab2b186224e8dba7e4e3bdc4294c45c66de5c32cbc8",
+  "candidate_footprint_sha256": "92dc7f6ebc80c0fd72bc86b3bfdd152ba01df7d6a33c603d493366b3674079ef",
+  "candidate_schematic_sha256": "9a19141472ab92f15ba00155886101f329282fabe90dea9dc90cab8868583ac6",
+  "active_board_sha256": "d882c3f8420c1f3444d2bb98e8639b995628456c06535e13858559b1a1609c22",
+  "pad_mapping": [
+    {
+      "pin": 1,
+      "original_fiverr_pad": 7,
+      "corrected_local_mm": [
+        26.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        116.75,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        116.75,
+        139.0
+      ],
+      "unrotated_center_error_mm": 26.5,
+      "active_net": "5V",
+      "project_symbol_name": "VCC"
+    },
+    {
+      "pin": 2,
+      "original_fiverr_pad": 6,
+      "corrected_local_mm": [
+        22.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        120.75,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        120.75,
+        139.0
+      ],
+      "unrotated_center_error_mm": 18.5,
+      "active_net": "SNES_CLK",
+      "project_symbol_name": "Clock"
+    },
+    {
+      "pin": 3,
+      "original_fiverr_pad": 5,
+      "corrected_local_mm": [
+        18.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        124.75,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        124.75,
+        139.0
+      ],
+      "unrotated_center_error_mm": 10.5,
+      "active_net": "SNES_LATCH",
+      "project_symbol_name": "Latch"
+    },
+    {
+      "pin": 4,
+      "original_fiverr_pad": 4,
+      "corrected_local_mm": [
+        14.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        128.75,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        128.75,
+        139.0
+      ],
+      "unrotated_center_error_mm": 2.5,
+      "active_net": "SNES_DATA",
+      "project_symbol_name": "Data"
+    },
+    {
+      "pin": 5,
+      "original_fiverr_pad": 3,
+      "corrected_local_mm": [
+        8.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        135.25,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        135.25,
+        139.0
+      ],
+      "unrotated_center_error_mm": 10.5,
+      "active_net": "NC",
+      "project_symbol_name": "NC"
+    },
+    {
+      "pin": 6,
+      "original_fiverr_pad": 2,
+      "corrected_local_mm": [
+        4.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        139.25,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        139.25,
+        139.0
+      ],
+      "unrotated_center_error_mm": 18.5,
+      "active_net": "NC",
+      "project_symbol_name": "NC"
+    },
+    {
+      "pin": 7,
+      "original_fiverr_pad": 1,
+      "corrected_local_mm": [
+        0.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        143.25,
+        139.0
+      ],
+      "rotated_absolute_mm": [
+        143.25,
+        139.0
+      ],
+      "unrotated_center_error_mm": 26.5,
+      "active_net": "GND",
+      "project_symbol_name": "GND"
+    }
+  ],
+  "rotated_anchor_mm": [
+    143.25,
+    139.0
+  ],
+  "rotation_deg": 180,
+  "pad_diameter_mm": 2.3,
+  "drill_mm": 1.3,
+  "annular_ring_mm": 0.5,
+  "body_direction_warning": "180 degree F.Cu rotation puts supplied +Y outline toward board interior, unlike current J2. Do not integrate before mechanical and continuity check.",
+  "limitations": [
+    "No actual connector measurement, physical pin confirmation, license clearance, KiCad ERC or DRC.",
+    "Provisional courtyard is derived from supplied silkscreen and pad bounds, not measured body."
+  ]
+}

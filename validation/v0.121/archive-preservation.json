@@ -1,0 +1,26 @@
+{
+  "baseline": "SNEStoUSB_v0.120_hid_build_verified.zip",
+  "baseline_entries": 2319,
+  "modified_prior_entries": [
+    "SNEStoUSB/requirements.md"
+  ],
+  "new_entries": [
+    "SNEStoUSB/design-candidates/integrated-v0.121/HIDClassDevice.c",
+    "SNEStoUSB/design-candidates/integrated-v0.121/Makefile",
+    "SNEStoUSB/design-candidates/integrated-v0.121/baseline-sha256.json",
+    "SNEStoUSB/design-candidates/integrated-v0.121/main.c",
+    "SNEStoUSB/docs/INTEGRATED_CLOCK_HID_CANDIDATE_v0.121.md",
+    "SNEStoUSB/tools/prepare_integrated_candidate_v121.py",
+    "SNEStoUSB/tools/test_integrated_candidate_v121.py",
+    "SNEStoUSB/tools/test_integrated_hid_v121.py",
+    "SNEStoUSB/validation/v0.121/bench-readiness.csv",
+    "SNEStoUSB/validation/v0.121/candidate-sha256.json",
+    "SNEStoUSB/validation/v0.121/clock-regression.log",
+    "SNEStoUSB/validation/v0.121/gamepad.log",
+    "SNEStoUSB/validation/v0.121/host-mock.log",
+    "SNEStoUSB/validation/v0.121/integration-tests.log",
+    "SNEStoUSB/validation/v0.121/make-dry-run.txt",
+    "SNEStoUSB/validation/v0.121/preparation.log",
+    "SNEStoUSB/validation/v0.121/archive-preservation.json"
+  ]
+}

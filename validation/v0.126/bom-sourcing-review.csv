@@ -1,0 +1,23 @@
+Reference,Quantity per board,Existing value,Existing footprint,Candidate MPN or reference (not approved),Required verification,Supplier quote / lot / date,Approved MPN,Status
+U1,1,ATmega16U2-AU,Package_QFP:TQFP-32_7x7mm_P0.8mm,ATmega16U2-AU,TQFP-32,,,OPEN
+J1,1,GCT USB4085-GF-A,SNEStoUSB_USB:USB_C_Receptacle_GCT_USB4085_PCBWay,USB4085-GF-A,USB 2.0 through-hole receptacle; provisional placement,,,OPEN
+J2,1,SNES_AE_2251832647647315,Akerasoft_SNES:SNES_CONN,SNES_AE_2251832647647315 (seller reference only),Fiverr-derived mirrored F.Cu candidate; 2.3 mm circular pads; 1.3 mm plated drills; verify physical part,,,OPEN
+J3,1,AVR_ISP,SNEStoUSB_Local:ISP_2x3_2.54mm,,Standard AVR 2x3,,,OPEN
+R1,1,5.1k,SNEStoUSB_Local:R_0603,,"1%, 0603, >=0.1 W",,,OPEN
+R2,1,5.1k,SNEStoUSB_Local:R_0603,,"1%, 0603, >=0.1 W",,,OPEN
+R3,1,22R,SNEStoUSB_Local:R_0603,,"1%, 0603, >=0.1 W",,,OPEN
+R4,1,22R,SNEStoUSB_Local:R_0603,,"1%, 0603, >=0.1 W",,,OPEN
+R5,1,10k,SNEStoUSB_Local:R_0603,,"1%, 0603, >=0.1 W",,,OPEN
+R6,1,10k,SNEStoUSB_Local:R_0603,,"1%, 0603, >=0.1 W",,,OPEN
+C1,1,1uF,SNEStoUSB_Local:C_0603,,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN
+C2,1,100nF,SNEStoUSB_Local:C_0603,,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN
+C3,1,100nF,SNEStoUSB_Local:C_0603,,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN
+C4,1,100nF,SNEStoUSB_Local:C_0603,,"0603, >=10 V; X7R; verify effective capacitance; AVCC_FILTERED, 100 nF",,,OPEN
+C5,1,4.7uF,SNEStoUSB_Local:C_0603,,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN
+C6,1,18pF_TBD,SNEStoUSB_Local:C_0603,,C0G/NP0; value pending crystal CL; resolve actual C0G load value and startup,,,OPEN
+C7,1,18pF_TBD,SNEStoUSB_Local:C_0603,,C0G/NP0; value pending crystal CL; resolve actual C0G load value and startup,,,OPEN
+Y1,1,Abracon ABM3B-16.000MHZ-12-B3Y-T,SNEStoUSB_Local:Crystal_Abracon_ABM3B_5032,ABM3B-16.000MHZ-12-B3Y-T,16 MHz fundamental; 12 pF CL; 50 ohm ESR; Rev U recommended land pattern,,,OPEN
+SW1,1,Omron B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,B3U-1000P,Candidate; exact datasheet and mechanical compatibility pending,,,OPEN
+SW2,1,Omron B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,B3U-1000P,Candidate; exact datasheet and mechanical compatibility pending,,,OPEN
+D1,1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,USBLC6-2SC6,ST two-line ESD array; verify pinout and land pattern,,,OPEN
+FB1,1,BLM18PG221SN1D,SNEStoUSB_Local:R_0603,BLM18PG221SN1D,220 ohm at 100 MHz; 0603; filter candidate,,,OPEN

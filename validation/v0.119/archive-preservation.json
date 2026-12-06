@@ -1,0 +1,23 @@
+{
+  "baseline": "SNEStoUSB_v0.118_stack_interrupt_review.zip",
+  "existing_file_count": 2294,
+  "changed_existing": [
+    "SNEStoUSB/requirements.md"
+  ],
+  "missing_existing": [],
+  "new_files_before_this_manifest": [
+    "SNEStoUSB/design-candidates/hid-v0.119/HIDClassDevice.c",
+    "SNEStoUSB/design-candidates/hid-v0.119/baseline-sha256.json",
+    "SNEStoUSB/design-candidates/hid-v0.119/main.c",
+    "SNEStoUSB/docs/HID_HARDENING_CANDIDATE_v0.119.md",
+    "SNEStoUSB/tools/hid-v119-host/HIDClassDevice.h",
+    "SNEStoUSB/tools/hid-v119-host/test.c",
+    "SNEStoUSB/tools/prepare_hid_candidate_v119.py",
+    "SNEStoUSB/tools/test_hid_candidate_v119.py",
+    "SNEStoUSB/validation/v0.119/compiler.txt",
+    "SNEStoUSB/validation/v0.119/gamepad.log",
+    "SNEStoUSB/validation/v0.119/hid-hardening-test-plan.csv",
+    "SNEStoUSB/validation/v0.119/host-mock.log",
+    "SNEStoUSB/validation/v0.119/preparation.log"
+  ]
+}

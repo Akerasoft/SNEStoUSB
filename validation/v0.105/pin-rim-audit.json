@@ -1,0 +1,96 @@
+{
+  "status": "PROVISIONAL_CAD_CHECKS_PASS",
+  "rim_material": "molded plastic",
+  "rim_od_mm": 2.8,
+  "rim_id_mm": 1.8,
+  "rim_projection_mm": 1.5,
+  "rim_wall_mm": 0.5,
+  "pin_diameter_mm": 1.0,
+  "pin_projection_beyond_rim_mm": 1.0,
+  "pin_tip_recess_mm": 0.8,
+  "contacts": [
+    {
+      "pin": 1,
+      "x_mm": 0,
+      "rim_volume_mm3": 5.41924732744239,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    },
+    {
+      "pin": 2,
+      "x_mm": 4,
+      "rim_volume_mm3": 5.41924732744239,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    },
+    {
+      "pin": 3,
+      "x_mm": 8,
+      "rim_volume_mm3": 5.41924732744239,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    },
+    {
+      "pin": 4,
+      "x_mm": 12,
+      "rim_volume_mm3": 5.41924732744239,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    },
+    {
+      "pin": 5,
+      "x_mm": 18.5,
+      "rim_volume_mm3": 5.41924732744239,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    },
+    {
+      "pin": 6,
+      "x_mm": 22.5,
+      "rim_volume_mm3": 5.419247327442392,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    },
+    {
+      "pin": 7,
+      "x_mm": 26.5,
+      "rim_volume_mm3": 5.419247327442392,
+      "rim_complete": true,
+      "bore_clear_of_plastic": true,
+      "solid_pin_preserved": true,
+      "terminal_aligned": true
+    }
+  ],
+  "unchanged_metal_solids": 14,
+  "valid_step_solids": 15,
+  "bounds_mm": [
+    -7.25,
+    34.75,
+    -14.0,
+    0.4,
+    -3.0,
+    14.0
+  ],
+  "connector_enclosure_intersections_mm3": {
+    "base": 0.0,
+    "lid": 0.0
+  },
+  "step_sha256": "eff6fb717589cfc23d0e091268dfab0ae055bb4d88f874c4d3ec45fc0731e7d7",
+  "limitations": [
+    "Rim dimensions provisional, no physical measurement.",
+    "No physical plug engagement or fresh KiCad rendering verified.",
+    "Enclosure check limited to connector, base and lid."
+  ]
+}

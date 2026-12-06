@@ -1,0 +1,1 @@
+PASS: 262929 host-mock scenarios; fixed-size driver compiled with -Werror -Wvla

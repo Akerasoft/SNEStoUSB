@@ -1,0 +1,120 @@
+{
+  "status": "SCREEN_ONLY",
+  "board_sha256": "5958e4d6ab44a84f92b8bb3ed691ceb2985938b2a660a4388255cff8294e37ad",
+  "power_pad_nets": {
+    "U1.4": "5V",
+    "U1.31": "5V",
+    "U1.32": "5V",
+    "U1.27": "UCAP",
+    "U1.3": "GND",
+    "U1.28": "GND",
+    "J3.2": "5V",
+    "J2.1": "5V",
+    "D1.5": "5V",
+    "R1.1": "CC1",
+    "R2.1": "CC2",
+    "R1.2": "GND",
+    "R2.2": "GND",
+    "C1.1": "UCAP",
+    "C1.2": "GND",
+    "C2.1": "5V",
+    "C2.2": "GND",
+    "C3.1": "5V",
+    "C3.2": "GND",
+    "C4.1": "5V",
+    "C4.2": "GND",
+    "C5.1": "5V",
+    "C5.2": "GND"
+  },
+  "component_values": {
+    "C1": "1uF",
+    "C2": "100nF",
+    "C3": "100nF",
+    "C4": "100nF",
+    "C5": "4.7uF",
+    "R1": "5.1k",
+    "R2": "5.1k"
+  },
+  "VBUS_paths": {
+    "U1.4": {
+      "planar_mm": 19.482832879001407,
+      "trace_ohms_20C": 0.03838674729531248,
+      "drop_mV_at_100mA": 3.838674729531248
+    },
+    "U1.31": {
+      "planar_mm": 25.683155257745735,
+      "trace_ohms_20C": 0.05060315390211845,
+      "drop_mV_at_100mA": 5.060315390211844
+    },
+    "U1.32": {
+      "planar_mm": 24.883155257745738,
+      "trace_ohms_20C": 0.049026925330689884,
+      "drop_mV_at_100mA": 4.902692533068988
+    },
+    "C2.1": {
+      "planar_mm": 29.92183503451586,
+      "trace_ohms_20C": 0.05895456411372038,
+      "drop_mV_at_100mA": 5.895456411372038
+    },
+    "C3.1": {
+      "planar_mm": 25.945351699348677,
+      "trace_ohms_20C": 0.05111975580534527,
+      "drop_mV_at_100mA": 5.111975580534527
+    },
+    "C4.1": {
+      "planar_mm": 26.42957248799119,
+      "trace_ohms_20C": 0.05207380910776778,
+      "drop_mV_at_100mA": 5.207380910776778
+    },
+    "C5.1": {
+      "planar_mm": 13.187508337349085,
+      "trace_ohms_20C": 0.02598315928410265,
+      "drop_mV_at_100mA": 2.598315928410265
+    },
+    "D1.5": {
+      "planar_mm": 10.762167766752224,
+      "trace_ohms_20C": 0.021204545405578097,
+      "drop_mV_at_100mA": 2.1204545405578097
+    },
+    "J2.1": {
+      "planar_mm": 40.961676149759306,
+      "trace_ohms_20C": 0.08070620535106861,
+      "drop_mV_at_100mA": 8.07062053510686
+    },
+    "J3.2": {
+      "planar_mm": 60.83235745911959,
+      "trace_ohms_20C": 0.11985712486802533,
+      "drop_mV_at_100mA": 11.985712486802532
+    }
+  },
+  "decoupling_supply_paths": {
+    "U1.27->C1.1": {
+      "planar_mm": 3.8375000000000057,
+      "trace_ohms_20C": 0.007560971428571439,
+      "drop_mV_at_100mA": 0.7560971428571439
+    },
+    "U1.4->C3.1": {
+      "planar_mm": 6.462518820347268,
+      "trace_ohms_20C": 0.012733008510032787,
+      "drop_mV_at_100mA": 1.2733008510032788
+    },
+    "U1.31->C2.1": {
+      "planar_mm": 4.238679776770125,
+      "trace_ohms_20C": 0.008351410211601937,
+      "drop_mV_at_100mA": 0.8351410211601937
+    },
+    "U1.32->C4.1": {
+      "planar_mm": 1.5464172302454526,
+      "trace_ohms_20C": 0.0030468837770778975,
+      "drop_mV_at_100mA": 0.3046883777077897
+    }
+  },
+  "duplicate_power_segment_records": 0,
+  "descriptor_max_mA": 100,
+  "application_suspend_handler_present": false,
+  "limitations": [
+    "Minimum modeled trace-resistance path from any VBUS pad; zero-cost via and plated-hole transitions; excludes cable, contacts, ground return, pad spreading, temperature, parallel paths and transient inductance. Not a measured voltage drop or circuit simulation.",
+    "Assumed 35 um copper and 20 C; endpoint graph only, no copper zone conduction.",
+    "Capacitor assignments are review choices, not exclusive electrical connections. No actual current, effective capacitance, voltage or compliance proof."
+  ]
+}

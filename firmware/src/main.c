@@ -10,7 +10,7 @@
 static uint8_t previous[sizeof(GamepadReport)];
 static USB_ClassInfo_HID_Device_t HID = {.Config={.InterfaceNumber=0,.ReportINEndpoint={.Address=GAMEPAD_EP,.Size=GAMEPAD_EPSIZE,.Banks=1},.PrevReportINBuffer=previous,.PrevReportINBufferSize=sizeof(previous)}};
 int main(void) {
- MCUSR &= ~(1<<WDRF); wdt_disable(); clock_prescale_set(clock_div_1);
+ MCUSR &= (uint8_t)~(1u << WDRF); wdt_disable(); clock_prescale_set(clock_div_1);
  snes_init(); USB_Init(USB_OPT_REG_ENABLED | USB_OPT_AUTO_PLL); GlobalInterruptEnable();
  for (;;) { HID_Device_USBTask(&HID); USB_USBTask(); }
 }

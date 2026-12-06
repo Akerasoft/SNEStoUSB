@@ -1,0 +1,14 @@
+ID,Gate,Status,Evidence,Notes
+P01,Actual candidate ELF and HEX identity,PENDING_NEW_BUILD,validation/v0.123/integration-tests.log,"Source and host mock only; actual v0.123 target build, binary and stack audit required"
+P02,Application flash boundary and stack budget,PENDING_NEW_BUILD,validation/v0.123/integration-tests.log,"Source and host mock only; actual v0.123 target build, binary and stack audit required"
+P03,Prototype assembly approval and inspection,NOT_RUN,,No fabrication approval
+P04,Single nominal 5 V supply and rail measurements,NOT_RUN,,Current limited no backfeed
+P05,MCU signature fuse and lock readback,NOT_RUN,,No writes
+P06,Flash EEPROM bootloader backup and recovery,NOT_RUN,,Stop if protected or unreadable
+P07,Exact image programming and fuse approval,BLOCKED,docs/INTEGRATED_CLOCK_HID_SUSPEND_CANDIDATE_v0.123.md,"Combined target build, physical gates and separate approval pending"
+P08,Reset CPU clock and oscillator startup,NOT_RUN,,POR external watchdog BOD applicable USB reset and boot paths
+P09,Nominal voltage baseline and clock-only tests,BLOCKED,docs/INTEGRATED_CLOCK_HID_SUSPEND_CANDIDATE_v0.123.md,"Combined target build, physical gates and separate approval pending"
+P10,Controller supply and logic compatibility,NOT_RUN,,Check actual controller variants
+P11,Voltage architecture and BOD qualification,NOT_RUN,,No low-voltage sweep until separately reviewed
+P12,DFU qualification if retained,NOT_RUN,,Independent target-specific build and recovery
+P13,Promotion decision,BLOCKED,docs/INTEGRATED_CLOCK_HID_SUSPEND_CANDIDATE_v0.123.md,"Combined target build, physical gates and separate approval pending"

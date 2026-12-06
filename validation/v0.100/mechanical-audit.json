@@ -1,0 +1,26 @@
+{
+  "status": "PROVISIONAL_MECHANICAL_SCREEN",
+  "rounded_end": "positive X, pins 5\u20137, left when viewing mating face upright from outside",
+  "flange_radius_mm": 7,
+  "body_radius_mm": 6,
+  "bounding_dimensions_mm": [
+    39.0,
+    12.0,
+    14.000000000000002
+  ],
+  "connector_volume_mm3": 5161.214541547895,
+  "intersections_mm3": {
+    "base_pcb": 0.0,
+    "lid_pcb": 0.0,
+    "base_connector": 0.0,
+    "lid_connector": 0.0,
+    "pcb_connector": 0.0,
+    "base_lid": 0.0
+  },
+  "base_lid_files_byte_identical": true,
+  "active_pcb_sha256": "093023d0717c4ed2c7de4d535ba89cbe0d599d711ca785796086066fb41a2958",
+  "limitations": [
+    "Approximate semicircular end; flat-end corner radii, internal mating cavity, pin geometry, actual seating and plug reach unverified.",
+    "FreeCAD macro syntax checked only. No physical fit validation."
+  ]
+}

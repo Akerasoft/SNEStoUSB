@@ -1,0 +1,30 @@
+test_dfu (test_clock_fuse_audit.AuditTests.test_dfu) ... ok
+test_hex (test_clock_fuse_audit.AuditTests.test_hex) ... ok
+test_isp (test_clock_fuse_audit.AuditTests.test_isp) ... ok
+test_missing_eof (test_clock_fuse_audit.AuditTests.test_missing_eof) ... ok
+test_reserved_extended_bits (test_clock_fuse_audit.AuditTests.test_reserved_extended_bits) ... ok
+test_unsafe_fuses (test_clock_fuse_audit.AuditTests.test_unsafe_fuses) ... ok
+test_disconnected (test_crystal_audit.CrystalTests.test_disconnected) ... ok
+test_layer_distinction (test_crystal_audit.CrystalTests.test_layer_distinction) ... ok
+test_rounding (test_crystal_audit.CrystalTests.test_rounding) ... ok
+test_shortest (test_crystal_audit.CrystalTests.test_shortest) ... ok
+test_circle (test_esd_return_audit.GeometryTests.test_circle) ... ok
+test_horizontal_capsule (test_esd_return_audit.GeometryTests.test_horizontal_capsule) ... ok
+test_rotation (test_esd_return_audit.GeometryTests.test_rotation) ... ok
+test_vertical_capsule (test_esd_return_audit.GeometryTests.test_vertical_capsule) ... ok
+test_bridged_hole (test_ground_fill_audit.TestAudit.test_bridged_hole) ... ok
+test_known_lengths (test_ground_fill_audit.TestAudit.test_known_lengths) ... ok
+test_missing_fill (test_ground_fill_audit.TestAudit.test_missing_fill) ... ok
+test_named_nets (test_ground_fill_audit.TestAudit.test_named_nets) ... ok
+test_disconnection (test_power_path_audit.PowerPathTests.test_disconnection) ... ok
+test_invalid_width (test_power_path_audit.PowerPathTests.test_invalid_width) ... ok
+test_minimum_resistance_not_length (test_power_path_audit.PowerPathTests.test_minimum_resistance_not_length) ... ok
+test_project_and_filled_match (test_power_path_audit.PowerPathTests.test_project_and_filled_match) ... ok
+test_resistance (test_power_path_audit.PowerPathTests.test_resistance) ... ok
+test_v089_active_board (test_power_path_audit.PowerPathTests.test_v089_active_board) ... ok
+test_orphan_removed_and_other_geometry_preserved (test_via_cleanup.ViaCleanupTests.test_orphan_removed_and_other_geometry_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.075s
+
+OK

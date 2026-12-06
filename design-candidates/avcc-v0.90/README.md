@@ -1,0 +1,3 @@
+# Unreleased AVCC schematic proposal — NOT a fabrication design
+
+Open `SNEStoUSB_AVCC_PROPOSAL.kicad_sch` for review only. It is deliberately separate from the validated production-source hardware directory. The two 5V labels for U1.32 and C4.1 are changed to AVCC_FILTERED. FB1 connects 5V to AVCC_FILTERED. U1.31, U1.4 and C2/C3 remain on 5V. C4.2 remains GND. No PCB or procurement BOM is associated with this proposal. KiCad ERC has not been run on this separate schematic; the full design remains v0.89. Do not update the active PCB from this schematic until routing is established. The generic 0603 footprint assignment is provisional.

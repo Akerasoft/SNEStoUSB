@@ -1,0 +1,1 @@
+Historical routing research scripts/logs use Shapely and temporary absolute paths; not supported Windows utilities. Both corrected searches timed out before a complete route was established. Prior candidate rejected for MCU courtyard overlap. Static project audit is reproducible with standard Python.

@@ -1,0 +1,1 @@
+Routing exploration scripts/logs are historical development evidence, use absolute temporary paths and Shapely, not supported Windows utilities. Search counts are preliminary placements, not fully routed boards. Some searches stopped before exhaustive exploration. No PCB changes adopted.

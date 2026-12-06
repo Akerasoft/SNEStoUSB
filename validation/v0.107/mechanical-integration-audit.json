@@ -1,0 +1,674 @@
+{
+  "status": "PROVISIONAL_MECHANICAL_SCREEN",
+  "H4_old_mm": [
+    156,
+    151
+  ],
+  "H4_new_mm": [
+    156,
+    145
+  ],
+  "standoff_new_mm": [
+    58.5,
+    47.5
+  ],
+  "H4_courtyard_nominal_gap_mm": 0.2999999999999998,
+  "H4_min_non_zone_copper_to_hole_mm": [
+    10.864875074312893,
+    "J2.7"
+  ],
+  "holes": [
+    {
+      "ref": "H1",
+      "pad": "",
+      "xy": [
+        6.5,
+        6.5
+      ],
+      "drill": [
+        "3.2"
+      ]
+    },
+    {
+      "ref": "H2",
+      "pad": "",
+      "xy": [
+        58.5,
+        6.5
+      ],
+      "drill": [
+        "3.2"
+      ]
+    },
+    {
+      "ref": "H3",
+      "pad": "",
+      "xy": [
+        6.5,
+        53.5
+      ],
+      "drill": [
+        "3.2"
+      ]
+    },
+    {
+      "ref": "H4",
+      "pad": "",
+      "xy": [
+        58.5,
+        47.5
+      ],
+      "drill": [
+        "3.2"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "xy": [
+        40.22999999999999,
+        6.959999999999994
+      ],
+      "drill": [
+        "1"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "2",
+      "xy": [
+        42.77000000000001,
+        6.959999999999994
+      ],
+      "drill": [
+        "1"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "3",
+      "xy": [
+        40.22999999999999,
+        9.5
+      ],
+      "drill": [
+        "1"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "4",
+      "xy": [
+        42.77000000000001,
+        9.5
+      ],
+      "drill": [
+        "1"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "5",
+      "xy": [
+        40.22999999999999,
+        12.040000000000006
+      ],
+      "drill": [
+        "1"
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "6",
+      "xy": [
+        42.77000000000001,
+        12.040000000000006
+      ],
+      "drill": [
+        "1"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "7",
+      "xy": [
+        45.75,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "6",
+      "xy": [
+        41.75,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "5",
+      "xy": [
+        37.75,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "4",
+      "xy": [
+        31.25,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "3",
+      "xy": [
+        27.25,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "2",
+      "xy": [
+        23.25,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "1",
+      "xy": [
+        19.25,
+        41.5
+      ],
+      "drill": [
+        "1.3"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A1",
+      "xy": [
+        8.599999999999994,
+        19.525000000000006
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A4",
+      "xy": [
+        8.599999999999994,
+        20.375
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A5",
+      "xy": [
+        8.599999999999994,
+        21.22500000000001
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A6",
+      "xy": [
+        8.599999999999994,
+        22.075000000000003
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A7",
+      "xy": [
+        8.599999999999994,
+        22.92500000000001
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A8",
+      "xy": [
+        8.599999999999994,
+        23.775000000000006
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A9",
+      "xy": [
+        8.599999999999994,
+        24.625
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "A12",
+      "xy": [
+        8.599999999999994,
+        25.47500000000001
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B1",
+      "xy": [
+        7.25,
+        25.47500000000001
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B4",
+      "xy": [
+        7.25,
+        24.625
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B5",
+      "xy": [
+        7.25,
+        23.775000000000006
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B6",
+      "xy": [
+        7.25,
+        22.92500000000001
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B7",
+      "xy": [
+        7.25,
+        22.075000000000003
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B8",
+      "xy": [
+        7.25,
+        21.22500000000001
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B9",
+      "xy": [
+        7.25,
+        20.375
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "B12",
+      "xy": [
+        7.25,
+        19.525000000000006
+      ],
+      "drill": [
+        "0.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "xy": [
+        7.61999999999999,
+        18.17500000000001
+      ],
+      "drill": [
+        "oval",
+        "0.6",
+        "2.1"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "xy": [
+        4.239999999999995,
+        18.17500000000001
+      ],
+      "drill": [
+        "oval",
+        "0.6",
+        "1.4"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "xy": [
+        7.61999999999999,
+        26.825000000000003
+      ],
+      "drill": [
+        "oval",
+        "0.6",
+        "2.1"
+      ]
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "xy": [
+        4.239999999999995,
+        26.825000000000003
+      ],
+      "drill": [
+        "oval",
+        "0.6",
+        "1.4"
+      ]
+    }
+  ],
+  "components": {
+    "U1": {
+      "source": "provisional external-model bounding proxy",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 13.8,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "J3": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 6.899999999999999,
+      "floor_vertical_gap_mm": 2.5999999999999996
+    },
+    "R1": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "R2": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "R3": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "R4": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "R5": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "R6": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C1": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C2": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C3": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C4": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C5": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C6": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "C7": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.4,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "J2": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 1.3999999999999986,
+      "floor_vertical_gap_mm": 2.5999999999999996
+    },
+    "D1": {
+      "source": "provisional external-model bounding proxy",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 13.950000000000001,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "J1": {
+      "source": "provisional external-model bounding proxy",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 11.600000000000001,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "Y1": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.3,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "SW1": {
+      "source": "provisional external-model bounding proxy",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 12.9,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "SW2": {
+      "source": "provisional external-model bounding proxy",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 12.9,
+      "floor_vertical_gap_mm": 5.6
+    },
+    "FB1": {
+      "source": "project-local STEP",
+      "base_overlap_mm3": 0.0,
+      "lid_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0,
+      "lid_vertical_gap_mm": 14.85,
+      "floor_vertical_gap_mm": 5.6
+    }
+  },
+  "H4_head_intersections_mm3": {
+    "U1": 0.0,
+    "J3": 0.0,
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "R4": 0.0,
+    "R5": 0.0,
+    "R6": 0.0,
+    "C1": 0.0,
+    "C2": 0.0,
+    "C3": 0.0,
+    "C4": 0.0,
+    "C5": 0.0,
+    "C6": 0.0,
+    "C7": 0.0,
+    "J2": 0.0,
+    "D1": 0.0,
+    "J1": 0.0,
+    "Y1": 0.0,
+    "SW1": 0.0,
+    "SW2": 0.0,
+    "FB1": 0.0
+  },
+  "H4_driver_intersections_mm3": {
+    "U1": 0.0,
+    "J3": 0.0,
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "R4": 0.0,
+    "R5": 0.0,
+    "R6": 0.0,
+    "C1": 0.0,
+    "C2": 0.0,
+    "C3": 0.0,
+    "C4": 0.0,
+    "C5": 0.0,
+    "C6": 0.0,
+    "C7": 0.0,
+    "J2": 0.0,
+    "D1": 0.0,
+    "J1": 0.0,
+    "Y1": 0.0,
+    "SW1": 0.0,
+    "SW2": 0.0,
+    "FB1": 0.0
+  },
+  "base_valid": true,
+  "base_mesh_watertight": true,
+  "local_STEP_models": 17,
+  "external_model_proxies": 5,
+  "limitations": [
+    "No KiCad DRC or regenerated zones",
+    "External proxies not manufacturer CAD",
+    "Physical connector and screw fit not verified",
+    "FreeCAD macro only syntax checked; populated assembly separate STEP",
+    "No controller plug model or insertion check"
+  ]
+}

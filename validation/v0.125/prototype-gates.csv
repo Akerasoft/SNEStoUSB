@@ -1,0 +1,20 @@
+ID,Gate,Status,Evidence,Notes
+P01,Actual candidate ELF and HEX identity,PASS_OFFLINE,validation/v0.125/combined-audit-recheck.json,Re-run of exact submitted artifacts; independent rebuild remains P14.
+P02,Application flash boundary and stack budget,PASS_STATIC_ONLY,validation/v0.125/combined-audit-recheck.json,146 B conditional stack screen; 316 B conditional free margin; runtime P17 pending.
+P03,Prototype assembly approval and inspection,BLOCKED,docs/PROTOTYPE_READINESS_v0.125.md,Fabrication/assembly needs separate approval after P16.
+P04,Single nominal 5 V supply and rail measurements,NOT_RUN,,"One current-limited supply; nominal 5 V, measure all rails."
+P05,MCU signature fuse and lock readback,NOT_RUN,,Read signature and raw fuses/lock only after safe power and ISP setup.
+P06,Flash EEPROM bootloader backup and recovery,NOT_RUN,,Preserve complete readable flash and EEPROM; stop if protected; verified restore route required.
+P07,Exact image programming and fuse approval,BLOCKED,docs/PROTOTYPE_READINESS_v0.125.md,"Exact image, actual fuse/lock review, recovery, supply, identity and owner approval required; no writes."
+P08,Reset CPU clock and oscillator startup,NOT_RUN,,"Measure reset and startup; POR, external reset, watchdog and qualified BOD/boot paths; distinguish USB bus reset."
+P09,Nominal voltage baseline and clock-only tests,BLOCKED,docs/PROTOTYPE_READINESS_v0.125.md,Baseline and candidate tests in separately approved nominal-voltage sessions.
+P10,Controller supply and logic compatibility,NOT_RUN,,"Verify supply and logic for each actual controller, with/without load."
+P11,Voltage architecture and BOD qualification,NOT_RUN,,No reduced-voltage sweep until reset/boot clock and UVCC/BOD/controller limits reviewed.
+P12,DFU qualification if retained,NOT_RUN,,Only if DFU retained; otherwise require explicit ISP-only decision and documented recovery.
+P13,Promotion decision,BLOCKED,docs/PROTOTYPE_READINESS_v0.125.md,No promotion until all applicable gates and owner approval; no publication.
+P14,Independent clean source rebuild,NOT_RUN,,"Rebuild overlay in fresh tree, audit flags, compare canonical load bytes; explain any differences and re-review before write."
+P15,USB identity authorization for intended scope,REVIEW_REQUIRED,firmware/LUFA/LUFA/DoxygenPages/VIDAndPIDValues.txt,"Bundled text permits private demo-derived use, prohibits commercial use; confirm scope and current permission, collision risk; obtain authorized release ID."
+P16,Hardware and mechanical pre-fabrication gates,BLOCKED,docs/VERIFIED_ENCLOSURE_v0.109.md,"Actual connector/plug measurements, 0.9 mm rail/fit, BOM, PCBWay stackup, impedance, review Gerbers/drills/assembly and owner approval."
+P17,Runtime stack and hostile-request regression,NOT_RUN,,"Instrumented test separately identified; proposed >=128 B observed margin including uncertainty, guard intact; never treat watermark as exhaustive proof."
+P18,USB electrical and suspend/resume pre-compliance,NOT_RUN,,Verify T01–T14 including total board + controller current and voltage uncertainty.
+P19,Release/provenance/publication approval,BLOCKED,docs/VERIFIED_ENCLOSURE_v0.109.md,"Review historical third-party files; commercial/public release identity and licensing, formal compliance scope and explicit approval."

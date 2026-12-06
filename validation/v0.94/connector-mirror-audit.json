@@ -1,0 +1,106 @@
+{
+  "status": "STATIC_ONLY",
+  "transform": "x_new=26.5-x_old; y_new=y_old",
+  "placement_anchor_mm": [
+    116.75,
+    139.0
+  ],
+  "rotation_deg": 0,
+  "layer": "F.Cu",
+  "pad_mapping": [
+    {
+      "pin": 1,
+      "mirrored_local_mm": [
+        0.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        116.75,
+        139.0
+      ],
+      "active_net": "5V"
+    },
+    {
+      "pin": 2,
+      "mirrored_local_mm": [
+        4.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        120.75,
+        139.0
+      ],
+      "active_net": "SNES_CLK"
+    },
+    {
+      "pin": 3,
+      "mirrored_local_mm": [
+        8.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        124.75,
+        139.0
+      ],
+      "active_net": "SNES_LATCH"
+    },
+    {
+      "pin": 4,
+      "mirrored_local_mm": [
+        12.0,
+        0.0
+      ],
+      "active_absolute_mm": [
+        128.75,
+        139.0
+      ],
+      "active_net": "SNES_DATA"
+    },
+    {
+      "pin": 5,
+      "mirrored_local_mm": [
+        18.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        135.25,
+        139.0
+      ],
+      "active_net": "NC"
+    },
+    {
+      "pin": 6,
+      "mirrored_local_mm": [
+        22.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        139.25,
+        139.0
+      ],
+      "active_net": "NC"
+    },
+    {
+      "pin": 7,
+      "mirrored_local_mm": [
+        26.5,
+        0.0
+      ],
+      "active_absolute_mm": [
+        143.25,
+        139.0
+      ],
+      "active_net": "GND"
+    }
+  ],
+  "footprint_sha256": "7e4bef127251e7fd66c4b64a8c8c4cf387ded89bce1f2208bbc1d761767b7062",
+  "active_board_sha256": "d882c3f8420c1f3444d2bb98e8639b995628456c06535e13858559b1a1609c22",
+  "body_outline_y_mm": [
+    0,
+    4.5
+  ],
+  "limitations": [
+    "No physical fit/continuity or actual KiCad ERC/DRC performed. The supplied outline is not a measured housing envelope.",
+    "The 1.3 mm drill and smaller round pads require physical and DRC checks before PCB integration."
+  ]
+}

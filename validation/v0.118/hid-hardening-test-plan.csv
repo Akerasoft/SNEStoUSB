@@ -1,0 +1,9 @@
+ID,Test,Expected,Status
+H01,Descriptor audit,Only declared input report accepted,NOT_RUN
+H02,Unsupported SetReport,STALL without stack allocation or data-stage read,NOT_RUN
+H03,Unsupported report type or ID,STALL and subsequent normal request recovery,NOT_RUN
+H04,Valid GetReport,Correct bounded two-byte response with host length respected,NOT_RUN
+H05,Configured interrupt IN,Unchanged buttons and hat mapping,NOT_RUN
+H06,Fresh binary stack audit,No host-controlled allocation or unexpected call paths,NOT_RUN
+H07,Runtime stack watermark,Measured margin under approved fixture and load,NOT_RUN
+H08,Enumeration and reconnect,Normal HID enumeration and recovery,NOT_RUN

@@ -1,0 +1,56 @@
+** Drc report for SNEStoUSB.kicad_pcb **
+** Created on 2026-12-05T04:31:22 **
+** Report includes: Errors, Warnings **
+
+** Found 14 DRC violations **
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(139.0000 mm, 107.0000 mm): Footprint J3
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(108.0000 mm, 114.0000 mm): Footprint R1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(108.0000 mm, 126.0000 mm): Footprint R2
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(119.0000 mm, 107.0000 mm): Footprint R3
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(120.0000 mm, 110.0000 mm): Footprint R4
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(135.0000 mm, 122.0000 mm): Footprint R5
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(135.0000 mm, 125.0000 mm): Footprint R6
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(128.0000 mm, 112.0000 mm): Footprint C1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(123.0000 mm, 112.0000 mm): Footprint C2
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(120.0000 mm, 124.0000 mm): Footprint C3
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(123.0000 mm, 109.0000 mm): Footprint C4
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(111.0000 mm, 110.0000 mm): Footprint C5
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(112.0000 mm, 114.0000 mm): Footprint C6
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(117.0000 mm, 110.5000 mm): Footprint C7
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **

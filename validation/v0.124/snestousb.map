@@ -1,0 +1,1050 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+                              obj/gamepad.o (__mulhi3)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+                              C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o (exit)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+                              obj/main.o (__do_copy_data)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+                              obj/main.o (__do_clear_bss)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcmp.o)
+                              obj/HIDClassDevice.o (memcmp)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcpy.o)
+                              obj/HIDClassDevice.o (memcpy)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eerd_byte.o)
+                              obj/EndpointStream_AVR8.o (eeprom_read_byte)
+C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+                              obj/EndpointStream_AVR8.o (eeprom_update_byte)
+
+Discarded input sections
+
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ .text          0x00000000        0x0 obj/main.o
+ .text.CALLBACK_HID_Device_ProcessHIDReport
+                0x00000000        0x2 obj/main.o
+ .text          0x00000000        0x0 obj/snes.o
+ .data          0x00000000        0x0 obj/snes.o
+ .bss           0x00000000        0x0 obj/snes.o
+ .text          0x00000000        0x0 obj/gamepad.o
+ .data          0x00000000        0x0 obj/gamepad.o
+ .bss           0x00000000        0x0 obj/gamepad.o
+ .text          0x00000000        0x0 obj/descriptors.o
+ .data          0x00000000        0x0 obj/descriptors.o
+ .bss           0x00000000        0x0 obj/descriptors.o
+ .text          0x00000000        0x0 obj/Device_AVR8.o
+ .data          0x00000000        0x0 obj/Device_AVR8.o
+ .bss           0x00000000        0x0 obj/Device_AVR8.o
+ .text.USB_Device_SendRemoteWakeup
+                0x00000000       0x34 obj/Device_AVR8.o
+ .debug_info    0x00000000      0x109 obj/Device_AVR8.o
+ .debug_abbrev  0x00000000       0xab obj/Device_AVR8.o
+ .debug_aranges
+                0x00000000       0x20 obj/Device_AVR8.o
+ .debug_ranges  0x00000000       0x10 obj/Device_AVR8.o
+ .debug_line    0x00000000      0x1b8 obj/Device_AVR8.o
+ .debug_str     0x00000000      0x27c obj/Device_AVR8.o
+ .comment       0x00000000       0x30 obj/Device_AVR8.o
+ .debug_frame   0x00000000       0x24 obj/Device_AVR8.o
+ .text          0x00000000        0x0 obj/Endpoint_AVR8.o
+ .data          0x00000000        0x0 obj/Endpoint_AVR8.o
+ .bss           0x00000000        0x0 obj/Endpoint_AVR8.o
+ .text.Endpoint_ClearEndpoints
+                0x00000000       0x28 obj/Endpoint_AVR8.o
+ .text          0x00000000        0x0 obj/EndpointStream_AVR8.o
+ .data          0x00000000        0x0 obj/EndpointStream_AVR8.o
+ .bss           0x00000000        0x0 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Discard_Stream
+                0x00000000       0x88 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Null_Stream
+                0x00000000       0x88 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_Stream_BE
+                0x00000000       0xac obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_Stream_LE
+                0x00000000       0xa0 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_Stream_BE
+                0x00000000       0xac obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_PStream_LE
+                0x00000000       0xa4 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_PStream_BE
+                0x00000000       0xac obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_EStream_LE
+                0x00000000       0xa6 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_EStream_BE
+                0x00000000       0xae obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_EStream_LE
+                0x00000000       0xa6 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_EStream_BE
+                0x00000000       0xae obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_Control_Stream_BE
+                0x00000000       0xc0 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_Control_Stream_LE
+                0x00000000       0x74 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_Control_Stream_BE
+                0x00000000       0x84 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_Control_PStream_BE
+                0x00000000       0xc0 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_Control_EStream_LE
+                0x00000000       0xd4 obj/EndpointStream_AVR8.o
+ .text.Endpoint_Write_Control_EStream_BE
+                0x00000000       0xde obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_Control_EStream_LE
+                0x00000000       0x8c obj/EndpointStream_AVR8.o
+ .text.Endpoint_Read_Control_EStream_BE
+                0x00000000       0x96 obj/EndpointStream_AVR8.o
+ .text          0x00000000        0x0 obj/DeviceStandardReq.o
+ .data          0x00000000        0x0 obj/DeviceStandardReq.o
+ .text          0x00000000        0x0 obj/USBController_AVR8.o
+ .data          0x00000000        0x0 obj/USBController_AVR8.o
+ .text.USB_Disable
+                0x00000000       0x3c obj/USBController_AVR8.o
+ .text          0x00000000        0x0 obj/USBInterrupt_AVR8.o
+ .data          0x00000000        0x0 obj/USBInterrupt_AVR8.o
+ .bss           0x00000000        0x0 obj/USBInterrupt_AVR8.o
+ .text          0x00000000        0x0 obj/ConfigDescriptors.o
+ .data          0x00000000        0x0 obj/ConfigDescriptors.o
+ .bss           0x00000000        0x0 obj/ConfigDescriptors.o
+ .text.USB_GetNextDescriptorOfType
+                0x00000000       0x4e obj/ConfigDescriptors.o
+ .text.USB_GetNextDescriptorOfTypeBefore
+                0x00000000       0x6e obj/ConfigDescriptors.o
+ .text.USB_GetNextDescriptorOfTypeAfter
+                0x00000000       0x54 obj/ConfigDescriptors.o
+ .text.USB_GetNextDescriptorComp
+                0x00000000       0xa6 obj/ConfigDescriptors.o
+ .debug_info    0x00000000      0x453 obj/ConfigDescriptors.o
+ .debug_abbrev  0x00000000      0x1c0 obj/ConfigDescriptors.o
+ .debug_loc     0x00000000      0x583 obj/ConfigDescriptors.o
+ .debug_aranges
+                0x00000000       0x38 obj/ConfigDescriptors.o
+ .debug_ranges  0x00000000       0x28 obj/ConfigDescriptors.o
+ .debug_line    0x00000000      0x418 obj/ConfigDescriptors.o
+ .debug_str     0x00000000      0x45e obj/ConfigDescriptors.o
+ .comment       0x00000000       0x30 obj/ConfigDescriptors.o
+ .debug_frame   0x00000000       0xbc obj/ConfigDescriptors.o
+ .text          0x00000000        0x0 obj/Events.o
+ .data          0x00000000        0x0 obj/Events.o
+ .bss           0x00000000        0x0 obj/Events.o
+ .text          0x00000000        0x0 obj/USBTask.o
+ .data          0x00000000        0x0 obj/USBTask.o
+ .text          0x00000000        0x0 obj/HIDClassDevice.o
+ .data          0x00000000        0x0 obj/HIDClassDevice.o
+ .bss           0x00000000        0x0 obj/HIDClassDevice.o
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcmp.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcmp.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcmp.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcpy.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcpy.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcpy.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eerd_byte.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eerd_byte.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eerd_byte.o)
+ .text.avr-libc
+                0x00000000       0x10 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eerd_byte.o)
+ .text          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+ .data          0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+ .bss           0x00000000        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+ .text.avr-libc
+                0x00000000       0x24 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00004000         xr
+data             0x00800100         0x00000200         rw!x
+eeprom           0x00810000         0x00000200         rw!x
+fuse             0x00820000         0x00000003         rw!x
+lock             0x00830000         0x00000400         rw!x
+signature        0x00840000         0x00000400         rw!x
+user_signatures  0x00850000         0x00000400         rw!x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+LOAD obj/main.o
+LOAD obj/snes.o
+LOAD obj/gamepad.o
+LOAD obj/descriptors.o
+LOAD obj/Device_AVR8.o
+LOAD obj/Endpoint_AVR8.o
+LOAD obj/EndpointStream_AVR8.o
+LOAD obj/DeviceStandardReq.o
+LOAD obj/USBController_AVR8.o
+LOAD obj/USBInterrupt_AVR8.o
+LOAD obj/ConfigDescriptors.o
+LOAD obj/Events.o
+LOAD obj/USBTask.o
+LOAD obj/HIDClassDevice.o
+LOAD C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libm.a
+START GROUP
+LOAD C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a
+LOAD C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libm.a
+LOAD C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a
+LOAD C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a
+END GROUP
+                [0x00000000]                      __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00004000]                      __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x10000
+                [0x00800100]                      __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x00000200]                      __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x00000200]                      __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                      __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                        __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                        __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                        __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000      0xf52
+ *(.vectors)
+ .vectors       0x00000000       0x74 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x00000074                        . = ALIGN (0x2)
+                0x00000074                        __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000074        0x0 linker stubs
+ *(.trampolines*)
+                0x00000074                        __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem.*)
+ .progmem.data  0x00000074       0x68 obj/descriptors.o
+                0x000000dc                        . = ALIGN (0x2)
+ *(.lowtext)
+ *(.lowtext*)
+                0x000000dc                        __ctors_start = .
+ *(.ctors)
+                0x000000dc                        __ctors_end = .
+                0x000000dc                        __dtors_start = .
+ *(.dtors)
+                0x000000dc                        __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x000000dc        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+                0x000000dc                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x000000dc        0xc C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x000000e8       0x16 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+                0x000000e8                __do_copy_data
+ .init4         0x000000fe       0x10 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+                0x000000fe                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x0000010e        0x4 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ *(.init9)
+ *(.text)
+ .text          0x00000112        0x2 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+                0x00000112                __vector_22
+                0x00000112                __vector_28
+                0x00000112                __vector_1
+                0x00000112                __vector_24
+                0x00000112                __vector_12
+                0x00000112                __bad_interrupt
+                0x00000112                __vector_6
+                0x00000112                __vector_3
+                0x00000112                __vector_23
+                0x00000112                __vector_25
+                0x00000112                __vector_13
+                0x00000112                __vector_17
+                0x00000112                __vector_19
+                0x00000112                __vector_7
+                0x00000112                __vector_27
+                0x00000112                __vector_5
+                0x00000112                __vector_4
+                0x00000112                __vector_9
+                0x00000112                __vector_2
+                0x00000112                __vector_21
+                0x00000112                __vector_15
+                0x00000112                __vector_8
+                0x00000112                __vector_26
+                0x00000112                __vector_14
+                0x00000112                __vector_10
+                0x00000112                __vector_16
+                0x00000112                __vector_18
+                0x00000112                __vector_20
+                0x00000114                        . = ALIGN (0x2)
+ *(.text.*)
+ .text.startup.main
+                0x00000114       0x72 obj/main.o
+                0x00000114                main
+ .text.EVENT_USB_Device_ConfigurationChanged
+                0x00000186       0x12 obj/main.o
+                0x00000186                EVENT_USB_Device_ConfigurationChanged
+ .text.EVENT_USB_Device_ControlRequest
+                0x00000198        0x6 obj/main.o
+                0x00000198                EVENT_USB_Device_ControlRequest
+ .text.EVENT_USB_Device_StartOfFrame
+                0x0000019e       0x18 obj/main.o
+                0x0000019e                EVENT_USB_Device_StartOfFrame
+ .text.CALLBACK_HID_Device_CreateHIDReport
+                0x000001b6       0x36 obj/main.o
+                0x000001b6                CALLBACK_HID_Device_CreateHIDReport
+ .text.snes_init
+                0x000001ec       0x10 obj/snes.o
+                0x000001ec                snes_init
+ .text.snes_read_buttons
+                0x000001fc       0x4a obj/snes.o
+                0x000001fc                snes_read_buttons
+ .text.gamepad_map
+                0x00000246       0xca obj/gamepad.o
+                0x00000246                gamepad_map
+ .text.CALLBACK_USB_GetDescriptor
+                0x00000310       0x4c obj/descriptors.o
+                0x00000310                CALLBACK_USB_GetDescriptor
+ .text.Endpoint_ConfigureEndpoint_Prv
+                0x0000035c       0x68 obj/Endpoint_AVR8.o
+                0x0000035c                Endpoint_ConfigureEndpoint_Prv
+ .text.Endpoint_ConfigureEndpointTable
+                0x000003c4       0x94 obj/Endpoint_AVR8.o
+                0x000003c4                Endpoint_ConfigureEndpointTable
+ .text.Endpoint_ClearStatusStage
+                0x00000458       0x3e obj/Endpoint_AVR8.o
+                0x00000458                Endpoint_ClearStatusStage
+ .text.Endpoint_WaitUntilReady
+                0x00000496       0x62 obj/Endpoint_AVR8.o
+                0x00000496                Endpoint_WaitUntilReady
+ .text.Endpoint_Write_Stream_LE
+                0x000004f8       0x9a obj/EndpointStream_AVR8.o
+                0x000004f8                Endpoint_Write_Stream_LE
+ .text.Endpoint_Write_Control_Stream_LE
+                0x00000592       0xb2 obj/EndpointStream_AVR8.o
+                0x00000592                Endpoint_Write_Control_Stream_LE
+ .text.Endpoint_Write_Control_PStream_LE
+                0x00000644       0xb4 obj/EndpointStream_AVR8.o
+                0x00000644                Endpoint_Write_Control_PStream_LE
+ .text.USB_Device_ProcessControlRequest
+                0x000006f8      0x2b2 obj/DeviceStandardReq.o
+                0x000006f8                USB_Device_ProcessControlRequest
+ .text.USB_ResetInterface
+                0x000009aa       0x7a obj/USBController_AVR8.o
+                0x000009aa                USB_ResetInterface
+ .text.USB_Init
+                0x00000a24       0x2a obj/USBController_AVR8.o
+                0x00000a24                USB_Init
+ .text.USB_INT_DisableAllInterrupts
+                0x00000a4e        0x6 obj/USBInterrupt_AVR8.o
+                0x00000a4e                USB_INT_DisableAllInterrupts
+ .text.USB_INT_ClearAllInterrupts
+                0x00000a54        0x6 obj/USBInterrupt_AVR8.o
+                0x00000a54                USB_INT_ClearAllInterrupts
+ .text.__vector_11
+                0x00000a5a      0x156 obj/USBInterrupt_AVR8.o
+                0x00000a5a                __vector_11
+ .text.USB_Event_Stub
+                0x00000bb0        0x2 obj/Events.o
+                0x00000bb0                EVENT_USB_Device_WakeUp
+                0x00000bb0                USB_Event_Stub
+                0x00000bb0                EVENT_USB_Device_Suspend
+                0x00000bb0                EVENT_USB_Device_Disconnect
+                0x00000bb0                EVENT_USB_Device_Reset
+                0x00000bb0                EVENT_USB_Device_Connect
+ .text.USB_USBTask
+                0x00000bb2       0x32 obj/USBTask.o
+                0x00000bb2                USB_USBTask
+ .text.HID_Device_ProcessControlRequest
+                0x00000be4      0x196 obj/HIDClassDevice.o
+                0x00000be4                HID_Device_ProcessControlRequest
+ .text.HID_Device_ConfigureEndpoints
+                0x00000d7a       0x30 obj/HIDClassDevice.o
+                0x00000d7a                HID_Device_ConfigureEndpoints
+ .text.HID_Device_USBTask
+                0x00000daa      0x156 obj/HIDClassDevice.o
+                0x00000daa                HID_Device_USBTask
+ .text.libgcc.mul
+                0x00000f00       0x22 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+                0x00000f00                __mulhi3
+ .text.avr-libc
+                0x00000f22       0x1a C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcmp.o)
+                0x00000f22                memcmp
+ .text.avr-libc
+                0x00000f3c       0x12 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcpy.o)
+                0x00000f3c                memcpy
+                0x00000f4e                        . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x00000f4e        0x0 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+                0x00000f4e                _exit
+                0x00000f4e                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x00000f4e        0x4 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+ *(.fini0)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx.*)
+                0x00000f52                        . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+                0x00000f52                        _etext = .
+
+.data           0x00800100       0x22 load address 0x00000f52
+                0x00800100                        PROVIDE (__data_start = .)
+ *(.data)
+ .data          0x00800100       0x10 obj/main.o
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ .rodata        0x00800110       0x11 obj/gamepad.o
+ *(.rodata*)
+ *(.gnu.linkonce.r*)
+                0x00800122                        . = ALIGN (0x2)
+ *fill*         0x00800121        0x1 
+                0x00800122                        _edata = .
+                0x00800122                        PROVIDE (__data_end = .)
+
+.bss            0x00800122       0x10
+                0x00800122                        PROVIDE (__bss_start = .)
+ *(.bss)
+ .bss           0x00800122        0x2 obj/main.o
+ .bss           0x00800124        0x3 obj/DeviceStandardReq.o
+                0x00800124                USB_Device_RemoteWakeupEnabled
+                0x00800125                USB_Device_CurrentlySelfPowered
+                0x00800126                USB_Device_ConfigurationNumber
+ .bss           0x00800127        0x1 obj/USBController_AVR8.o
+                0x00800127                USB_Options
+ .bss           0x00800128        0xa obj/USBTask.o
+                0x00800128                USB_DeviceState
+                0x00800129                USB_ControlRequest
+                0x00800131                USB_IsInitialized
+ *(.bss*)
+ *(COMMON)
+                0x00800132                        PROVIDE (__bss_end = .)
+                0x00000f52                        __data_load_start = LOADADDR (.data)
+                0x00000f74                        __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x00800132        0x0
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x00800132                        _end = .
+                [!provide]                        PROVIDE (__heap_start = .)
+                0x00000000                        __flmap_init_label = DEFINED (__flmap_noinit_start)?__flmap_noinit_start:0x0
+                0x00000000                        __flmap = DEFINED (__flmap)?__flmap:0x0
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                        __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x2f
+ *(.comment)
+ .comment       0x00000000       0x2f obj/main.o
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f       0x30 obj/snes.o
+ .comment       0x0000002f       0x30 obj/gamepad.o
+ .comment       0x0000002f       0x30 obj/descriptors.o
+ .comment       0x0000002f       0x30 obj/Endpoint_AVR8.o
+ .comment       0x0000002f       0x30 obj/EndpointStream_AVR8.o
+ .comment       0x0000002f       0x30 obj/DeviceStandardReq.o
+ .comment       0x0000002f       0x30 obj/USBController_AVR8.o
+ .comment       0x0000002f       0x30 obj/USBInterrupt_AVR8.o
+ .comment       0x0000002f       0x30 obj/Events.o
+ .comment       0x0000002f       0x30 obj/USBTask.o
+ .comment       0x0000002f       0x30 obj/HIDClassDevice.o
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x40 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x2a8
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x48 obj/main.o
+ .debug_aranges
+                0x00000048       0x28 obj/snes.o
+ .debug_aranges
+                0x00000070       0x20 obj/gamepad.o
+ .debug_aranges
+                0x00000090       0x20 obj/descriptors.o
+ .debug_aranges
+                0x000000b0       0x40 obj/Endpoint_AVR8.o
+ .debug_aranges
+                0x000000f0       0xc8 obj/EndpointStream_AVR8.o
+ .debug_aranges
+                0x000001b8       0x20 obj/DeviceStandardReq.o
+ .debug_aranges
+                0x000001d8       0x30 obj/USBController_AVR8.o
+ .debug_aranges
+                0x00000208       0x30 obj/USBInterrupt_AVR8.o
+ .debug_aranges
+                0x00000238       0x20 obj/Events.o
+ .debug_aranges
+                0x00000258       0x20 obj/USBTask.o
+ .debug_aranges
+                0x00000278       0x30 obj/HIDClassDevice.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x60d8
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x6ba C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ .debug_info    0x000006ba      0x77b obj/main.o
+ .debug_info    0x00000e35      0x20a obj/snes.o
+ .debug_info    0x0000103f      0x1c6 obj/gamepad.o
+ .debug_info    0x00001205      0x572 obj/descriptors.o
+ .debug_info    0x00001777      0x6f4 obj/Endpoint_AVR8.o
+ .debug_info    0x00001e6b     0x1e34 obj/EndpointStream_AVR8.o
+ .debug_info    0x00003c9f      0xc50 obj/DeviceStandardReq.o
+ .debug_info    0x000048ef      0x574 obj/USBController_AVR8.o
+ .debug_info    0x00004e63      0x6f0 obj/USBInterrupt_AVR8.o
+ .debug_info    0x00005553       0x79 obj/Events.o
+ .debug_info    0x000055cc      0x2c4 obj/USBTask.o
+ .debug_info    0x00005890      0x848 obj/HIDClassDevice.o
+
+.debug_abbrev   0x00000000     0x1edc
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x65d C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ .debug_abbrev  0x0000065d      0x38b obj/main.o
+ .debug_abbrev  0x000009e8      0x14a obj/snes.o
+ .debug_abbrev  0x00000b32      0x10e obj/gamepad.o
+ .debug_abbrev  0x00000c40      0x149 obj/descriptors.o
+ .debug_abbrev  0x00000d89      0x2a4 obj/Endpoint_AVR8.o
+ .debug_abbrev  0x0000102d      0x265 obj/EndpointStream_AVR8.o
+ .debug_abbrev  0x00001292      0x391 obj/DeviceStandardReq.o
+ .debug_abbrev  0x00001623      0x213 obj/USBController_AVR8.o
+ .debug_abbrev  0x00001836      0x221 obj/USBInterrupt_AVR8.o
+ .debug_abbrev  0x00001a57       0x46 obj/Events.o
+ .debug_abbrev  0x00001a9d      0x1a9 obj/USBTask.o
+ .debug_abbrev  0x00001c46      0x296 obj/HIDClassDevice.o
+
+.debug_line     0x00000000     0x72fc
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000       0x1d C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ .debug_line    0x0000001d      0x5e5 obj/main.o
+ .debug_line    0x00000602      0x29c obj/snes.o
+ .debug_line    0x0000089e      0x1dd obj/gamepad.o
+ .debug_line    0x00000a7b      0x17f obj/descriptors.o
+ .debug_line    0x00000bfa      0x9ac obj/Endpoint_AVR8.o
+ .debug_line    0x000015a6     0x357f obj/EndpointStream_AVR8.o
+ .debug_line    0x00004b25      0xdd2 obj/DeviceStandardReq.o
+ .debug_line    0x000058f7      0x61b obj/USBController_AVR8.o
+ .debug_line    0x00005f12      0x8f6 obj/USBInterrupt_AVR8.o
+ .debug_line    0x00006808       0x59 obj/Events.o
+ .debug_line    0x00006861      0x247 obj/USBTask.o
+ .debug_line    0x00006aa8      0x854 obj/HIDClassDevice.o
+
+.debug_frame    0x00000000      0x7cc
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x90 obj/main.o
+ .debug_frame   0x00000090       0x34 obj/snes.o
+ .debug_frame   0x000000c4       0x54 obj/gamepad.o
+ .debug_frame   0x00000118       0x24 obj/descriptors.o
+ .debug_frame   0x0000013c       0x7c obj/Endpoint_AVR8.o
+ .debug_frame   0x000001b8      0x404 obj/EndpointStream_AVR8.o
+ .debug_frame   0x000005bc       0x3c obj/DeviceStandardReq.o
+ .debug_frame   0x000005f8       0x44 obj/USBController_AVR8.o
+ .debug_frame   0x0000063c       0x8c obj/USBInterrupt_AVR8.o
+ .debug_frame   0x000006c8       0x24 obj/Events.o
+ .debug_frame   0x000006ec       0x2c obj/USBTask.o
+ .debug_frame   0x00000718       0xb4 obj/HIDClassDevice.o
+
+.debug_str      0x00000000     0x2014
+ *(.debug_str)
+ .debug_str     0x00000000      0x262 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+ .debug_str     0x00000262     0x1db2 obj/main.o
+                                0x6d0 (size before relaxing)
+ .debug_str     0x00002014      0x276 obj/snes.o
+ .debug_str     0x00002014      0x2a0 obj/gamepad.o
+ .debug_str     0x00002014      0x6f6 obj/descriptors.o
+ .debug_str     0x00002014      0x692 obj/Endpoint_AVR8.o
+ .debug_str     0x00002014      0x8de obj/EndpointStream_AVR8.o
+ .debug_str     0x00002014      0xa44 obj/DeviceStandardReq.o
+ .debug_str     0x00002014      0x5bc obj/USBController_AVR8.o
+ .debug_str     0x00002014      0x55f obj/USBInterrupt_AVR8.o
+ .debug_str     0x00002014      0x21f obj/Events.o
+ .debug_str     0x00002014      0x3f7 obj/USBTask.o
+ .debug_str     0x00002014      0x7d1 obj/HIDClassDevice.o
+
+.debug_loc      0x00000000     0x3d3a
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x18b obj/main.o
+ .debug_loc     0x0000018b      0x15a obj/snes.o
+ .debug_loc     0x000002e5      0x16b obj/gamepad.o
+ .debug_loc     0x00000450       0x30 obj/descriptors.o
+ .debug_loc     0x00000480      0x3e8 obj/Endpoint_AVR8.o
+ .debug_loc     0x00000868     0x2a33 obj/EndpointStream_AVR8.o
+ .debug_loc     0x0000329b      0x3a6 obj/DeviceStandardReq.o
+ .debug_loc     0x00003641       0xe7 obj/USBController_AVR8.o
+ .debug_loc     0x00003728      0x2af obj/USBInterrupt_AVR8.o
+ .debug_loc     0x000039d7       0x62 obj/USBTask.o
+ .debug_loc     0x00003a39      0x301 obj/HIDClassDevice.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x00000000      0x548
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x38 obj/main.o
+ .debug_ranges  0x00000038       0x30 obj/snes.o
+ .debug_ranges  0x00000068       0x28 obj/gamepad.o
+ .debug_ranges  0x00000090       0x10 obj/descriptors.o
+ .debug_ranges  0x000000a0       0xd0 obj/Endpoint_AVR8.o
+ .debug_ranges  0x00000170      0x1e8 obj/EndpointStream_AVR8.o
+ .debug_ranges  0x00000358      0x128 obj/DeviceStandardReq.o
+ .debug_ranges  0x00000480       0x38 obj/USBController_AVR8.o
+ .debug_ranges  0x000004b8       0x20 obj/USBInterrupt_AVR8.o
+ .debug_ranges  0x000004d8       0x10 obj/Events.o
+ .debug_ranges  0x000004e8       0x10 obj/USBTask.o
+ .debug_ranges  0x000004f8       0x50 obj/HIDClassDevice.o
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(snestousb.elf elf32-avr)
+LOAD linker stubs
+
+Cross Reference Table
+
+Symbol                                            File
+CALLBACK_HID_Device_CreateHIDReport               obj/main.o
+                                                  obj/HIDClassDevice.o
+CALLBACK_HID_Device_ProcessHIDReport              obj/main.o
+CALLBACK_USB_GetDescriptor                        obj/descriptors.o
+                                                  obj/DeviceStandardReq.o
+EVENT_USB_Device_ConfigurationChanged             obj/main.o
+                                                  obj/DeviceStandardReq.o
+EVENT_USB_Device_Connect                          obj/Events.o
+                                                  obj/USBInterrupt_AVR8.o
+EVENT_USB_Device_ControlRequest                   obj/main.o
+                                                  obj/DeviceStandardReq.o
+EVENT_USB_Device_Disconnect                       obj/Events.o
+                                                  obj/USBInterrupt_AVR8.o
+EVENT_USB_Device_Reset                            obj/Events.o
+                                                  obj/USBInterrupt_AVR8.o
+EVENT_USB_Device_StartOfFrame                     obj/main.o
+                                                  obj/USBInterrupt_AVR8.o
+EVENT_USB_Device_Suspend                          obj/Events.o
+EVENT_USB_Device_WakeUp                           obj/Events.o
+Endpoint_ClearEndpoints                           obj/Endpoint_AVR8.o
+Endpoint_ClearStatusStage                         obj/Endpoint_AVR8.o
+                                                  obj/HIDClassDevice.o
+                                                  obj/DeviceStandardReq.o
+Endpoint_ConfigureEndpointTable                   obj/Endpoint_AVR8.o
+                                                  obj/HIDClassDevice.o
+Endpoint_ConfigureEndpoint_Prv                    obj/Endpoint_AVR8.o
+                                                  obj/USBInterrupt_AVR8.o
+                                                  obj/USBController_AVR8.o
+Endpoint_Discard_Stream                           obj/EndpointStream_AVR8.o
+Endpoint_Null_Stream                              obj/EndpointStream_AVR8.o
+Endpoint_Read_Control_EStream_BE                  obj/EndpointStream_AVR8.o
+Endpoint_Read_Control_EStream_LE                  obj/EndpointStream_AVR8.o
+Endpoint_Read_Control_Stream_BE                   obj/EndpointStream_AVR8.o
+Endpoint_Read_Control_Stream_LE                   obj/EndpointStream_AVR8.o
+Endpoint_Read_EStream_BE                          obj/EndpointStream_AVR8.o
+Endpoint_Read_EStream_LE                          obj/EndpointStream_AVR8.o
+Endpoint_Read_Stream_BE                           obj/EndpointStream_AVR8.o
+Endpoint_Read_Stream_LE                           obj/EndpointStream_AVR8.o
+Endpoint_WaitUntilReady                           obj/Endpoint_AVR8.o
+                                                  obj/EndpointStream_AVR8.o
+Endpoint_Write_Control_EStream_BE                 obj/EndpointStream_AVR8.o
+Endpoint_Write_Control_EStream_LE                 obj/EndpointStream_AVR8.o
+Endpoint_Write_Control_PStream_BE                 obj/EndpointStream_AVR8.o
+Endpoint_Write_Control_PStream_LE                 obj/EndpointStream_AVR8.o
+                                                  obj/DeviceStandardReq.o
+Endpoint_Write_Control_Stream_BE                  obj/EndpointStream_AVR8.o
+Endpoint_Write_Control_Stream_LE                  obj/EndpointStream_AVR8.o
+                                                  obj/HIDClassDevice.o
+                                                  obj/DeviceStandardReq.o
+Endpoint_Write_EStream_BE                         obj/EndpointStream_AVR8.o
+Endpoint_Write_EStream_LE                         obj/EndpointStream_AVR8.o
+Endpoint_Write_PStream_BE                         obj/EndpointStream_AVR8.o
+Endpoint_Write_PStream_LE                         obj/EndpointStream_AVR8.o
+Endpoint_Write_Stream_BE                          obj/EndpointStream_AVR8.o
+Endpoint_Write_Stream_LE                          obj/EndpointStream_AVR8.o
+                                                  obj/HIDClassDevice.o
+HID_Device_ConfigureEndpoints                     obj/HIDClassDevice.o
+                                                  obj/main.o
+HID_Device_ProcessControlRequest                  obj/HIDClassDevice.o
+                                                  obj/main.o
+HID_Device_USBTask                                obj/HIDClassDevice.o
+                                                  obj/main.o
+USB_ControlRequest                                obj/USBTask.o
+                                                  obj/HIDClassDevice.o
+                                                  obj/DeviceStandardReq.o
+                                                  obj/EndpointStream_AVR8.o
+                                                  obj/Endpoint_AVR8.o
+USB_DeviceState                                   obj/USBTask.o
+                                                  obj/HIDClassDevice.o
+                                                  obj/USBInterrupt_AVR8.o
+                                                  obj/USBController_AVR8.o
+                                                  obj/DeviceStandardReq.o
+                                                  obj/EndpointStream_AVR8.o
+                                                  obj/Endpoint_AVR8.o
+                                                  obj/main.o
+USB_Device_ConfigurationNumber                    obj/DeviceStandardReq.o
+                                                  obj/USBInterrupt_AVR8.o
+                                                  obj/USBController_AVR8.o
+USB_Device_CurrentlySelfPowered                   obj/DeviceStandardReq.o
+                                                  obj/USBController_AVR8.o
+USB_Device_ProcessControlRequest                  obj/DeviceStandardReq.o
+                                                  obj/USBTask.o
+USB_Device_RemoteWakeupEnabled                    obj/DeviceStandardReq.o
+                                                  obj/USBController_AVR8.o
+USB_Device_SendRemoteWakeup                       obj/Device_AVR8.o
+USB_Disable                                       obj/USBController_AVR8.o
+USB_Event_Stub                                    obj/Events.o
+USB_GetNextDescriptorComp                         obj/ConfigDescriptors.o
+USB_GetNextDescriptorOfType                       obj/ConfigDescriptors.o
+USB_GetNextDescriptorOfTypeAfter                  obj/ConfigDescriptors.o
+USB_GetNextDescriptorOfTypeBefore                 obj/ConfigDescriptors.o
+USB_INT_ClearAllInterrupts                        obj/USBInterrupt_AVR8.o
+                                                  obj/USBController_AVR8.o
+USB_INT_DisableAllInterrupts                      obj/USBInterrupt_AVR8.o
+                                                  obj/USBController_AVR8.o
+USB_Init                                          obj/USBController_AVR8.o
+                                                  obj/main.o
+USB_IsInitialized                                 obj/USBTask.o
+                                                  obj/USBController_AVR8.o
+USB_Options                                       obj/USBController_AVR8.o
+                                                  obj/USBInterrupt_AVR8.o
+                                                  obj/Device_AVR8.o
+USB_ResetInterface                                obj/USBController_AVR8.o
+USB_USBTask                                       obj/USBTask.o
+                                                  obj/EndpointStream_AVR8.o
+                                                  obj/main.o
+__DATA_REGION_LENGTH__                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__DATA_REGION_ORIGIN__                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__EEPROM_REGION_LENGTH__                          C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__FUSE_REGION_LENGTH__                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__TEXT_REGION_LENGTH__                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__TEXT_REGION_ORIGIN__                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__bad_interrupt                                   C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__bss_end                                         C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+__bss_start                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+__data_end                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+__data_load_start                                 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+__data_start                                      C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+__do_clear_bss                                    C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_clear_bss.o)
+                                                  obj/USBTask.o
+                                                  obj/USBController_AVR8.o
+                                                  obj/DeviceStandardReq.o
+                                                  obj/main.o
+__do_copy_data                                    C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_copy_data.o)
+                                                  obj/gamepad.o
+                                                  obj/main.o
+__heap_end                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__init                                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__mulhi3                                          C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_mulhi3.o)
+                                                  obj/gamepad.o
+__stack                                           C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_1                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_10                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_11                                       obj/USBInterrupt_AVR8.o
+                                                  C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_12                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_13                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_14                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_15                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_16                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_17                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_18                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_19                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_2                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_20                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_21                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_22                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_23                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_24                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_25                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_26                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_27                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_28                                       C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_3                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_4                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_5                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_6                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_7                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_8                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_9                                        C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vector_default                                  C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+__vectors                                         C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+_exit                                             C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+eeprom_read_byte                                  C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eerd_byte.o)
+                                                  obj/EndpointStream_AVR8.o
+eeprom_update_byte                                C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+                                                  obj/EndpointStream_AVR8.o
+eeprom_update_r18                                 C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libatmega16u2.a(eeupd_byte.o)
+exit                                              C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/avr35\libgcc.a(_exit.o)
+                                                  C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+gamepad_map                                       obj/gamepad.o
+                                                  obj/main.o
+main                                              obj/main.o
+                                                  C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35/crtatmega16u2.o
+memcmp                                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcmp.o)
+                                                  obj/HIDClassDevice.o
+memcpy                                            C:/Program Files/avrgcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr35\libc.a(memcpy.o)
+                                                  obj/HIDClassDevice.o
+snes_init                                         obj/snes.o
+                                                  obj/main.o
+snes_read_buttons                                 obj/snes.o
+                                                  obj/main.o

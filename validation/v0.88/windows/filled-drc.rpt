@@ -1,0 +1,17 @@
+** Drc report for SNEStoUSB.kicad_pcb **
+** Created on 2026-12-05T09:27:56 **
+** Report includes: Errors, Warnings **
+
+** Found 1 DRC violations **
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(124.7000 mm, 109.0000 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **

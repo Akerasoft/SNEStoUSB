@@ -1,0 +1,94 @@
+{
+  "status": "PROVISIONAL_CAD_CHECKS_PASS",
+  "flange_width_mm": 42,
+  "housing_width_mm": 39,
+  "outer_groove_width_mm": 37,
+  "three_contact_island_width_mm": 14,
+  "pin7_to_island_end_mm": 4.3,
+  "pin7_to_flange_end_mm": 8.25,
+  "contacts": [
+    {
+      "pin": 1,
+      "x_mm": 0,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    },
+    {
+      "pin": 2,
+      "x_mm": 4,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    },
+    {
+      "pin": 3,
+      "x_mm": 8,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    },
+    {
+      "pin": 4,
+      "x_mm": 12,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    },
+    {
+      "pin": 5,
+      "x_mm": 18.5,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    },
+    {
+      "pin": 6,
+      "x_mm": 22.5,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    },
+    {
+      "pin": 7,
+      "x_mm": 26.5,
+      "terminal_probe": "PASS",
+      "contact_bore_clear": "PASS",
+      "surrounding_plastic_ring_fraction": 1.0,
+      "front_approach_probe": "PASS"
+    }
+  ],
+  "valid_step_solids": 15,
+  "enclosure_opening_mm": [
+    46,
+    16.4
+  ],
+  "opening_center_x_mm": 33,
+  "nominal_lateral_clearance_mm": 2,
+  "envelope_intersections_mm3": {
+    "base_pcb": 0.0,
+    "lid_pcb": 0.0,
+    "base_connector": 0.0,
+    "lid_connector": 0.0,
+    "pcb_connector": 0.0,
+    "base_lid": 0.0
+  },
+  "detailed_connector_intersections_mm3": {
+    "base": 0.0,
+    "lid": 0.0
+  },
+  "base_stl_watertight": true,
+  "pcb_sha256": "4c9d36d96434ae13a25946787bca678e7a17ec1a295a7407c245d889cd4bdb41",
+  "step_sha256": "572082b43f2ff68f683c7616b917f076eebe7ec581ec21d197951405631a0d01",
+  "limitations": [
+    "Dimensions inferred and adjusted in response to user feedback; actual dimensions and plug fit unverified.",
+    "PCB reference is a rectangular solid, not a populated PCB; full assembly interference not assessed.",
+    "Macro syntax checked, not executed in FreeCAD; actual KiCad DRC/ERC and viewer pending."
+  ]
+}

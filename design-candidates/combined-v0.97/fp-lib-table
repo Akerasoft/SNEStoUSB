@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SNEStoUSB_USB")(type "KiCad")(uri "${KIPRJMOD}/footprints/SNEStoUSB_USB.pretty")(options "")(descr "Modified KiCad USB4085 footprint"))
+  (lib (name "SNEStoUSB_Local")(type "KiCad")(uri "${KIPRJMOD}/footprints/SNEStoUSB_Local.pretty")(options "")(descr "Project-local provisional footprints"))
+ (lib (name "Akerasoft_SNES")(type "KiCad")(uri "${KIPRJMOD}/Akerasoft_SNES.pretty")(options "")(descr "Akerasoft 2026; Fiverr-derived connector; CC BY 4.0 (owner authorization)"))
+)

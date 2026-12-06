@@ -1,0 +1,30 @@
+{
+  "status": "STATIC_PASS",
+  "schematic_sha256": "39cb6b5e2a6fd837205a45042ab6f20760a2e774552b7f11b5f4f92e19a7a63c",
+  "project_sha256": "cb0c08177a010361fd38a14ffdbc76528a40652c8e7775916b912e4cea41be13",
+  "strict_erc_policy_matches_active": true,
+  "erc_rules": 47,
+  "erc_exclusions": 0,
+  "symbol_library_registrations": [
+    "AVCC_Proposal",
+    "Draft",
+    "Nintendo"
+  ],
+  "footprint_library_registrations": [
+    "Nintendo",
+    "SNEStoUSB_Local",
+    "SNEStoUSB_USB"
+  ],
+  "symbol_instances_resolved": 22,
+  "local_footprint_instances_resolved": 18,
+  "global_footprint_instances_require_KiCad_installation": [
+    "Package_QFP:TQFP-32_7x7mm_P0.8mm",
+    "Button_Switch_SMD:SW_SPST_B3U-1000P",
+    "Button_Switch_SMD:SW_SPST_B3U-1000P",
+    "Package_TO_SOT_SMD:SOT-23-6"
+  ],
+  "limitations": [
+    "No KiCad ERC execution, symbol-equivalence check, or PCB routing validation.",
+    "Assertions require normal Python execution (not -O)."
+  ]
+}

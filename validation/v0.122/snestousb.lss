@@ -1,0 +1,4907 @@
+
+snestousb.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000022  00800100  00000f20  00000fb4  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         00000f20  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          00000010  00800122  00800122  00000fd6  2**0
+                  ALLOC
+  3 .comment      0000002f  00000000  00000000  00000fd6  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  00001008  2**2
+                  CONTENTS, READONLY, DEBUGGING
+  5 .debug_aranges 000002a8  00000000  00000000  00001048  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   00006003  00000000  00000000  000012f0  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00001e8b  00000000  00000000  000072f3  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   00007200  00000000  00000000  0000917e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  000007cc  00000000  00000000  00010380  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    00001fde  00000000  00000000  00010b4c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    00003d24  00000000  00000000  00012b2a  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000548  00000000  00000000  0001684e  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	6d c0       	rjmp	.+218    	; 0xdc <__ctors_end>
+   2:	00 00       	nop
+   4:	86 c0       	rjmp	.+268    	; 0x112 <__bad_interrupt>
+   6:	00 00       	nop
+   8:	84 c0       	rjmp	.+264    	; 0x112 <__bad_interrupt>
+   a:	00 00       	nop
+   c:	82 c0       	rjmp	.+260    	; 0x112 <__bad_interrupt>
+   e:	00 00       	nop
+  10:	80 c0       	rjmp	.+256    	; 0x112 <__bad_interrupt>
+  12:	00 00       	nop
+  14:	7e c0       	rjmp	.+252    	; 0x112 <__bad_interrupt>
+  16:	00 00       	nop
+  18:	7c c0       	rjmp	.+248    	; 0x112 <__bad_interrupt>
+  1a:	00 00       	nop
+  1c:	7a c0       	rjmp	.+244    	; 0x112 <__bad_interrupt>
+  1e:	00 00       	nop
+  20:	78 c0       	rjmp	.+240    	; 0x112 <__bad_interrupt>
+  22:	00 00       	nop
+  24:	76 c0       	rjmp	.+236    	; 0x112 <__bad_interrupt>
+  26:	00 00       	nop
+  28:	74 c0       	rjmp	.+232    	; 0x112 <__bad_interrupt>
+  2a:	00 00       	nop
+  2c:	fd c4       	rjmp	.+2554   	; 0xa28 <__vector_11>
+  2e:	00 00       	nop
+  30:	70 c0       	rjmp	.+224    	; 0x112 <__bad_interrupt>
+  32:	00 00       	nop
+  34:	6e c0       	rjmp	.+220    	; 0x112 <__bad_interrupt>
+  36:	00 00       	nop
+  38:	6c c0       	rjmp	.+216    	; 0x112 <__bad_interrupt>
+  3a:	00 00       	nop
+  3c:	6a c0       	rjmp	.+212    	; 0x112 <__bad_interrupt>
+  3e:	00 00       	nop
+  40:	68 c0       	rjmp	.+208    	; 0x112 <__bad_interrupt>
+  42:	00 00       	nop
+  44:	66 c0       	rjmp	.+204    	; 0x112 <__bad_interrupt>
+  46:	00 00       	nop
+  48:	64 c0       	rjmp	.+200    	; 0x112 <__bad_interrupt>
+  4a:	00 00       	nop
+  4c:	62 c0       	rjmp	.+196    	; 0x112 <__bad_interrupt>
+  4e:	00 00       	nop
+  50:	60 c0       	rjmp	.+192    	; 0x112 <__bad_interrupt>
+  52:	00 00       	nop
+  54:	5e c0       	rjmp	.+188    	; 0x112 <__bad_interrupt>
+  56:	00 00       	nop
+  58:	5c c0       	rjmp	.+184    	; 0x112 <__bad_interrupt>
+  5a:	00 00       	nop
+  5c:	5a c0       	rjmp	.+180    	; 0x112 <__bad_interrupt>
+  5e:	00 00       	nop
+  60:	58 c0       	rjmp	.+176    	; 0x112 <__bad_interrupt>
+  62:	00 00       	nop
+  64:	56 c0       	rjmp	.+172    	; 0x112 <__bad_interrupt>
+  66:	00 00       	nop
+  68:	54 c0       	rjmp	.+168    	; 0x112 <__bad_interrupt>
+  6a:	00 00       	nop
+  6c:	52 c0       	rjmp	.+164    	; 0x112 <__bad_interrupt>
+  6e:	00 00       	nop
+  70:	50 c0       	rjmp	.+160    	; 0x112 <__bad_interrupt>
+  72:	00 00       	nop
+
+00000074 <__trampolines_end>:
+  74:	09 02       	muls	r16, r25
+  76:	22 00       	.word	0x0022	; ????
+  78:	01 01       	movw	r0, r2
+  7a:	00 80       	ld	r0, Z
+  7c:	32 09       	sbc	r19, r2
+  7e:	04 00       	.word	0x0004	; ????
+  80:	00 01       	movw	r0, r0
+  82:	03 00       	.word	0x0003	; ????
+  84:	00 00       	nop
+  86:	09 21       	and	r16, r9
+  88:	11 01       	movw	r2, r2
+  8a:	00 01       	movw	r0, r0
+  8c:	22 34       	cpi	r18, 0x42	; 66
+  8e:	00 07       	cpc	r16, r16
+  90:	05 81       	ldd	r16, Z+5	; 0x05
+  92:	03 08       	sbc	r0, r3
+  94:	00 01       	movw	r0, r0
+
+00000096 <Device>:
+  96:	12 01 00 02 00 00 00 08 eb 03 43 20 50 00 00 00     ..........C P...
+  a6:	00 01                                               ..
+
+000000a8 <Report>:
+  a8:	05 01 09 05 a1 01 05 09 19 01 29 08 15 00 25 01     ..........)...%.
+  b8:	75 01 95 08 81 02 05 01 09 39 15 00 25 07 35 00     u........9..%.5.
+  c8:	46 3b 01 65 14 75 04 95 01 81 42 65 00 75 04 95     F;.e.u....Be.u..
+  d8:	01 81 03 c0                                         ....
+
+000000dc <__ctors_end>:
+  dc:	11 24       	eor	r1, r1
+  de:	1f be       	out	0x3f, r1	; 63
+  e0:	cf ef       	ldi	r28, 0xFF	; 255
+  e2:	d2 e0       	ldi	r29, 0x02	; 2
+  e4:	de bf       	out	0x3e, r29	; 62
+  e6:	cd bf       	out	0x3d, r28	; 61
+
+000000e8 <__do_copy_data>:
+  e8:	11 e0       	ldi	r17, 0x01	; 1
+
+000000ea <.Loc.1>:
+  ea:	a0 e0       	ldi	r26, 0x00	; 0
+
+000000ec <.Loc.2>:
+  ec:	b1 e0       	ldi	r27, 0x01	; 1
+
+000000ee <.Loc.3>:
+  ee:	e0 e2       	ldi	r30, 0x20	; 32
+
+000000f0 <.Loc.4>:
+  f0:	ff e0       	ldi	r31, 0x0F	; 15
+
+000000f2 <.Loc.5>:
+  f2:	02 c0       	rjmp	.+4      	; 0xf8 <.L__do_copy_data_start>
+
+000000f4 <.L__do_copy_data_loop>:
+  f4:	05 90       	lpm	r0, Z+
+
+000000f6 <.Loc.7>:
+  f6:	0d 92       	st	X+, r0
+
+000000f8 <.L__do_copy_data_start>:
+  f8:	a2 32       	cpi	r26, 0x22	; 34
+
+000000fa <.Loc.9>:
+  fa:	b1 07       	cpc	r27, r17
+
+000000fc <.Loc.10>:
+  fc:	d9 f7       	brne	.-10     	; 0xf4 <.L__do_copy_data_loop>
+
+000000fe <__do_clear_bss>:
+  fe:	21 e0       	ldi	r18, 0x01	; 1
+
+00000100 <.Loc.1>:
+ 100:	a2 e2       	ldi	r26, 0x22	; 34
+
+00000102 <.Loc.2>:
+ 102:	b1 e0       	ldi	r27, 0x01	; 1
+
+00000104 <.Loc.3>:
+ 104:	01 c0       	rjmp	.+2      	; 0x108 <.Loc.5>
+
+00000106 <.Loc.4>:
+ 106:	1d 92       	st	X+, r1
+
+00000108 <.Loc.5>:
+ 108:	a2 33       	cpi	r26, 0x32	; 50
+
+0000010a <.Loc.6>:
+ 10a:	b2 07       	cpc	r27, r18
+
+0000010c <.Loc.7>:
+ 10c:	e1 f7       	brne	.-8      	; 0x106 <.Loc.4>
+
+0000010e <L0>:
+ 10e:	02 d0       	rcall	.+4      	; 0x114 <main>
+ 110:	05 c7       	rjmp	.+3594   	; 0xf1c <_exit>
+
+00000112 <__bad_interrupt>:
+ 112:	76 cf       	rjmp	.-276    	; 0x0 <__vectors>
+
+00000114 <main>:
+#endif
+_Static_assert(sizeof(GamepadReport) == 2, "Input-only HID report must be two bytes");
+static uint8_t previous[sizeof(GamepadReport)];
+static USB_ClassInfo_HID_Device_t HID = {.Config={.InterfaceNumber=0,.ReportINEndpoint={.Address=GAMEPAD_EP,.Size=GAMEPAD_EPSIZE,.Banks=1},.PrevReportINBuffer=previous,.PrevReportINBufferSize=sizeof(previous)}};
+int main(void) {
+ MCUSR &= (uint8_t)~(1u << WDRF); wdt_disable(); clock_prescale_set(clock_div_2);
+ 114:	84 b7       	in	r24, 0x34	; 52
+ 116:	87 7f       	andi	r24, 0xF7	; 247
+ 118:	84 bf       	out	0x34, r24	; 52
+
+0000011a <.LBB17>:
+		);
+	}
+	else
+	{
+        uint8_t __temp_reg;
+		__asm__ __volatile__ (
+ 11a:	0f b6       	in	r0, 0x3f	; 63
+ 11c:	f8 94       	cli
+ 11e:	a8 95       	wdr
+ 120:	80 91 60 00 	lds	r24, 0x0060	; 0x800060 <.Ldebug_line0+0x7f96b4>
+ 124:	88 61       	ori	r24, 0x18	; 24
+ 126:	80 93 60 00 	sts	0x0060, r24	; 0x800060 <.Ldebug_line0+0x7f96b4>
+ 12a:	10 92 60 00 	sts	0x0060, r1	; 0x800060 <.Ldebug_line0+0x7f96b4>
+ 12e:	0f be       	out	0x3f, r0	; 63
+
+00000130 <.LBB19>:
+from 1 to 129. Thus, one does not need to use \c clock_div_t type as argument.
+*/
+void clock_prescale_set(clock_div_t __x)
+{
+    uint8_t __tmp = _BV(CLKPCE);
+    __asm__ __volatile__ (
+ 130:	80 e8       	ldi	r24, 0x80	; 128
+ 132:	91 e0       	ldi	r25, 0x01	; 1
+ 134:	0f b6       	in	r0, 0x3f	; 63
+ 136:	f8 94       	cli
+ 138:	80 93 61 00 	sts	0x0061, r24	; 0x800061 <.Ldebug_line0+0x7f96b5>
+ 13c:	90 93 61 00 	sts	0x0061, r25	; 0x800061 <.Ldebug_line0+0x7f96b5>
+ 140:	0f be       	out	0x3f, r0	; 63
+
+00000142 <.LBE19>:
+ snes_init(); USB_Init(USB_OPT_REG_ENABLED | USB_OPT_AUTO_PLL); GlobalInterruptEnable();
+ 142:	3b d0       	rcall	.+118    	; 0x1ba <snes_init>
+
+00000144 <.LVL2>:
+ 144:	80 e0       	ldi	r24, 0x00	; 0
+ 146:	55 d4       	rcall	.+2218   	; 0x9f2 <USB_Init>
+
+00000148 <.LBB21>:
+			static inline void GlobalInterruptEnable(void)
+			{
+				GCC_MEMORY_BARRIER();
+
+				#if (ARCH == ARCH_AVR8)
+				sei();
+ 148:	78 94       	sei
+
+0000014a <.L2>:
+ for (;;) { HID_Device_USBTask(&HID); USB_USBTask(); }
+ 14a:	80 e0       	ldi	r24, 0x00	; 0
+ 14c:	91 e0       	ldi	r25, 0x01	; 1
+ 14e:	14 d6       	rcall	.+3112   	; 0xd78 <HID_Device_USBTask>
+
+00000150 <.LVL4>:
+ 150:	17 d5       	rcall	.+2606   	; 0xb80 <USB_USBTask>
+
+00000152 <.LVL5>:
+ 152:	fb cf       	rjmp	.-10     	; 0x14a <.L2>
+
+00000154 <EVENT_USB_Device_ConfigurationChanged>:
+}
+void EVENT_USB_Device_ConfigurationChanged(void) { HID_Device_ConfigureEndpoints(&HID); USB_Device_EnableSOFEvents(); }
+ 154:	80 e0       	ldi	r24, 0x00	; 0
+ 156:	91 e0       	ldi	r25, 0x01	; 1
+ 158:	f7 d5       	rcall	.+3054   	; 0xd48 <HID_Device_ConfigureEndpoints>
+
+0000015a <.LBB23>:
+						break;
+					case USB_INT_EORSTI:
+						UDIEN  |= (1 << EORSTE);
+						break;
+					case USB_INT_SOFI:
+						UDIEN  |= (1 << SOFE);
+ 15a:	e2 ee       	ldi	r30, 0xE2	; 226
+ 15c:	f0 e0       	ldi	r31, 0x00	; 0
+ 15e:	80 81       	ld	r24, Z
+
+00000160 <.Loc.34>:
+ 160:	84 60       	ori	r24, 0x04	; 4
+ 162:	80 83       	st	Z, r24
+
+00000164 <.LBE23>:
+ 164:	08 95       	ret
+
+00000166 <EVENT_USB_Device_ControlRequest>:
+void EVENT_USB_Device_ControlRequest(void) { HID_Device_ProcessControlRequest(&HID); }
+ 166:	80 e0       	ldi	r24, 0x00	; 0
+ 168:	91 e0       	ldi	r25, 0x01	; 1
+ 16a:	23 c5       	rjmp	.+2630   	; 0xbb2 <HID_Device_ProcessControlRequest>
+
+0000016c <EVENT_USB_Device_StartOfFrame>:
+			 *  \param[in,out] HIDInterfaceInfo  Pointer to a structure containing a HID Class configuration and state.
+			 */
+			static inline void HID_Device_MillisecondElapsed(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo) ATTR_ALWAYS_INLINE ATTR_NON_NULL_PTR_ARG(1);
+			static inline void HID_Device_MillisecondElapsed(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo)
+			{
+				if (HIDInterfaceInfo->State.IdleMSRemaining)
+ 16c:	80 91 0e 01 	lds	r24, 0x010E	; 0x80010e <__DATA_REGION_ORIGIN__+0xe>
+ 170:	90 91 0f 01 	lds	r25, 0x010F	; 0x80010f <__DATA_REGION_ORIGIN__+0xf>
+
+00000174 <.Loc.45>:
+ 174:	00 97       	sbiw	r24, 0x00	; 0
+ 176:	29 f0       	breq	.+10     	; 0x182 <.L5>
+
+00000178 <.Loc.46>:
+				  HIDInterfaceInfo->State.IdleMSRemaining--;
+ 178:	01 97       	sbiw	r24, 0x01	; 1
+ 17a:	80 93 0e 01 	sts	0x010E, r24	; 0x80010e <__DATA_REGION_ORIGIN__+0xe>
+ 17e:	90 93 0f 01 	sts	0x010F, r25	; 0x80010f <__DATA_REGION_ORIGIN__+0xf>
+
+00000182 <.L5>:
+void EVENT_USB_Device_StartOfFrame(void) { HID_Device_MillisecondElapsed(&HID); }
+ 182:	08 95       	ret
+
+00000184 <CALLBACK_HID_Device_CreateHIDReport>:
+bool CALLBACK_HID_Device_CreateHIDReport(USB_ClassInfo_HID_Device_t* const info,uint8_t* const id,const uint8_t type,void* data,uint16_t* const size) {
+ 184:	0f 93       	push	r16
+
+00000186 <.LCFI0>:
+ 186:	1f 93       	push	r17
+
+00000188 <.LCFI1>:
+ 188:	cf 93       	push	r28
+
+0000018a <.LCFI2>:
+ 18a:	df 93       	push	r29
+
+0000018c <.LCFI3>:
+ 18c:	00 d0       	rcall	.+0      	; 0x18e <L0>
+
+0000018e <L0>:
+ 18e:	cd b7       	in	r28, 0x3d	; 61
+ 190:	de b7       	in	r29, 0x3e	; 62
+
+00000192 <.LCFI5>:
+ 192:	29 83       	std	Y+1, r18	; 0x01
+ 194:	3a 83       	std	Y+2, r19	; 0x02
+
+00000196 <.Loc.52>:
+ (void)info; (void)id; (void)type; *(GamepadReport*)data=gamepad_map(snes_read_buttons()); *size=sizeof(GamepadReport); return false;
+ 196:	19 d0       	rcall	.+50     	; 0x1ca <snes_read_buttons>
+
+00000198 <.LVL12>:
+ 198:	3d d0       	rcall	.+122    	; 0x214 <gamepad_map>
+
+0000019a <.LVL13>:
+ 19a:	e9 81       	ldd	r30, Y+1	; 0x01
+ 19c:	fa 81       	ldd	r31, Y+2	; 0x02
+ 19e:	80 83       	st	Z, r24
+ 1a0:	91 83       	std	Z+1, r25	; 0x01
+
+000001a2 <.Loc.58>:
+ 1a2:	82 e0       	ldi	r24, 0x02	; 2
+ 1a4:	f8 01       	movw	r30, r16
+ 1a6:	80 83       	st	Z, r24
+ 1a8:	11 82       	std	Z+1, r1	; 0x01
+
+000001aa <.Loc.60>:
+}
+ 1aa:	80 e0       	ldi	r24, 0x00	; 0
+ 1ac:	0f 90       	pop	r0
+ 1ae:	0f 90       	pop	r0
+ 1b0:	df 91       	pop	r29
+ 1b2:	cf 91       	pop	r28
+ 1b4:	1f 91       	pop	r17
+ 1b6:	0f 91       	pop	r16
+
+000001b8 <.LVL14>:
+ 1b8:	08 95       	ret
+
+000001ba <snes_init>:
+#define SNES_LATCH_LOW()  (PORTD &= (uint8_t)~(1u << SNES_LATCH_BIT))
+
+void snes_init(void)
+{
+    /* Clock and latch are outputs; data is input with pull-up enabled. */
+    DDRD |= (1u << SNES_CLOCK_BIT) | (1u << SNES_LATCH_BIT);
+ 1ba:	8a b1       	in	r24, 0x0a	; 10
+
+000001bc <.Loc.2>:
+ 1bc:	83 60       	ori	r24, 0x03	; 3
+ 1be:	8a b9       	out	0x0a, r24	; 10
+
+000001c0 <.Loc.3>:
+    DDRD &= (uint8_t)~(1u << SNES_DATA_BIT);
+ 1c0:	52 98       	cbi	0x0a, 2	; 10
+
+000001c2 <.Loc.5>:
+    PORTD |= (1u << SNES_DATA_BIT);
+ 1c2:	5a 9a       	sbi	0x0b, 2	; 11
+
+000001c4 <.Loc.7>:
+    SNES_CLOCK_HIGH();
+ 1c4:	58 9a       	sbi	0x0b, 0	; 11
+
+000001c6 <.Loc.8>:
+    SNES_LATCH_LOW();
+ 1c6:	59 98       	cbi	0x0b, 1	; 11
+
+000001c8 <.Loc.9>:
+}
+ 1c8:	08 95       	ret
+
+000001ca <snes_read_buttons>:
+uint16_t snes_read_buttons(void)
+{
+    uint16_t result = 0;
+
+    /* Latch controller button states into its shift register. */
+    SNES_LATCH_HIGH();
+ 1ca:	59 9a       	sbi	0x0b, 1	; 11
+
+000001cc <.LBB9>:
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(__builtin_ceil(__builtin_fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 1cc:	60 e2       	ldi	r22, 0x20	; 32
+
+000001ce <.L11>:
+ 1ce:	6a 95       	dec	r22
+ 1d0:	f1 f7       	brne	.-4      	; 0x1ce <.L11>
+
+000001d2 <.LBE9>:
+    _delay_us(12);
+    SNES_LATCH_LOW();
+ 1d2:	59 98       	cbi	0x0b, 1	; 11
+
+000001d4 <.LBB11>:
+ 1d4:	20 e0       	ldi	r18, 0x00	; 0
+ 1d6:	30 e0       	ldi	r19, 0x00	; 0
+
+000001d8 <.Loc.27>:
+    SNES_LATCH_LOW();
+}
+
+uint16_t snes_read_buttons(void)
+{
+    uint16_t result = 0;
+ 1d8:	c9 01       	movw	r24, r18
+
+000001da <.LBB16>:
+    SNES_LATCH_LOW();
+
+    /* SNES serial data is active-low; bit 1 means pressed in this API. */
+    for (uint8_t bit = 0; bit < 16; ++bit) {
+        if ((PIND & (1u << SNES_DATA_BIT)) == 0 && bit < 12) {
+            result |= (uint16_t)(1u << bit);
+ 1da:	41 e0       	ldi	r20, 0x01	; 1
+ 1dc:	50 e0       	ldi	r21, 0x00	; 0
+
+000001de <.L4>:
+    _delay_us(12);
+    SNES_LATCH_LOW();
+
+    /* SNES serial data is active-low; bit 1 means pressed in this API. */
+    for (uint8_t bit = 0; bit < 16; ++bit) {
+        if ((PIND & (1u << SNES_DATA_BIT)) == 0 && bit < 12) {
+ 1de:	4a 99       	sbic	0x09, 2	; 9
+ 1e0:	0b c0       	rjmp	.+22     	; 0x1f8 <.L3>
+
+000001e2 <.Loc.31>:
+ 1e2:	2c 30       	cpi	r18, 0x0C	; 12
+ 1e4:	48 f4       	brcc	.+18     	; 0x1f8 <.L3>
+
+000001e6 <.Loc.32>:
+            result |= (uint16_t)(1u << bit);
+ 1e6:	ba 01       	movw	r22, r20
+ 1e8:	02 2e       	mov	r0, r18
+ 1ea:	02 c0       	rjmp	.+4      	; 0x1f0 <.L21>
+
+000001ec <.L12>:
+ 1ec:	66 0f       	add	r22, r22
+ 1ee:	77 1f       	adc	r23, r23
+
+000001f0 <.L21>:
+ 1f0:	0a 94       	dec	r0
+ 1f2:	e2 f7       	brpl	.-8      	; 0x1ec <.L12>
+
+000001f4 <.Loc.34>:
+ 1f4:	86 2b       	or	r24, r22
+
+000001f6 <.LVL5>:
+ 1f6:	97 2b       	or	r25, r23
+
+000001f8 <.L3>:
+        }
+
+        SNES_CLOCK_LOW();
+ 1f8:	58 98       	cbi	0x0b, 0	; 11
+
+000001fa <.LBB12>:
+ 1fa:	60 e1       	ldi	r22, 0x10	; 16
+
+000001fc <.L13>:
+ 1fc:	6a 95       	dec	r22
+ 1fe:	f1 f7       	brne	.-4      	; 0x1fc <.L13>
+
+00000200 <.LBE12>:
+        _delay_us(6);
+        SNES_CLOCK_HIGH();
+ 200:	58 9a       	sbi	0x0b, 0	; 11
+
+00000202 <.LBB14>:
+ 202:	60 e1       	ldi	r22, 0x10	; 16
+
+00000204 <.L14>:
+ 204:	6a 95       	dec	r22
+ 206:	f1 f7       	brne	.-4      	; 0x204 <.L14>
+
+00000208 <.LBE14>:
+    SNES_LATCH_HIGH();
+    _delay_us(12);
+    SNES_LATCH_LOW();
+
+    /* SNES serial data is active-low; bit 1 means pressed in this API. */
+    for (uint8_t bit = 0; bit < 16; ++bit) {
+ 208:	2f 5f       	subi	r18, 0xFF	; 255
+ 20a:	3f 4f       	sbci	r19, 0xFF	; 255
+
+0000020c <.LVL11>:
+ 20c:	20 31       	cpi	r18, 0x10	; 16
+ 20e:	31 05       	cpc	r19, r1
+ 210:	31 f7       	brne	.-52     	; 0x1de <.L4>
+
+00000212 <.LBE16>:
+        SNES_CLOCK_HIGH();
+        _delay_us(6);
+    }
+
+    return result;
+}
+ 212:	08 95       	ret
+
+00000214 <gamepad_map>:
+/* Copyright (c) Akerasoft 2026 */
+/* Licensed under the LUFA-style modified MIT terms; see firmware/LICENSE.txt. */
+#include "gamepad.h"
+#include "snes.h"
+GamepadReport gamepad_map(uint16_t p) {
+ 214:	cf 92       	push	r12
+
+00000216 <.LCFI0>:
+ 216:	df 92       	push	r13
+
+00000218 <.LCFI1>:
+ 218:	ef 92       	push	r14
+
+0000021a <.LCFI2>:
+ 21a:	ff 92       	push	r15
+
+0000021c <.LCFI3>:
+ 21c:	0f 93       	push	r16
+
+0000021e <.LCFI4>:
+ 21e:	1f 93       	push	r17
+
+00000220 <.LCFI5>:
+ 220:	cf 93       	push	r28
+
+00000222 <.LCFI6>:
+ 222:	df 93       	push	r29
+
+00000224 <.LCFI7>:
+ 224:	cd b7       	in	r28, 0x3d	; 61
+ 226:	de b7       	in	r29, 0x3e	; 62
+
+00000228 <.LCFI8>:
+ 228:	28 97       	sbiw	r28, 0x08	; 8
+
+0000022a <.LCFI9>:
+ 22a:	0f b6       	in	r0, 0x3f	; 63
+ 22c:	f8 94       	cli
+ 22e:	de bf       	out	0x3e, r29	; 62
+ 230:	0f be       	out	0x3f, r0	; 63
+ 232:	cd bf       	out	0x3d, r28	; 61
+
+00000234 <.Loc.2>:
+    const uint8_t order[] = {SNES_B,SNES_A,SNES_Y,SNES_X,SNES_L,SNES_R,SNES_SELECT,SNES_START};
+ 234:	28 e0       	ldi	r18, 0x08	; 8
+ 236:	e0 e1       	ldi	r30, 0x10	; 16
+ 238:	f1 e0       	ldi	r31, 0x01	; 1
+ 23a:	de 01       	movw	r26, r28
+ 23c:	11 96       	adiw	r26, 0x01	; 1
+
+0000023e <.L01>:
+ 23e:	01 90       	ld	r0, Z+
+ 240:	0d 92       	st	X+, r0
+ 242:	2a 95       	dec	r18
+ 244:	e1 f7       	brne	.-8      	; 0x23e <.L01>
+
+00000246 <.LBB2>:
+    GamepadReport r = {0,8};
+    for (uint8_t i=0;i<8;i++) if (p & (1u<<order[i])) r.buttons |= (uint8_t)(1u << i);
+ 246:	fe 01       	movw	r30, r28
+ 248:	31 96       	adiw	r30, 0x01	; 1
+
+0000024a <.LBE2>:
+/* Copyright (c) Akerasoft 2026 */
+/* Licensed under the LUFA-style modified MIT terms; see firmware/LICENSE.txt. */
+#include "gamepad.h"
+#include "snes.h"
+GamepadReport gamepad_map(uint16_t p) {
+    const uint8_t order[] = {SNES_B,SNES_A,SNES_Y,SNES_X,SNES_L,SNES_R,SNES_SELECT,SNES_START};
+ 24a:	60 e0       	ldi	r22, 0x00	; 0
+ 24c:	70 e0       	ldi	r23, 0x00	; 0
+
+0000024e <.Loc.9>:
+    GamepadReport r = {0,8};
+ 24e:	a0 e0       	ldi	r26, 0x00	; 0
+
+00000250 <.LBB3>:
+    for (uint8_t i=0;i<8;i++) if (p & (1u<<order[i])) r.buttons |= (uint8_t)(1u << i);
+ 250:	7b 01       	movw	r14, r22
+ 252:	e3 94       	inc	r14
+
+00000254 <.L3>:
+ 254:	21 91       	ld	r18, Z+
+
+00000256 <.Loc.13>:
+ 256:	67 01       	movw	r12, r14
+ 258:	02 c0       	rjmp	.+4      	; 0x25e <.L21>
+
+0000025a <.L11>:
+ 25a:	cc 0c       	add	r12, r12
+ 25c:	dd 1c       	adc	r13, r13
+
+0000025e <.L21>:
+ 25e:	2a 95       	dec	r18
+ 260:	e2 f7       	brpl	.-8      	; 0x25a <.L11>
+ 262:	96 01       	movw	r18, r12
+
+00000264 <.Loc.14>:
+ 264:	28 23       	and	r18, r24
+ 266:	39 23       	and	r19, r25
+
+00000268 <.Loc.15>:
+ 268:	23 2b       	or	r18, r19
+ 26a:	39 f0       	breq	.+14     	; 0x27a <.L2>
+
+0000026c <.Loc.16>:
+ 26c:	2e 2d       	mov	r18, r14
+ 26e:	06 2e       	mov	r0, r22
+ 270:	01 c0       	rjmp	.+2      	; 0x274 <.L22>
+
+00000272 <.L12>:
+ 272:	22 0f       	add	r18, r18
+
+00000274 <.L22>:
+ 274:	0a 94       	dec	r0
+ 276:	ea f7       	brpl	.-6      	; 0x272 <.L12>
+
+00000278 <.Loc.18>:
+ 278:	a2 2b       	or	r26, r18
+
+0000027a <.L2>:
+ 27a:	6f 5f       	subi	r22, 0xFF	; 255
+ 27c:	7f 4f       	sbci	r23, 0xFF	; 255
+
+0000027e <.LVL4>:
+ 27e:	68 30       	cpi	r22, 0x08	; 8
+ 280:	71 05       	cpc	r23, r1
+ 282:	41 f7       	brne	.-48     	; 0x254 <.L3>
+
+00000284 <.LBE3>:
+    int x = !!(p&(1u<<SNES_RIGHT)) - !!(p&(1u<<SNES_LEFT));
+    int y = !!(p&(1u<<SNES_DOWN)) - !!(p&(1u<<SNES_UP));
+ 284:	85 fb       	bst	r24, 5
+ 286:	44 27       	eor	r20, r20
+ 288:	40 f9       	bld	r20, 0
+ 28a:	50 e0       	ldi	r21, 0x00	; 0
+
+0000028c <.Loc.28>:
+ 28c:	84 fb       	bst	r24, 4
+ 28e:	00 27       	eor	r16, r16
+ 290:	00 f9       	bld	r16, 0
+ 292:	10 e0       	ldi	r17, 0x00	; 0
+
+00000294 <.Loc.29>:
+ 294:	40 1b       	sub	r20, r16
+ 296:	51 0b       	sbc	r21, r17
+
+00000298 <.Loc.30>:
+#include "snes.h"
+GamepadReport gamepad_map(uint16_t p) {
+    const uint8_t order[] = {SNES_B,SNES_A,SNES_Y,SNES_X,SNES_L,SNES_R,SNES_SELECT,SNES_START};
+    GamepadReport r = {0,8};
+    for (uint8_t i=0;i<8;i++) if (p & (1u<<order[i])) r.buttons |= (uint8_t)(1u << i);
+    int x = !!(p&(1u<<SNES_RIGHT)) - !!(p&(1u<<SNES_LEFT));
+ 298:	87 fb       	bst	r24, 7
+ 29a:	22 27       	eor	r18, r18
+ 29c:	20 f9       	bld	r18, 0
+
+0000029e <.Loc.31>:
+ 29e:	86 fb       	bst	r24, 6
+ 2a0:	99 27       	eor	r25, r25
+ 2a2:	90 f9       	bld	r25, 0
+
+000002a4 <.Loc.32>:
+ 2a4:	29 1b       	sub	r18, r25
+ 2a6:	33 0b       	sbc	r19, r19
+
+000002a8 <.Loc.33>:
+    int y = !!(p&(1u<<SNES_DOWN)) - !!(p&(1u<<SNES_UP));
+    static const uint8_t hats[3][3] = {{7,0,1},{6,8,2},{5,4,3}};
+    r.hat = hats[y+1][x+1];
+ 2a8:	ca 01       	movw	r24, r20
+
+000002aa <.LVL5>:
+ 2aa:	01 96       	adiw	r24, 0x01	; 1
+ 2ac:	63 e0       	ldi	r22, 0x03	; 3
+
+000002ae <.LVL6>:
+ 2ae:	70 e0       	ldi	r23, 0x00	; 0
+ 2b0:	0e d6       	rcall	.+3100   	; 0xece <__mulhi3>
+ 2b2:	88 5e       	subi	r24, 0xE8	; 232
+ 2b4:	9e 4f       	sbci	r25, 0xFE	; 254
+ 2b6:	28 0f       	add	r18, r24
+ 2b8:	39 1f       	adc	r19, r25
+
+000002ba <.LVL7>:
+    return r;
+}
+ 2ba:	8a 2f       	mov	r24, r26
+ 2bc:	f9 01       	movw	r30, r18
+ 2be:	91 81       	ldd	r25, Z+1	; 0x01
+ 2c0:	28 96       	adiw	r28, 0x08	; 8
+ 2c2:	0f b6       	in	r0, 0x3f	; 63
+ 2c4:	f8 94       	cli
+ 2c6:	de bf       	out	0x3e, r29	; 62
+ 2c8:	0f be       	out	0x3f, r0	; 63
+ 2ca:	cd bf       	out	0x3d, r28	; 61
+ 2cc:	df 91       	pop	r29
+ 2ce:	cf 91       	pop	r28
+ 2d0:	1f 91       	pop	r17
+ 2d2:	0f 91       	pop	r16
+ 2d4:	ff 90       	pop	r15
+ 2d6:	ef 90       	pop	r14
+ 2d8:	df 90       	pop	r13
+ 2da:	cf 90       	pop	r12
+ 2dc:	08 95       	ret
+
+000002de <CALLBACK_USB_GetDescriptor>:
+ .Config={.Header={sizeof(USB_Descriptor_Configuration_Header_t),DTYPE_Configuration},.TotalConfigurationSize=sizeof(ConfigurationDescriptor),.TotalInterfaces=1,.ConfigurationNumber=1,.ConfigurationStrIndex=NO_DESCRIPTOR,.ConfigAttributes=USB_CONFIG_ATTR_RESERVED,.MaxPowerConsumption=USB_CONFIG_POWER_MA(100)},
+ .Interface={.Header={sizeof(USB_Descriptor_Interface_t),DTYPE_Interface},.InterfaceNumber=0,.AlternateSetting=0,.TotalEndpoints=1,.Class=HID_CSCP_HIDClass,.SubClass=HID_CSCP_NonBootSubclass,.Protocol=HID_CSCP_NonBootProtocol,.InterfaceStrIndex=NO_DESCRIPTOR},
+ .HID={.Header={sizeof(USB_HID_Descriptor_HID_t),HID_DTYPE_HID},.HIDSpec=VERSION_BCD(1,1,1),.CountryCode=0,.TotalReportDescriptors=1,.HIDReportType=HID_DTYPE_Report,.HIDReportLength=sizeof(Report)},
+ .Endpoint={.Header={sizeof(USB_Descriptor_Endpoint_t),DTYPE_Endpoint},.EndpointAddress=GAMEPAD_EP,.Attributes=EP_TYPE_INTERRUPT | ENDPOINT_ATTR_NO_SYNC | ENDPOINT_USAGE_DATA,.EndpointSize=GAMEPAD_EPSIZE,.PollingIntervalMS=1}
+};
+uint16_t CALLBACK_USB_GetDescriptor(const uint16_t wValue,const uint16_t wIndex,const void** const address) {
+ 2de:	29 2f       	mov	r18, r25
+
+000002e0 <.Loc.2>:
+ (void)wIndex;
+ switch(wValue>>8) {
+ 2e0:	89 2f       	mov	r24, r25
+
+000002e2 <.LVL1>:
+ 2e2:	90 e0       	ldi	r25, 0x00	; 0
+
+000002e4 <.Loc.6>:
+ 2e4:	21 32       	cpi	r18, 0x21	; 33
+ 2e6:	a9 f0       	breq	.+42     	; 0x312 <.L4>
+ 2e8:	82 32       	cpi	r24, 0x22	; 34
+ 2ea:	91 05       	cpc	r25, r1
+ 2ec:	68 f4       	brcc	.+26     	; 0x308 <.L3>
+ 2ee:	81 30       	cpi	r24, 0x01	; 1
+ 2f0:	91 05       	cpc	r25, r1
+ 2f2:	99 f0       	breq	.+38     	; 0x31a <.L5>
+ 2f4:	82 30       	cpi	r24, 0x02	; 2
+ 2f6:	91 05       	cpc	r25, r1
+ 2f8:	a1 f4       	brne	.+40     	; 0x322 <.L7>
+ 2fa:	24 e7       	ldi	r18, 0x74	; 116
+ 2fc:	30 e0       	ldi	r19, 0x00	; 0
+
+000002fe <.Loc.7>:
+ case DTYPE_Device: *address=&Device; return sizeof(Device);
+ case DTYPE_Configuration: *address=&Configuration; return sizeof(Configuration);
+ 2fe:	82 e2       	ldi	r24, 0x22	; 34
+
+00000300 <.L2>:
+ .Endpoint={.Header={sizeof(USB_Descriptor_Endpoint_t),DTYPE_Endpoint},.EndpointAddress=GAMEPAD_EP,.Attributes=EP_TYPE_INTERRUPT | ENDPOINT_ATTR_NO_SYNC | ENDPOINT_USAGE_DATA,.EndpointSize=GAMEPAD_EPSIZE,.PollingIntervalMS=1}
+};
+uint16_t CALLBACK_USB_GetDescriptor(const uint16_t wValue,const uint16_t wIndex,const void** const address) {
+ (void)wIndex;
+ switch(wValue>>8) {
+ case DTYPE_Device: *address=&Device; return sizeof(Device);
+ 300:	fa 01       	movw	r30, r20
+ 302:	20 83       	st	Z, r18
+ 304:	31 83       	std	Z+1, r19	; 0x01
+
+00000306 <.Loc.9>:
+ case DTYPE_Configuration: *address=&Configuration; return sizeof(Configuration);
+ case HID_DTYPE_HID: *address=&Configuration.HID; return sizeof(Configuration.HID);
+ case HID_DTYPE_Report: *address=Report; return sizeof(Report);
+ default: *address=NULL; return NO_DESCRIPTOR;
+ }
+}
+ 306:	08 95       	ret
+
+00000308 <.L3>:
+ .HID={.Header={sizeof(USB_HID_Descriptor_HID_t),HID_DTYPE_HID},.HIDSpec=VERSION_BCD(1,1,1),.CountryCode=0,.TotalReportDescriptors=1,.HIDReportType=HID_DTYPE_Report,.HIDReportLength=sizeof(Report)},
+ .Endpoint={.Header={sizeof(USB_Descriptor_Endpoint_t),DTYPE_Endpoint},.EndpointAddress=GAMEPAD_EP,.Attributes=EP_TYPE_INTERRUPT | ENDPOINT_ATTR_NO_SYNC | ENDPOINT_USAGE_DATA,.EndpointSize=GAMEPAD_EPSIZE,.PollingIntervalMS=1}
+};
+uint16_t CALLBACK_USB_GetDescriptor(const uint16_t wValue,const uint16_t wIndex,const void** const address) {
+ (void)wIndex;
+ switch(wValue>>8) {
+ 308:	61 f4       	brne	.+24     	; 0x322 <.L7>
+ 30a:	28 ea       	ldi	r18, 0xA8	; 168
+ 30c:	30 e0       	ldi	r19, 0x00	; 0
+
+0000030e <.Loc.11>:
+ case DTYPE_Device: *address=&Device; return sizeof(Device);
+ case DTYPE_Configuration: *address=&Configuration; return sizeof(Configuration);
+ case HID_DTYPE_HID: *address=&Configuration.HID; return sizeof(Configuration.HID);
+ case HID_DTYPE_Report: *address=Report; return sizeof(Report);
+ 30e:	84 e3       	ldi	r24, 0x34	; 52
+ 310:	f7 cf       	rjmp	.-18     	; 0x300 <.L2>
+
+00000312 <.L4>:
+ .HID={.Header={sizeof(USB_HID_Descriptor_HID_t),HID_DTYPE_HID},.HIDSpec=VERSION_BCD(1,1,1),.CountryCode=0,.TotalReportDescriptors=1,.HIDReportType=HID_DTYPE_Report,.HIDReportLength=sizeof(Report)},
+ .Endpoint={.Header={sizeof(USB_Descriptor_Endpoint_t),DTYPE_Endpoint},.EndpointAddress=GAMEPAD_EP,.Attributes=EP_TYPE_INTERRUPT | ENDPOINT_ATTR_NO_SYNC | ENDPOINT_USAGE_DATA,.EndpointSize=GAMEPAD_EPSIZE,.PollingIntervalMS=1}
+};
+uint16_t CALLBACK_USB_GetDescriptor(const uint16_t wValue,const uint16_t wIndex,const void** const address) {
+ (void)wIndex;
+ switch(wValue>>8) {
+ 312:	26 e8       	ldi	r18, 0x86	; 134
+ 314:	30 e0       	ldi	r19, 0x00	; 0
+
+00000316 <.Loc.13>:
+ case DTYPE_Device: *address=&Device; return sizeof(Device);
+ case DTYPE_Configuration: *address=&Configuration; return sizeof(Configuration);
+ case HID_DTYPE_HID: *address=&Configuration.HID; return sizeof(Configuration.HID);
+ 316:	89 e0       	ldi	r24, 0x09	; 9
+ 318:	f3 cf       	rjmp	.-26     	; 0x300 <.L2>
+
+0000031a <.L5>:
+ .HID={.Header={sizeof(USB_HID_Descriptor_HID_t),HID_DTYPE_HID},.HIDSpec=VERSION_BCD(1,1,1),.CountryCode=0,.TotalReportDescriptors=1,.HIDReportType=HID_DTYPE_Report,.HIDReportLength=sizeof(Report)},
+ .Endpoint={.Header={sizeof(USB_Descriptor_Endpoint_t),DTYPE_Endpoint},.EndpointAddress=GAMEPAD_EP,.Attributes=EP_TYPE_INTERRUPT | ENDPOINT_ATTR_NO_SYNC | ENDPOINT_USAGE_DATA,.EndpointSize=GAMEPAD_EPSIZE,.PollingIntervalMS=1}
+};
+uint16_t CALLBACK_USB_GetDescriptor(const uint16_t wValue,const uint16_t wIndex,const void** const address) {
+ (void)wIndex;
+ switch(wValue>>8) {
+ 31a:	26 e9       	ldi	r18, 0x96	; 150
+ 31c:	30 e0       	ldi	r19, 0x00	; 0
+ 31e:	82 e1       	ldi	r24, 0x12	; 18
+ 320:	ef cf       	rjmp	.-34     	; 0x300 <.L2>
+
+00000322 <.L7>:
+ 322:	20 e0       	ldi	r18, 0x00	; 0
+ 324:	30 e0       	ldi	r19, 0x00	; 0
+
+00000326 <.Loc.15>:
+ case DTYPE_Device: *address=&Device; return sizeof(Device);
+ case DTYPE_Configuration: *address=&Configuration; return sizeof(Configuration);
+ case HID_DTYPE_HID: *address=&Configuration.HID; return sizeof(Configuration.HID);
+ case HID_DTYPE_Report: *address=Report; return sizeof(Report);
+ default: *address=NULL; return NO_DESCRIPTOR;
+ 326:	80 e0       	ldi	r24, 0x00	; 0
+ 328:	eb cf       	rjmp	.-42     	; 0x300 <.L2>
+
+0000032a <Endpoint_ConfigureEndpoint_Prv>:
+		UEIENX  = 0;
+		UEINTX  = 0;
+		UECFG1X = 0;
+		Endpoint_DisableEndpoint();
+	}
+}
+ 32a:	98 2f       	mov	r25, r24
+
+0000032c <.L2>:
+ 32c:	95 30       	cpi	r25, 0x05	; 5
+ 32e:	28 f0       	brcs	.+10     	; 0x33a <.L7>
+
+00000330 <.LBB58>:
+ 330:	8f 70       	andi	r24, 0x0F	; 15
+
+00000332 <.LVL3>:
+ 332:	80 93 e9 00 	sts	0x00E9, r24	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000336 <.LBE58>:
+ 336:	81 e0       	ldi	r24, 0x01	; 1
+ 338:	08 95       	ret
+
+0000033a <.L7>:
+ 33a:	90 93 e9 00 	sts	0x00E9, r25	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+0000033e <.LBE49>:
+ 33e:	24 2f       	mov	r18, r20
+
+00000340 <.Loc.24>:
+ 340:	76 2f       	mov	r23, r22
+
+00000342 <.Loc.25>:
+ 342:	50 e0       	ldi	r21, 0x00	; 0
+
+00000344 <.Loc.26>:
+ 344:	98 17       	cp	r25, r24
+ 346:	31 f0       	breq	.+12     	; 0x354 <.L3>
+
+00000348 <.LVL7>:
+ 348:	70 91 ec 00 	lds	r23, 0x00EC	; 0x8000ec <.Ldebug_line0+0x7f9740>
+
+0000034c <.LVL8>:
+ 34c:	20 91 ed 00 	lds	r18, 0x00ED	; 0x8000ed <.Ldebug_line0+0x7f9741>
+
+00000350 <.LVL9>:
+ 350:	50 91 f0 00 	lds	r21, 0x00F0	; 0x8000f0 <.Ldebug_line0+0x7f9744>
+
+00000354 <.L3>:
+ 354:	21 fd       	sbrc	r18, 1
+ 356:	02 c0       	rjmp	.+4      	; 0x35c <.L4>
+
+00000358 <.L6>:
+ 358:	9f 5f       	subi	r25, 0xFF	; 255
+
+0000035a <.Loc.37>:
+ 35a:	e8 cf       	rjmp	.-48     	; 0x32c <.L2>
+
+0000035c <.L4>:
+ 35c:	30 91 eb 00 	lds	r19, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+ 360:	3e 7f       	andi	r19, 0xFE	; 254
+ 362:	30 93 eb 00 	sts	0x00EB, r19	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000366 <.LBE51>:
+ 366:	30 91 ed 00 	lds	r19, 0x00ED	; 0x8000ed <.Ldebug_line0+0x7f9741>
+ 36a:	3d 7f       	andi	r19, 0xFD	; 253
+ 36c:	30 93 ed 00 	sts	0x00ED, r19	; 0x8000ed <.Ldebug_line0+0x7f9741>
+
+00000370 <.LBB53>:
+ 370:	30 91 eb 00 	lds	r19, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000374 <.Loc.47>:
+ 374:	31 60       	ori	r19, 0x01	; 1
+ 376:	30 93 eb 00 	sts	0x00EB, r19	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+0000037a <.LBE53>:
+ 37a:	70 93 ec 00 	sts	0x00EC, r23	; 0x8000ec <.Ldebug_line0+0x7f9740>
+
+0000037e <.Loc.50>:
+ 37e:	20 93 ed 00 	sts	0x00ED, r18	; 0x8000ed <.Ldebug_line0+0x7f9741>
+
+00000382 <.Loc.52>:
+ 382:	50 93 f0 00 	sts	0x00F0, r21	; 0x8000f0 <.Ldebug_line0+0x7f9744>
+
+00000386 <.LBB55>:
+ 386:	20 91 ee 00 	lds	r18, 0x00EE	; 0x8000ee <.Ldebug_line0+0x7f9742>
+
+0000038a <.LBE55>:
+ 38a:	27 fd       	sbrc	r18, 7
+ 38c:	e5 cf       	rjmp	.-54     	; 0x358 <.L6>
+
+0000038e <.Loc.60>:
+ 38e:	80 e0       	ldi	r24, 0x00	; 0
+
+00000390 <.LBE57>:
+ 390:	08 95       	ret
+
+00000392 <Endpoint_ConfigureEndpointTable>:
+ 392:	1f 93       	push	r17
+
+00000394 <.LCFI0>:
+ 394:	cf 93       	push	r28
+
+00000396 <.LCFI1>:
+ 396:	df 93       	push	r29
+
+00000398 <.LCFI2>:
+ 398:	00 d0       	rcall	.+0      	; 0x39a <L0>
+
+0000039a <L0>:
+ 39a:	0f 92       	push	r0
+
+0000039c <.LCFI3>:
+ 39c:	cd b7       	in	r28, 0x3d	; 61
+ 39e:	de b7       	in	r29, 0x3e	; 62
+
+000003a0 <.LCFI4>:
+ 3a0:	69 83       	std	Y+1, r22	; 0x01
+
+000003a2 <.LBB61>:
+ 3a2:	8a 83       	std	Y+2, r24	; 0x02
+ 3a4:	9b 83       	std	Y+3, r25	; 0x03
+
+000003a6 <.Loc.68>:
+ 3a6:	10 e0       	ldi	r17, 0x00	; 0
+
+000003a8 <.L11>:
+ 3a8:	b9 81       	ldd	r27, Y+1	; 0x01
+ 3aa:	1b 13       	cpse	r17, r27
+ 3ac:	02 c0       	rjmp	.+4      	; 0x3b2 <.L20>
+
+000003ae <.LBE61>:
+ 3ae:	81 e0       	ldi	r24, 0x01	; 1
+ 3b0:	11 c0       	rjmp	.+34     	; 0x3d4 <.L10>
+
+000003b2 <.L20>:
+ 3b2:	aa 81       	ldd	r26, Y+2	; 0x02
+ 3b4:	bb 81       	ldd	r27, Y+3	; 0x03
+ 3b6:	9c 91       	ld	r25, X
+
+000003b8 <.Loc.73>:
+ 3b8:	91 11       	cpse	r25, r1
+ 3ba:	07 c0       	rjmp	.+14     	; 0x3ca <.L12>
+
+000003bc <.L18>:
+ 3bc:	1f 5f       	subi	r17, 0xFF	; 255
+
+000003be <.Loc.75>:
+ 3be:	ea 81       	ldd	r30, Y+2	; 0x02
+ 3c0:	fb 81       	ldd	r31, Y+3	; 0x03
+ 3c2:	35 96       	adiw	r30, 0x05	; 5
+ 3c4:	ea 83       	std	Y+2, r30	; 0x02
+ 3c6:	fb 83       	std	Y+3, r31	; 0x03
+ 3c8:	ef cf       	rjmp	.-34     	; 0x3a8 <.L11>
+
+000003ca <.L12>:
+ 3ca:	89 2f       	mov	r24, r25
+ 3cc:	8f 70       	andi	r24, 0x0F	; 15
+
+000003ce <.LVL21>:
+ 3ce:	85 30       	cpi	r24, 0x05	; 5
+ 3d0:	40 f0       	brcs	.+16     	; 0x3e2 <.L13>
+
+000003d2 <.L19>:
+ 3d2:	80 e0       	ldi	r24, 0x00	; 0
+
+000003d4 <.L10>:
+ 3d4:	0f 90       	pop	r0
+ 3d6:	0f 90       	pop	r0
+ 3d8:	0f 90       	pop	r0
+ 3da:	df 91       	pop	r29
+ 3dc:	cf 91       	pop	r28
+ 3de:	1f 91       	pop	r17
+
+000003e0 <.LVL23>:
+ 3e0:	08 95       	ret
+
+000003e2 <.L13>:
+ 3e2:	aa 81       	ldd	r26, Y+2	; 0x02
+ 3e4:	bb 81       	ldd	r27, Y+3	; 0x03
+ 3e6:	11 96       	adiw	r26, 0x01	; 1
+ 3e8:	ed 91       	ld	r30, X+
+ 3ea:	fd 91       	ld	r31, X+
+ 3ec:	6d 91       	ld	r22, X+
+
+000003ee <.LBB70>:
+ 3ee:	2c 91       	ld	r18, X
+
+000003f0 <.Loc.89>:
+ 3f0:	56 e0       	ldi	r21, 0x06	; 6
+
+000003f2 <.Loc.90>:
+ 3f2:	22 30       	cpi	r18, 0x02	; 2
+ 3f4:	08 f4       	brcc	.+2      	; 0x3f8 <.L15>
+
+000003f6 <.Loc.91>:
+ 3f6:	52 e0       	ldi	r21, 0x02	; 2
+
+000003f8 <.L15>:
+ 3f8:	28 e0       	ldi	r18, 0x08	; 8
+ 3fa:	30 e0       	ldi	r19, 0x00	; 0
+
+000003fc <.Loc.97>:
+ 3fc:	40 e0       	ldi	r20, 0x00	; 0
+
+000003fe <.L16>:
+ 3fe:	2e 17       	cp	r18, r30
+ 400:	3f 07       	cpc	r19, r31
+ 402:	68 f0       	brcs	.+26     	; 0x41e <.L17>
+
+00000404 <.LVL27>:
+ 404:	42 95       	swap	r20
+ 406:	40 7f       	andi	r20, 0xF0	; 240
+
+00000408 <.LBE64>:
+ 408:	45 2b       	or	r20, r21
+ 40a:	62 95       	swap	r22
+ 40c:	66 0f       	add	r22, r22
+ 40e:	66 0f       	add	r22, r22
+ 410:	60 7c       	andi	r22, 0xC0	; 192
+ 412:	97 fd       	sbrc	r25, 7
+ 414:	61 60       	ori	r22, 0x01	; 1
+ 416:	89 df       	rcall	.-238    	; 0x32a <Endpoint_ConfigureEndpoint_Prv>
+
+00000418 <.LBE70>:
+ 418:	81 11       	cpse	r24, r1
+ 41a:	d0 cf       	rjmp	.-96     	; 0x3bc <.L18>
+ 41c:	da cf       	rjmp	.-76     	; 0x3d2 <.L19>
+
+0000041e <.L17>:
+ 41e:	4f 5f       	subi	r20, 0xFF	; 255
+
+00000420 <.Loc.106>:
+ 420:	22 0f       	add	r18, r18
+ 422:	33 1f       	adc	r19, r19
+
+00000424 <.LVL31>:
+ 424:	ec cf       	rjmp	.-40     	; 0x3fe <.L16>
+
+00000426 <Endpoint_ClearStatusStage>:
+
+void Endpoint_ClearStatusStage(void)
+{
+	if (USB_ControlRequest.bmRequestType & REQDIR_DEVICETOHOST)
+ 426:	80 91 29 01 	lds	r24, 0x0129	; 0x800129 <USB_ControlRequest>
+ 42a:	87 ff       	sbrs	r24, 7
+ 42c:	13 c0       	rjmp	.+38     	; 0x454 <.L27>
+
+0000042e <.L26>:
+			 *  \return Boolean \c true if current endpoint is has received an OUT packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsOUTReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsOUTReceived(void)
+			{
+				return ((UEINTX & (1 << RXOUTI)) ? true : false);
+ 42e:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000432 <.LBE79>:
+	{
+		while (!(Endpoint_IsOUTReceived()))
+ 432:	82 ff       	sbrs	r24, 2
+ 434:	06 c0       	rjmp	.+12     	; 0x442 <.L29>
+
+00000436 <.LBB81>:
+			 */
+			static inline void Endpoint_ClearOUT(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearOUT(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << RXOUTI) | (1 << FIFOCON));
+ 436:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 43a:	8b 77       	andi	r24, 0x7B	; 123
+
+0000043c <.L38>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ 43c:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000440 <.Loc.147>:
+				#else
+					UEINTX &= ~(1 << TXINI);
+				#endif
+			}
+ 440:	08 95       	ret
+
+00000442 <.L29>:
+		{
+			if (USB_DeviceState == DEVICE_STATE_Unattached)
+ 442:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+00000446 <.Loc.150>:
+ 446:	81 11       	cpse	r24, r1
+ 448:	f2 cf       	rjmp	.-28     	; 0x42e <.L26>
+
+0000044a <.L25>:
+			  return;
+		}
+
+		Endpoint_ClearIN();
+	}
+}
+ 44a:	08 95       	ret
+
+0000044c <.L30>:
+	}
+	else
+	{
+		while (!(Endpoint_IsINReady()))
+		{
+			if (USB_DeviceState == DEVICE_STATE_Unattached)
+ 44c:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+00000450 <.Loc.154>:
+ 450:	81 15       	cp	r24, r1
+ 452:	d9 f3       	breq	.-10     	; 0x44a <.L25>
+
+00000454 <.L27>:
+			 *  \return Boolean \c true if the current endpoint is ready for an IN packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsINReady(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsINReady(void)
+			{
+				return ((UEINTX & (1 << TXINI)) ? true : false);
+ 454:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000458 <.LBE86>:
+
+		Endpoint_ClearOUT();
+	}
+	else
+	{
+		while (!(Endpoint_IsINReady()))
+ 458:	80 ff       	sbrs	r24, 0
+ 45a:	f8 cf       	rjmp	.-16     	; 0x44c <.L30>
+
+0000045c <.LBB88>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ 45c:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 460:	8e 77       	andi	r24, 0x7E	; 126
+ 462:	ec cf       	rjmp	.-40     	; 0x43c <.L38>
+
+00000464 <Endpoint_WaitUntilReady>:
+			 *  \return Current USB frame number from the USB controller.
+			 */
+			static inline uint16_t USB_Device_GetFrameNumber(void) ATTR_ALWAYS_INLINE ATTR_WARN_UNUSED_RESULT;
+			static inline uint16_t USB_Device_GetFrameNumber(void)
+			{
+				return UDFNUM;
+ 464:	20 91 e4 00 	lds	r18, 0x00E4	; 0x8000e4 <.Ldebug_line0+0x7f9738>
+ 468:	30 91 e5 00 	lds	r19, 0x00E5	; 0x8000e5 <.Ldebug_line0+0x7f9739>
+
+0000046c <.LVL37>:
+ 46c:	95 e6       	ldi	r25, 0x65	; 101
+
+0000046e <.L44>:
+ 46e:	a9 01       	movw	r20, r18
+
+00000470 <.L43>:
+			 *  \return The currently selected endpoint's direction, as a \c ENDPOINT_DIR_* mask.
+			 */
+			static inline uint8_t Endpoint_GetEndpointDirection(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline uint8_t Endpoint_GetEndpointDirection(void)
+			{
+				return (UECFG0X & (1 << EPDIR)) ? ENDPOINT_DIR_IN : ENDPOINT_DIR_OUT;
+ 470:	20 91 ec 00 	lds	r18, 0x00EC	; 0x8000ec <.Ldebug_line0+0x7f9740>
+ 474:	82 2f       	mov	r24, r18
+ 476:	81 70       	andi	r24, 0x01	; 1
+
+00000478 <.Loc.178>:
+ 478:	20 ff       	sbrs	r18, 0
+ 47a:	06 c0       	rjmp	.+12     	; 0x488 <.L40>
+
+0000047c <.LBB94>:
+			 *  \return Boolean \c true if the current endpoint is ready for an IN packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsINReady(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsINReady(void)
+			{
+				return ((UEINTX & (1 << TXINI)) ? true : false);
+ 47c:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000480 <.LBE94>:
+
+	for (;;)
+	{
+		if (Endpoint_GetEndpointDirection() == ENDPOINT_DIR_IN)
+		{
+			if (Endpoint_IsINReady())
+ 480:	80 ff       	sbrs	r24, 0
+ 482:	06 c0       	rjmp	.+12     	; 0x490 <.L42>
+
+00000484 <.Loc.184>:
+			  return ENDPOINT_READYWAIT_NoError;
+ 484:	80 e0       	ldi	r24, 0x00	; 0
+ 486:	08 95       	ret
+
+00000488 <.L40>:
+			 *  \return Boolean \c true if current endpoint is has received an OUT packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsOUTReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsOUTReceived(void)
+			{
+				return ((UEINTX & (1 << RXOUTI)) ? true : false);
+ 488:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000048c <.LBE96>:
+		}
+		else
+		{
+			if (Endpoint_IsOUTReceived())
+ 48c:	22 fd       	sbrc	r18, 2
+ 48e:	1a c0       	rjmp	.+52     	; 0x4c4 <.L39>
+
+00000490 <.L42>:
+			  return ENDPOINT_READYWAIT_NoError;
+		}
+
+		uint8_t USB_DeviceState_LCL = USB_DeviceState;
+ 490:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+00000494 <.LVL40>:
+
+		if (USB_DeviceState_LCL == DEVICE_STATE_Unattached)
+ 494:	81 15       	cp	r24, r1
+ 496:	89 f0       	breq	.+34     	; 0x4ba <.L46>
+
+00000498 <.Loc.194>:
+		  return ENDPOINT_READYWAIT_DeviceDisconnected;
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+ 498:	85 30       	cpi	r24, 0x05	; 5
+ 49a:	89 f0       	breq	.+34     	; 0x4be <.L47>
+
+0000049c <.LBB98>:
+			 *  \return Boolean \c true if the currently selected endpoint is stalled, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsStalled(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsStalled(void)
+			{
+				return ((UECONX & (1 << STALLRQ)) ? true : false);
+ 49c:	80 91 eb 00 	lds	r24, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+000004a0 <.LBE98>:
+		  return ENDPOINT_READYWAIT_BusSuspended;
+		else if (Endpoint_IsStalled())
+ 4a0:	85 fd       	sbrc	r24, 5
+ 4a2:	0f c0       	rjmp	.+30     	; 0x4c2 <.L48>
+
+000004a4 <.LBB100>:
+ 4a4:	20 91 e4 00 	lds	r18, 0x00E4	; 0x8000e4 <.Ldebug_line0+0x7f9738>
+ 4a8:	30 91 e5 00 	lds	r19, 0x00E5	; 0x8000e5 <.Ldebug_line0+0x7f9739>
+
+000004ac <.LBE100>:
+		  return ENDPOINT_READYWAIT_EndpointStalled;
+
+		uint16_t CurrentFrameNumber = USB_Device_GetFrameNumber();
+
+		if (CurrentFrameNumber != PreviousFrameNumber)
+ 4ac:	42 17       	cp	r20, r18
+ 4ae:	53 07       	cpc	r21, r19
+ 4b0:	f9 f2       	breq	.-66     	; 0x470 <.L43>
+
+000004b2 <.LVL43>:
+		{
+			PreviousFrameNumber = CurrentFrameNumber;
+
+			if (!(TimeoutMSRem--))
+ 4b2:	91 50       	subi	r25, 0x01	; 1
+
+000004b4 <.LVL44>:
+ 4b4:	e1 f6       	brne	.-72     	; 0x46e <.L44>
+
+000004b6 <.Loc.213>:
+			  return ENDPOINT_READYWAIT_Timeout;
+ 4b6:	84 e0       	ldi	r24, 0x04	; 4
+ 4b8:	08 95       	ret
+
+000004ba <.L46>:
+		}
+
+		uint8_t USB_DeviceState_LCL = USB_DeviceState;
+
+		if (USB_DeviceState_LCL == DEVICE_STATE_Unattached)
+		  return ENDPOINT_READYWAIT_DeviceDisconnected;
+ 4ba:	82 e0       	ldi	r24, 0x02	; 2
+
+000004bc <.LVL46>:
+ 4bc:	08 95       	ret
+
+000004be <.L47>:
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+		  return ENDPOINT_READYWAIT_BusSuspended;
+ 4be:	83 e0       	ldi	r24, 0x03	; 3
+
+000004c0 <.LVL48>:
+ 4c0:	08 95       	ret
+
+000004c2 <.L48>:
+		else if (Endpoint_IsStalled())
+		  return ENDPOINT_READYWAIT_EndpointStalled;
+ 4c2:	81 e0       	ldi	r24, 0x01	; 1
+
+000004c4 <.L39>:
+
+			if (!(TimeoutMSRem--))
+			  return ENDPOINT_READYWAIT_Timeout;
+		}
+	}
+}
+ 4c4:	08 95       	ret
+
+000004c6 <Endpoint_Write_Stream_LE>:
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+		  return ENDPOINT_RWCSTREAM_BusSuspended;
+	}
+
+	return ENDPOINT_RWCSTREAM_NoError;
+}
+ 4c6:	af 92       	push	r10
+
+000004c8 <.LCFI14>:
+ 4c8:	bf 92       	push	r11
+
+000004ca <.LCFI15>:
+ 4ca:	cf 92       	push	r12
+
+000004cc <.LCFI16>:
+ 4cc:	df 92       	push	r13
+
+000004ce <.LCFI17>:
+ 4ce:	ef 92       	push	r14
+
+000004d0 <.LCFI18>:
+ 4d0:	ff 92       	push	r15
+
+000004d2 <.LCFI19>:
+ 4d2:	1f 93       	push	r17
+
+000004d4 <.LCFI20>:
+ 4d4:	cf 93       	push	r28
+
+000004d6 <.LCFI21>:
+ 4d6:	df 93       	push	r29
+
+000004d8 <.LCFI22>:
+ 4d8:	7c 01       	movw	r14, r24
+ 4da:	eb 01       	movw	r28, r22
+ 4dc:	6a 01       	movw	r12, r20
+
+000004de <.LVL26>:
+ 4de:	c2 df       	rcall	.-124    	; 0x464 <Endpoint_WaitUntilReady>
+
+000004e0 <.LVL27>:
+ 4e0:	18 2f       	mov	r17, r24
+
+000004e2 <.LVL28>:
+ 4e2:	81 11       	cpse	r24, r1
+ 4e4:	23 c0       	rjmp	.+70     	; 0x52c <.L25>
+
+000004e6 <.Loc.98>:
+ 4e6:	c1 14       	cp	r12, r1
+ 4e8:	d1 04       	cpc	r13, r1
+ 4ea:	39 f0       	breq	.+14     	; 0x4fa <.L27>
+
+000004ec <.Loc.100>:
+ 4ec:	f6 01       	movw	r30, r12
+ 4ee:	80 81       	ld	r24, Z
+ 4f0:	91 81       	ldd	r25, Z+1	; 0x01
+
+000004f2 <.Loc.102>:
+ 4f2:	c8 1b       	sub	r28, r24
+ 4f4:	d9 0b       	sbc	r29, r25
+
+000004f6 <.Loc.103>:
+ 4f6:	e8 0e       	add	r14, r24
+ 4f8:	f9 1e       	adc	r15, r25
+
+000004fa <.L27>:
+ 4fa:	a1 2c       	mov	r10, r1
+ 4fc:	b1 2c       	mov	r11, r1
+
+000004fe <.L28>:
+ 4fe:	20 97       	sbiw	r28, 0x00	; 0
+ 500:	a9 f0       	breq	.+42     	; 0x52c <.L25>
+
+00000502 <.L31>:
+ 502:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000506 <.LBE280>:
+ 506:	85 fd       	sbrc	r24, 5
+ 508:	21 c0       	rjmp	.+66     	; 0x54c <.L29>
+
+0000050a <.LBB282>:
+ 50a:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 50e:	8e 77       	andi	r24, 0x7E	; 126
+ 510:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000514 <.LBE282>:
+ 514:	35 d3       	rcall	.+1642   	; 0xb80 <USB_USBTask>
+
+00000516 <.LVL33>:
+ 516:	c1 14       	cp	r12, r1
+ 518:	d1 04       	cpc	r13, r1
+ 51a:	99 f0       	breq	.+38     	; 0x542 <.L30>
+
+0000051c <.Loc.118>:
+ 51c:	f6 01       	movw	r30, r12
+ 51e:	80 81       	ld	r24, Z
+ 520:	91 81       	ldd	r25, Z+1	; 0x01
+ 522:	8a 0d       	add	r24, r10
+ 524:	9b 1d       	adc	r25, r11
+ 526:	80 83       	st	Z, r24
+ 528:	91 83       	std	Z+1, r25	; 0x01
+
+0000052a <.Loc.120>:
+ 52a:	15 e0       	ldi	r17, 0x05	; 5
+
+0000052c <.L25>:
+ 52c:	81 2f       	mov	r24, r17
+ 52e:	df 91       	pop	r29
+ 530:	cf 91       	pop	r28
+ 532:	1f 91       	pop	r17
+ 534:	ff 90       	pop	r15
+ 536:	ef 90       	pop	r14
+ 538:	df 90       	pop	r13
+ 53a:	cf 90       	pop	r12
+
+0000053c <.LVL34>:
+ 53c:	bf 90       	pop	r11
+ 53e:	af 90       	pop	r10
+ 540:	08 95       	ret
+
+00000542 <.L30>:
+ 542:	90 df       	rcall	.-224    	; 0x464 <Endpoint_WaitUntilReady>
+
+00000544 <.LVL36>:
+ 544:	81 15       	cp	r24, r1
+ 546:	e9 f2       	breq	.-70     	; 0x502 <.L31>
+
+00000548 <.Loc.127>:
+ 548:	18 2f       	mov	r17, r24
+ 54a:	f0 cf       	rjmp	.-32     	; 0x52c <.L25>
+
+0000054c <.L29>:
+ 54c:	f7 01       	movw	r30, r14
+ 54e:	81 91       	ld	r24, Z+
+ 550:	7f 01       	movw	r14, r30
+
+00000552 <.LBB284>:
+ 552:	80 93 f1 00 	sts	0x00F1, r24	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+00000556 <.LBE284>:
+ 556:	21 97       	sbiw	r28, 0x01	; 1
+
+00000558 <.LVL40>:
+ 558:	ff ef       	ldi	r31, 0xFF	; 255
+ 55a:	af 1a       	sub	r10, r31
+ 55c:	bf 0a       	sbc	r11, r31
+ 55e:	cf cf       	rjmp	.-98     	; 0x4fe <.L28>
+
+00000560 <Endpoint_Write_Control_Stream_LE>:
+ 560:	fc 01       	movw	r30, r24
+
+00000562 <.LVL204>:
+ 562:	80 91 2f 01 	lds	r24, 0x012F	; 0x80012f <USB_ControlRequest+0x6>
+
+00000566 <.LVL205>:
+ 566:	90 91 30 01 	lds	r25, 0x0130	; 0x800130 <USB_ControlRequest+0x7>
+
+0000056a <.Loc.611>:
+ 56a:	86 17       	cp	r24, r22
+ 56c:	97 07       	cpc	r25, r23
+ 56e:	20 f0       	brcs	.+8      	; 0x578 <.L146>
+
+00000570 <.Loc.612>:
+ 570:	61 15       	cp	r22, r1
+ 572:	71 05       	cpc	r23, r1
+ 574:	61 f0       	breq	.+24     	; 0x58e <.L147>
+
+00000576 <.L148>:
+ 576:	cb 01       	movw	r24, r22
+
+00000578 <.L146>:
+ 578:	40 e0       	ldi	r20, 0x00	; 0
+
+0000057a <.L152>:
+ 57a:	00 97       	sbiw	r24, 0x00	; 0
+ 57c:	71 f4       	brne	.+28     	; 0x59a <.L157>
+
+0000057e <.Loc.617>:
+ 57e:	41 11       	cpse	r20, r1
+ 580:	0c c0       	rjmp	.+24     	; 0x59a <.L157>
+
+00000582 <.L170>:
+ 582:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000586 <.LBE342>:
+ 586:	82 ff       	sbrs	r24, 2
+ 588:	34 c0       	rjmp	.+104    	; 0x5f2 <.L158>
+
+0000058a <.Loc.623>:
+ 58a:	80 e0       	ldi	r24, 0x00	; 0
+ 58c:	08 95       	ret
+
+0000058e <.L147>:
+ 58e:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 592:	8e 77       	andi	r24, 0x7E	; 126
+ 594:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000598 <.Loc.628>:
+ 598:	ee cf       	rjmp	.-36     	; 0x576 <.L148>
+
+0000059a <.L157>:
+ 59a:	20 91 28 01 	lds	r18, 0x0128	; 0x800128 <USB_DeviceState>
+
+0000059e <.LVL210>:
+ 59e:	21 15       	cp	r18, r1
+ 5a0:	a1 f1       	breq	.+104    	; 0x60a <.L162>
+
+000005a2 <.Loc.634>:
+ 5a2:	25 30       	cpi	r18, 0x05	; 5
+ 5a4:	a1 f1       	breq	.+104    	; 0x60e <.L163>
+
+000005a6 <.LBB347>:
+ 5a6:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000005aa <.LBE347>:
+ 5aa:	23 fd       	sbrc	r18, 3
+ 5ac:	2c c0       	rjmp	.+88     	; 0x606 <.L164>
+
+000005ae <.LBB349>:
+ 5ae:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000005b2 <.LBE349>:
+ 5b2:	22 fd       	sbrc	r18, 2
+ 5b4:	e6 cf       	rjmp	.-52     	; 0x582 <.L170>
+
+000005b6 <.LBB351>:
+ 5b6:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000005ba <.LBE351>:
+ 5ba:	20 ff       	sbrs	r18, 0
+ 5bc:	de cf       	rjmp	.-68     	; 0x57a <.L152>
+
+000005be <.LBB353>:
+ 5be:	20 91 f2 00 	lds	r18, 0x00F2	; 0x8000f2 <.Ldebug_line0+0x7f9746>
+ 5c2:	30 e0       	ldi	r19, 0x00	; 0
+
+000005c4 <.L153>:
+ 5c4:	00 97       	sbiw	r24, 0x00	; 0
+ 5c6:	19 f0       	breq	.+6      	; 0x5ce <.L154>
+
+000005c8 <.Loc.659>:
+ 5c8:	28 30       	cpi	r18, 0x08	; 8
+ 5ca:	31 05       	cpc	r19, r1
+ 5cc:	58 f0       	brcs	.+22     	; 0x5e4 <.L155>
+
+000005ce <.L154>:
+ 5ce:	41 e0       	ldi	r20, 0x01	; 1
+ 5d0:	28 30       	cpi	r18, 0x08	; 8
+ 5d2:	31 05       	cpc	r19, r1
+ 5d4:	09 f0       	breq	.+2      	; 0x5d8 <.L156>
+ 5d6:	40 e0       	ldi	r20, 0x00	; 0
+
+000005d8 <.L156>:
+ 5d8:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000005dc <.LVL214>:
+ 5dc:	2e 77       	andi	r18, 0x7E	; 126
+ 5de:	20 93 e8 00 	sts	0x00E8, r18	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000005e2 <.Loc.667>:
+ 5e2:	cb cf       	rjmp	.-106    	; 0x57a <.L152>
+
+000005e4 <.L155>:
+ 5e4:	41 91       	ld	r20, Z+
+
+000005e6 <.LBB358>:
+ 5e6:	40 93 f1 00 	sts	0x00F1, r20	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+000005ea <.LBE358>:
+ 5ea:	01 97       	sbiw	r24, 0x01	; 1
+
+000005ec <.Loc.677>:
+ 5ec:	2f 5f       	subi	r18, 0xFF	; 255
+ 5ee:	3f 4f       	sbci	r19, 0xFF	; 255
+
+000005f0 <.LVL219>:
+ 5f0:	e9 cf       	rjmp	.-46     	; 0x5c4 <.L153>
+
+000005f2 <.L158>:
+ 5f2:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+000005f6 <.LVL221>:
+ 5f6:	81 15       	cp	r24, r1
+ 5f8:	41 f0       	breq	.+16     	; 0x60a <.L162>
+
+000005fa <.Loc.685>:
+ 5fa:	85 30       	cpi	r24, 0x05	; 5
+ 5fc:	41 f0       	breq	.+16     	; 0x60e <.L163>
+
+000005fe <.LBB361>:
+ 5fe:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000602 <.LBE361>:
+ 602:	83 ff       	sbrs	r24, 3
+ 604:	be cf       	rjmp	.-132    	; 0x582 <.L170>
+
+00000606 <.L164>:
+ 606:	81 e0       	ldi	r24, 0x01	; 1
+
+00000608 <.LBE363>:
+ 608:	08 95       	ret
+
+0000060a <.L162>:
+ 60a:	82 e0       	ldi	r24, 0x02	; 2
+ 60c:	08 95       	ret
+
+0000060e <.L163>:
+ 60e:	83 e0       	ldi	r24, 0x03	; 3
+ 610:	08 95       	ret
+
+00000612 <Endpoint_Write_Control_PStream_LE>:
+
+#if defined(TEMPLATE_FUNC_NAME)
+
+uint8_t TEMPLATE_FUNC_NAME (const void* const Buffer,
+                            uint16_t Length)
+{
+ 612:	fc 01       	movw	r30, r24
+
+00000614 <.LVL279>:
+	uint8_t* DataStream     = ((uint8_t*)Buffer + TEMPLATE_BUFFER_OFFSET(Length));
+	bool     LastPacketFull = false;
+
+	if (Length > USB_ControlRequest.wLength)
+ 614:	80 91 2f 01 	lds	r24, 0x012F	; 0x80012f <USB_ControlRequest+0x6>
+
+00000618 <.LVL280>:
+ 618:	90 91 30 01 	lds	r25, 0x0130	; 0x800130 <USB_ControlRequest+0x7>
+
+0000061c <.Loc.934>:
+ 61c:	86 17       	cp	r24, r22
+ 61e:	97 07       	cpc	r25, r23
+ 620:	20 f0       	brcs	.+8      	; 0x62a <.L258>
+
+00000622 <.Loc.935>:
+	  Length = USB_ControlRequest.wLength;
+	else if (!(Length))
+ 622:	61 15       	cp	r22, r1
+ 624:	71 05       	cpc	r23, r1
+ 626:	61 f0       	breq	.+24     	; 0x640 <.L259>
+
+00000628 <.L260>:
+
+#if defined(TEMPLATE_FUNC_NAME)
+
+uint8_t TEMPLATE_FUNC_NAME (const void* const Buffer,
+                            uint16_t Length)
+{
+ 628:	cb 01       	movw	r24, r22
+
+0000062a <.L258>:
+ 62a:	40 e0       	ldi	r20, 0x00	; 0
+
+0000062c <.L264>:
+	if (Length > USB_ControlRequest.wLength)
+	  Length = USB_ControlRequest.wLength;
+	else if (!(Length))
+	  Endpoint_ClearIN();
+
+	while (Length || LastPacketFull)
+ 62c:	00 97       	sbiw	r24, 0x00	; 0
+ 62e:	71 f4       	brne	.+28     	; 0x64c <.L269>
+
+00000630 <.Loc.940>:
+ 630:	41 11       	cpse	r20, r1
+ 632:	0c c0       	rjmp	.+24     	; 0x64c <.L269>
+
+00000634 <.L282>:
+			 *  \return Boolean \c true if current endpoint is has received an OUT packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsOUTReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsOUTReceived(void)
+			{
+				return ((UEINTX & (1 << RXOUTI)) ? true : false);
+ 634:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000638 <.LBE424>:
+			LastPacketFull = (BytesInEndpoint == USB_Device_ControlEndpointSize);
+			Endpoint_ClearIN();
+		}
+	}
+
+	while (!(Endpoint_IsOUTReceived()))
+ 638:	82 ff       	sbrs	r24, 2
+ 63a:	35 c0       	rjmp	.+106    	; 0x6a6 <.L270>
+
+0000063c <.Loc.946>:
+		  return ENDPOINT_RWCSTREAM_BusSuspended;
+		else if (Endpoint_IsSETUPReceived())
+		  return ENDPOINT_RWCSTREAM_HostAborted;
+	}
+
+	return ENDPOINT_RWCSTREAM_NoError;
+ 63c:	80 e0       	ldi	r24, 0x00	; 0
+ 63e:	08 95       	ret
+
+00000640 <.L259>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ 640:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 644:	8e 77       	andi	r24, 0x7E	; 126
+ 646:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000064a <.Loc.951>:
+				#else
+					UEINTX &= ~(1 << TXINI);
+				#endif
+			}
+ 64a:	ee cf       	rjmp	.-36     	; 0x628 <.L260>
+
+0000064c <.L269>:
+	else if (!(Length))
+	  Endpoint_ClearIN();
+
+	while (Length || LastPacketFull)
+	{
+		uint8_t USB_DeviceState_LCL = USB_DeviceState;
+ 64c:	20 91 28 01 	lds	r18, 0x0128	; 0x800128 <USB_DeviceState>
+
+00000650 <.LVL285>:
+
+		if (USB_DeviceState_LCL == DEVICE_STATE_Unattached)
+ 650:	21 15       	cp	r18, r1
+ 652:	a9 f1       	breq	.+106    	; 0x6be <.L274>
+
+00000654 <.Loc.957>:
+		  return ENDPOINT_RWCSTREAM_DeviceDisconnected;
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+ 654:	25 30       	cpi	r18, 0x05	; 5
+ 656:	a9 f1       	breq	.+106    	; 0x6c2 <.L275>
+
+00000658 <.LBB429>:
+			 *  \return Boolean \c true if the selected endpoint has received a SETUP packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsSETUPReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsSETUPReceived(void)
+			{
+				return ((UEINTX & (1 << RXSTPI)) ? true : false);
+ 658:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000065c <.LBE429>:
+		  return ENDPOINT_RWCSTREAM_BusSuspended;
+		else if (Endpoint_IsSETUPReceived())
+ 65c:	23 fd       	sbrc	r18, 3
+ 65e:	2d c0       	rjmp	.+90     	; 0x6ba <.L276>
+
+00000660 <.LBB431>:
+			 *  \return Boolean \c true if current endpoint is has received an OUT packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsOUTReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsOUTReceived(void)
+			{
+				return ((UEINTX & (1 << RXOUTI)) ? true : false);
+ 660:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000664 <.LBE431>:
+		  return ENDPOINT_RWCSTREAM_HostAborted;
+		else if (Endpoint_IsOUTReceived())
+ 664:	22 fd       	sbrc	r18, 2
+ 666:	e6 cf       	rjmp	.-52     	; 0x634 <.L282>
+
+00000668 <.LBB433>:
+			 *  \return Boolean \c true if the current endpoint is ready for an IN packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsINReady(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsINReady(void)
+			{
+				return ((UEINTX & (1 << TXINI)) ? true : false);
+ 668:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000066c <.LBE433>:
+		  break;
+
+		if (Endpoint_IsINReady())
+ 66c:	20 ff       	sbrs	r18, 0
+ 66e:	de cf       	rjmp	.-68     	; 0x62c <.L264>
+
+00000670 <.LBB435>:
+				#if (defined(USB_SERIES_6_AVR) || defined(USB_SERIES_7_AVR))
+					return UEBCX;
+				#elif defined(USB_SERIES_4_AVR)
+					return (((uint16_t)UEBCHX << 8) | UEBCLX);
+				#elif defined(USB_SERIES_2_AVR)
+					return UEBCLX;
+ 670:	20 91 f2 00 	lds	r18, 0x00F2	; 0x8000f2 <.Ldebug_line0+0x7f9746>
+ 674:	30 e0       	ldi	r19, 0x00	; 0
+
+00000676 <.L265>:
+		{
+			uint16_t BytesInEndpoint = Endpoint_BytesInEndpoint();
+
+			while (Length && (BytesInEndpoint < USB_Device_ControlEndpointSize))
+ 676:	00 97       	sbiw	r24, 0x00	; 0
+ 678:	19 f0       	breq	.+6      	; 0x680 <.L266>
+
+0000067a <.Loc.982>:
+ 67a:	28 30       	cpi	r18, 0x08	; 8
+ 67c:	31 05       	cpc	r19, r1
+ 67e:	58 f0       	brcs	.+22     	; 0x696 <.L267>
+
+00000680 <.L266>:
+				TEMPLATE_BUFFER_MOVE(DataStream, 1);
+				Length--;
+				BytesInEndpoint++;
+			}
+
+			LastPacketFull = (BytesInEndpoint == USB_Device_ControlEndpointSize);
+ 680:	41 e0       	ldi	r20, 0x01	; 1
+ 682:	28 30       	cpi	r18, 0x08	; 8
+ 684:	31 05       	cpc	r19, r1
+ 686:	09 f0       	breq	.+2      	; 0x68a <.L268>
+ 688:	40 e0       	ldi	r20, 0x00	; 0
+
+0000068a <.L268>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ 68a:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000068e <.LVL289>:
+ 68e:	2e 77       	andi	r18, 0x7E	; 126
+ 690:	20 93 e8 00 	sts	0x00E8, r18	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000694 <.Loc.990>:
+				#else
+					UEINTX &= ~(1 << TXINI);
+				#endif
+			}
+ 694:	cb cf       	rjmp	.-106    	; 0x62c <.L264>
+
+00000696 <.L267>:
+		{
+			uint16_t BytesInEndpoint = Endpoint_BytesInEndpoint();
+
+			while (Length && (BytesInEndpoint < USB_Device_ControlEndpointSize))
+			{
+				TEMPLATE_TRANSFER_BYTE(DataStream);
+ 696:	44 91       	lpm	r20, Z
+
+00000698 <.LBB441>:
+			 *  \param[in] Data  Data to write into the the currently selected endpoint's FIFO buffer.
+			 */
+			static inline void Endpoint_Write_8(const uint8_t Data) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_Write_8(const uint8_t Data)
+			{
+				UEDATX = Data;
+ 698:	40 93 f1 00 	sts	0x00F1, r20	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+0000069c <.LBE441>:
+				TEMPLATE_BUFFER_MOVE(DataStream, 1);
+ 69c:	31 96       	adiw	r30, 0x01	; 1
+
+0000069e <.LVL293>:
+				Length--;
+ 69e:	01 97       	sbiw	r24, 0x01	; 1
+
+000006a0 <.Loc.1005>:
+				BytesInEndpoint++;
+ 6a0:	2f 5f       	subi	r18, 0xFF	; 255
+ 6a2:	3f 4f       	sbci	r19, 0xFF	; 255
+
+000006a4 <.LVL295>:
+ 6a4:	e8 cf       	rjmp	.-48     	; 0x676 <.L265>
+
+000006a6 <.L270>:
+		}
+	}
+
+	while (!(Endpoint_IsOUTReceived()))
+	{
+		uint8_t USB_DeviceState_LCL = USB_DeviceState;
+ 6a6:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+000006aa <.LVL297>:
+
+		if (USB_DeviceState_LCL == DEVICE_STATE_Unattached)
+ 6aa:	81 15       	cp	r24, r1
+ 6ac:	41 f0       	breq	.+16     	; 0x6be <.L274>
+
+000006ae <.Loc.1013>:
+		  return ENDPOINT_RWCSTREAM_DeviceDisconnected;
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+ 6ae:	85 30       	cpi	r24, 0x05	; 5
+ 6b0:	41 f0       	breq	.+16     	; 0x6c2 <.L275>
+
+000006b2 <.LBB444>:
+			 *  \return Boolean \c true if the selected endpoint has received a SETUP packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsSETUPReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsSETUPReceived(void)
+			{
+				return ((UEINTX & (1 << RXSTPI)) ? true : false);
+ 6b2:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000006b6 <.LBE444>:
+		  return ENDPOINT_RWCSTREAM_BusSuspended;
+		else if (Endpoint_IsSETUPReceived())
+ 6b6:	83 ff       	sbrs	r24, 3
+ 6b8:	bd cf       	rjmp	.-134    	; 0x634 <.L282>
+
+000006ba <.L276>:
+		if (USB_DeviceState_LCL == DEVICE_STATE_Unattached)
+		  return ENDPOINT_RWCSTREAM_DeviceDisconnected;
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+		  return ENDPOINT_RWCSTREAM_BusSuspended;
+		else if (Endpoint_IsSETUPReceived())
+		  return ENDPOINT_RWCSTREAM_HostAborted;
+ 6ba:	81 e0       	ldi	r24, 0x01	; 1
+
+000006bc <.LBE446>:
+		else if (Endpoint_IsSETUPReceived())
+		  return ENDPOINT_RWCSTREAM_HostAborted;
+	}
+
+	return ENDPOINT_RWCSTREAM_NoError;
+}
+ 6bc:	08 95       	ret
+
+000006be <.L274>:
+	while (Length || LastPacketFull)
+	{
+		uint8_t USB_DeviceState_LCL = USB_DeviceState;
+
+		if (USB_DeviceState_LCL == DEVICE_STATE_Unattached)
+		  return ENDPOINT_RWCSTREAM_DeviceDisconnected;
+ 6be:	82 e0       	ldi	r24, 0x02	; 2
+ 6c0:	08 95       	ret
+
+000006c2 <.L275>:
+		else if (USB_DeviceState_LCL == DEVICE_STATE_Suspended)
+		  return ENDPOINT_RWCSTREAM_BusSuspended;
+ 6c2:	83 e0       	ldi	r24, 0x03	; 3
+ 6c4:	08 95       	ret
+
+000006c6 <USB_Device_ProcessControlRequest>:
+#if !defined(NO_DEVICE_REMOTE_WAKEUP)
+bool    USB_Device_RemoteWakeupEnabled;
+#endif
+
+void USB_Device_ProcessControlRequest(void)
+{
+ 6c6:	1f 93       	push	r17
+
+000006c8 <.LCFI0>:
+ 6c8:	cf 93       	push	r28
+
+000006ca <.LCFI1>:
+ 6ca:	df 93       	push	r29
+
+000006cc <.LCFI2>:
+ 6cc:	cd b7       	in	r28, 0x3d	; 61
+ 6ce:	de b7       	in	r29, 0x3e	; 62
+
+000006d0 <.LCFI3>:
+ 6d0:	aa 97       	sbiw	r28, 0x2a	; 42
+
+000006d2 <.LCFI4>:
+ 6d2:	0f b6       	in	r0, 0x3f	; 63
+ 6d4:	f8 94       	cli
+ 6d6:	de bf       	out	0x3e, r29	; 62
+ 6d8:	0f be       	out	0x3f, r0	; 63
+ 6da:	cd bf       	out	0x3d, r28	; 61
+
+000006dc <.LBB172>:
+	USB_ControlRequest.bRequest      = Endpoint_Read_8();
+	USB_ControlRequest.wValue        = Endpoint_Read_16_LE();
+	USB_ControlRequest.wIndex        = Endpoint_Read_16_LE();
+	USB_ControlRequest.wLength       = Endpoint_Read_16_LE();
+	#else
+	uint8_t* RequestHeader = (uint8_t*)&USB_ControlRequest;
+ 6dc:	89 e2       	ldi	r24, 0x29	; 41
+ 6de:	91 e0       	ldi	r25, 0x01	; 1
+
+000006e0 <.L2>:
+
+	for (uint8_t RequestHeaderByte = 0; RequestHeaderByte < sizeof(USB_Request_Header_t); RequestHeaderByte++)
+	  *(RequestHeader++) = Endpoint_Read_8();
+ 6e0:	fc 01       	movw	r30, r24
+
+000006e2 <.Loc.7>:
+ 6e2:	01 96       	adiw	r24, 0x01	; 1
+
+000006e4 <.LBB173>:
+			 *  \return Next byte in the currently selected endpoint's FIFO buffer.
+			 */
+			static inline uint8_t Endpoint_Read_8(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline uint8_t Endpoint_Read_8(void)
+			{
+				return UEDATX;
+ 6e4:	20 91 f1 00 	lds	r18, 0x00F1	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+000006e8 <.LBE173>:
+ 6e8:	20 83       	st	Z, r18
+
+000006ea <.Loc.12>:
+	USB_ControlRequest.wIndex        = Endpoint_Read_16_LE();
+	USB_ControlRequest.wLength       = Endpoint_Read_16_LE();
+	#else
+	uint8_t* RequestHeader = (uint8_t*)&USB_ControlRequest;
+
+	for (uint8_t RequestHeaderByte = 0; RequestHeaderByte < sizeof(USB_Request_Header_t); RequestHeaderByte++)
+ 6ea:	21 e0       	ldi	r18, 0x01	; 1
+ 6ec:	81 33       	cpi	r24, 0x31	; 49
+ 6ee:	92 07       	cpc	r25, r18
+ 6f0:	b9 f7       	brne	.-18     	; 0x6e0 <.L2>
+
+000006f2 <.LBE175>:
+	  *(RequestHeader++) = Endpoint_Read_8();
+	#endif
+
+	EVENT_USB_Device_ControlRequest();
+ 6f2:	39 dd       	rcall	.-1422   	; 0x166 <EVENT_USB_Device_ControlRequest>
+
+000006f4 <.LBB176>:
+			 *  \return Boolean \c true if the selected endpoint has received a SETUP packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsSETUPReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsSETUPReceived(void)
+			{
+				return ((UEINTX & (1 << RXSTPI)) ? true : false);
+ 6f4:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000006f8 <.LBE176>:
+
+	if (Endpoint_IsSETUPReceived())
+ 6f8:	83 ff       	sbrs	r24, 3
+ 6fa:	10 c0       	rjmp	.+32     	; 0x71c <.L3>
+
+000006fc <.LBB178>:
+	{
+		uint8_t bmRequestType = USB_ControlRequest.bmRequestType;
+ 6fc:	80 91 29 01 	lds	r24, 0x0129	; 0x800129 <USB_ControlRequest>
+
+00000700 <.LVL5>:
+
+		switch (USB_ControlRequest.bRequest)
+ 700:	90 91 2a 01 	lds	r25, 0x012A	; 0x80012a <USB_ControlRequest+0x1>
+
+00000704 <.Loc.24>:
+ 704:	95 30       	cpi	r25, 0x05	; 5
+ 706:	09 f4       	brne	.+2      	; 0x70a <L0+0x2>
+
+00000708 <L0>:
+ 708:	d4 c0       	rjmp	.+424    	; 0x8b2 <.L4>
+ 70a:	00 f5       	brcc	.+64     	; 0x74c <.L5>
+ 70c:	29 2f       	mov	r18, r25
+ 70e:	2d 7f       	andi	r18, 0xFD	; 253
+ 710:	21 30       	cpi	r18, 0x01	; 1
+ 712:	09 f4       	brne	.+2      	; 0x716 <L0+0x2>
+
+00000714 <L0>:
+ 714:	87 c0       	rjmp	.+270    	; 0x824 <.L6>
+ 716:	91 15       	cp	r25, r1
+ 718:	09 f4       	brne	.+2      	; 0x71c <.L3>
+
+0000071a <L0>:
+ 71a:	5c c0       	rjmp	.+184    	; 0x7d4 <.L7>
+
+0000071c <.L3>:
+ 71c:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000720 <.LBE280>:
+			default:
+				break;
+		}
+	}
+
+	if (Endpoint_IsSETUPReceived())
+ 720:	83 ff       	sbrs	r24, 3
+ 722:	0a c0       	rjmp	.+20     	; 0x738 <.L1>
+
+00000724 <.LBB282>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 724:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 728:	87 7f       	andi	r24, 0xF7	; 247
+ 72a:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000072e <.LBB284>:
+			 *  \ingroup Group_EndpointPacketManagement_AVR8
+			 */
+			static inline void Endpoint_StallTransaction(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_StallTransaction(void)
+			{
+				UECONX |= (1 << STALLRQ);
+ 72e:	80 91 eb 00 	lds	r24, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000732 <.Loc.38>:
+ 732:	80 62       	ori	r24, 0x20	; 32
+ 734:	80 93 eb 00 	sts	0x00EB, r24	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000738 <.L1>:
+	{
+		Endpoint_ClearSETUP();
+		Endpoint_StallTransaction();
+	}
+}
+ 738:	aa 96       	adiw	r28, 0x2a	; 42
+ 73a:	0f b6       	in	r0, 0x3f	; 63
+ 73c:	f8 94       	cli
+ 73e:	de bf       	out	0x3e, r29	; 62
+ 740:	0f be       	out	0x3f, r0	; 63
+ 742:	cd bf       	out	0x3d, r28	; 61
+ 744:	df 91       	pop	r29
+ 746:	cf 91       	pop	r28
+ 748:	1f 91       	pop	r17
+ 74a:	08 95       	ret
+
+0000074c <.L5>:
+
+	if (Endpoint_IsSETUPReceived())
+	{
+		uint8_t bmRequestType = USB_ControlRequest.bmRequestType;
+
+		switch (USB_ControlRequest.bRequest)
+ 74c:	98 30       	cpi	r25, 0x08	; 8
+ 74e:	09 f4       	brne	.+2      	; 0x752 <L0+0x2>
+
+00000750 <L0>:
+ 750:	e8 c0       	rjmp	.+464    	; 0x922 <.L8>
+ 752:	99 30       	cpi	r25, 0x09	; 9
+ 754:	09 f4       	brne	.+2      	; 0x758 <L0+0x2>
+
+00000756 <L0>:
+ 756:	f2 c0       	rjmp	.+484    	; 0x93c <.L9>
+ 758:	96 30       	cpi	r25, 0x06	; 6
+ 75a:	01 f7       	brne	.-64     	; 0x71c <.L3>
+
+0000075c <.Loc.41>:
+				if (bmRequestType == (REQDIR_HOSTTODEVICE | REQTYPE_STANDARD | REQREC_DEVICE))
+				  USB_Device_SetAddress();
+
+				break;
+			case REQ_GetDescriptor:
+				if ((bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_STANDARD | REQREC_DEVICE)) ||
+ 75c:	80 58       	subi	r24, 0x80	; 128
+
+0000075e <.LVL8>:
+ 75e:	82 30       	cpi	r24, 0x02	; 2
+ 760:	e8 f6       	brcc	.-70     	; 0x71c <.L3>
+
+00000762 <.LBB179>:
+	    !(defined(USE_FLASH_DESCRIPTORS) || defined(USE_EEPROM_DESCRIPTORS) || defined(USE_RAM_DESCRIPTORS))
+	uint8_t DescriptorAddressSpace;
+	#endif
+
+	#if !defined(NO_INTERNAL_SERIAL) && (USE_INTERNAL_SERIAL != NO_DESCRIPTOR)
+	if (USB_ControlRequest.wValue == ((DTYPE_String << 8) | USE_INTERNAL_SERIAL))
+ 762:	80 91 2b 01 	lds	r24, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+ 766:	90 91 2c 01 	lds	r25, 0x012C	; 0x80012c <USB_ControlRequest+0x3>
+
+0000076a <.Loc.50>:
+ 76a:	8c 3d       	cpi	r24, 0xDC	; 220
+ 76c:	53 e0       	ldi	r21, 0x03	; 3
+ 76e:	95 07       	cpc	r25, r21
+ 770:	09 f0       	breq	.+2      	; 0x774 <.LBB181>
+
+00000772 <L0>:
+ 772:	c2 c0       	rjmp	.+388    	; 0x8f8 <.L23>
+
+00000774 <.LBB181>:
+	{
+		USB_Descriptor_Header_t Header;
+		uint16_t                UnicodeString[INTERNAL_SERIAL_LENGTH_BITS / 4];
+	} SignatureDescriptor;
+
+	SignatureDescriptor.Header.Type = DTYPE_String;
+ 774:	83 e0       	ldi	r24, 0x03	; 3
+ 776:	8a 83       	std	Y+2, r24	; 0x02
+
+00000778 <.Loc.56>:
+	SignatureDescriptor.Header.Size = USB_STRING_LEN(INTERNAL_SERIAL_LENGTH_BITS / 4);
+ 778:	8a e2       	ldi	r24, 0x2A	; 42
+ 77a:	89 83       	std	Y+1, r24	; 0x01
+
+0000077c <.LBB183>:
+			static inline uint_reg_t GetGlobalInterruptMask(void)
+			{
+				GCC_MEMORY_BARRIER();
+
+				#if (ARCH == ARCH_AVR8)
+				return SREG;
+ 77c:	4f b7       	in	r20, 0x3f	; 63
+
+0000077e <.LBB187>:
+			static inline void GlobalInterruptDisable(void)
+			{
+				GCC_MEMORY_BARRIER();
+
+				#if (ARCH == ARCH_AVR8)
+				cli();
+ 77e:	f8 94       	cli
+
+00000780 <.LBB189>:
+				uint_reg_t CurrentGlobalInt = GetGlobalInterruptMask();
+				GlobalInterruptDisable();
+
+				uint8_t SigReadAddress = INTERNAL_SERIAL_START_ADDRESS;
+
+				for (uint8_t SerialCharNum = 0; SerialCharNum < (INTERNAL_SERIAL_LENGTH_BITS / 4); SerialCharNum++)
+ 780:	de 01       	movw	r26, r28
+ 782:	13 96       	adiw	r26, 0x03	; 3
+
+00000784 <.LBE189>:
+			static inline void USB_Device_GetSerialString(uint16_t* const UnicodeString)
+			{
+				uint_reg_t CurrentGlobalInt = GetGlobalInterruptMask();
+				GlobalInterruptDisable();
+
+				uint8_t SigReadAddress = INTERNAL_SERIAL_START_ADDRESS;
+ 784:	20 e0       	ldi	r18, 0x00	; 0
+ 786:	3e e0       	ldi	r19, 0x0E	; 14
+
+00000788 <.LBB190>:
+
+				for (uint8_t SerialCharNum = 0; SerialCharNum < (INTERNAL_SERIAL_LENGTH_BITS / 4); SerialCharNum++)
+				{
+					uint8_t SerialByte = boot_signature_byte_get(SigReadAddress);
+ 788:	51 e2       	ldi	r21, 0x21	; 33
+
+0000078a <.L27>:
+ 78a:	e3 2f       	mov	r30, r19
+ 78c:	f0 e0       	ldi	r31, 0x00	; 0
+ 78e:	50 93 57 00 	sts	0x0057, r21	; 0x800057 <.Ldebug_line0+0x7f96ab>
+ 792:	84 91       	lpm	r24, Z
+
+00000794 <.LBE192>:
+
+					if (SerialCharNum & 0x01)
+ 794:	20 ff       	sbrs	r18, 0
+ 796:	03 c0       	rjmp	.+6      	; 0x79e <.L24>
+
+00000798 <.Loc.88>:
+					{
+						SerialByte >>= 4;
+ 798:	82 95       	swap	r24
+
+0000079a <.LVL14>:
+ 79a:	8f 70       	andi	r24, 0x0F	; 15
+
+0000079c <.LVL15>:
+						SigReadAddress++;
+ 79c:	3f 5f       	subi	r19, 0xFF	; 255
+
+0000079e <.L24>:
+					}
+
+					SerialByte &= 0x0F;
+ 79e:	8f 70       	andi	r24, 0x0F	; 15
+
+000007a0 <.Loc.95>:
+
+					UnicodeString[SerialCharNum] = cpu_to_le16((SerialByte >= 10) ?
+ 7a0:	8a 30       	cpi	r24, 0x0A	; 10
+ 7a2:	08 f4       	brcc	.+2      	; 0x7a6 <L0+0x2>
+
+000007a4 <L0>:
+ 7a4:	a7 c0       	rjmp	.+334    	; 0x8f4 <.L25>
+ 7a6:	89 5c       	subi	r24, 0xC9	; 201
+
+000007a8 <.L26>:
+ 7a8:	8d 93       	st	X+, r24
+ 7aa:	1d 92       	st	X+, r1
+
+000007ac <.LBE190>:
+				uint_reg_t CurrentGlobalInt = GetGlobalInterruptMask();
+				GlobalInterruptDisable();
+
+				uint8_t SigReadAddress = INTERNAL_SERIAL_START_ADDRESS;
+
+				for (uint8_t SerialCharNum = 0; SerialCharNum < (INTERNAL_SERIAL_LENGTH_BITS / 4); SerialCharNum++)
+ 7ac:	2f 5f       	subi	r18, 0xFF	; 255
+
+000007ae <.Loc.99>:
+ 7ae:	24 31       	cpi	r18, 0x14	; 20
+ 7b0:	61 f7       	brne	.-40     	; 0x78a <.L27>
+
+000007b2 <.LBB194>:
+			static inline void SetGlobalInterruptMask(const uint_reg_t GlobalIntState)
+			{
+				GCC_MEMORY_BARRIER();
+
+				#if (ARCH == ARCH_AVR8)
+				SREG = GlobalIntState;
+ 7b2:	4f bf       	out	0x3f, r20	; 63
+
+000007b4 <.LBB196>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 7b4:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 7b8:	87 7f       	andi	r24, 0xF7	; 247
+ 7ba:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000007be <.LBE196>:
+
+	USB_Device_GetSerialString(SignatureDescriptor.UnicodeString);
+
+	Endpoint_ClearSETUP();
+
+	Endpoint_Write_Control_Stream_LE(&SignatureDescriptor, sizeof(SignatureDescriptor));
+ 7be:	6a e2       	ldi	r22, 0x2A	; 42
+ 7c0:	70 e0       	ldi	r23, 0x00	; 0
+ 7c2:	ce 01       	movw	r24, r28
+ 7c4:	01 96       	adiw	r24, 0x01	; 1
+ 7c6:	cc de       	rcall	.-616    	; 0x560 <Endpoint_Write_Control_Stream_LE>
+
+000007c8 <.L59>:
+			 */
+			static inline void Endpoint_ClearOUT(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearOUT(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << RXOUTI) | (1 << FIFOCON));
+ 7c8:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 7cc:	8b 77       	andi	r24, 0x7B	; 123
+ 7ce:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000007d2 <.LBE200>:
+ 7d2:	a4 cf       	rjmp	.-184    	; 0x71c <.L3>
+
+000007d4 <.L7>:
+		uint8_t bmRequestType = USB_ControlRequest.bmRequestType;
+
+		switch (USB_ControlRequest.bRequest)
+		{
+			case REQ_GetStatus:
+				if ((bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_STANDARD | REQREC_DEVICE)) ||
+ 7d4:	80 38       	cpi	r24, 0x80	; 128
+ 7d6:	99 f0       	breq	.+38     	; 0x7fe <.L11>
+
+000007d8 <.Loc.125>:
+ 7d8:	82 38       	cpi	r24, 0x82	; 130
+ 7da:	09 f0       	breq	.+2      	; 0x7de <.LBB205>
+
+000007dc <L0>:
+ 7dc:	9f cf       	rjmp	.-194    	; 0x71c <.L3>
+
+000007de <.LBB205>:
+			break;
+		}
+		case (REQDIR_DEVICETOHOST | REQTYPE_STANDARD | REQREC_ENDPOINT):
+		{
+			#if !defined(CONTROL_ONLY_DEVICE)
+			uint8_t EndpointIndex = ((uint8_t)USB_ControlRequest.wIndex & ENDPOINT_EPNUM_MASK);
+ 7de:	80 91 2d 01 	lds	r24, 0x012D	; 0x80012d <USB_ControlRequest+0x4>
+
+000007e2 <.LVL25>:
+ 7e2:	8f 70       	andi	r24, 0x0F	; 15
+
+000007e4 <.LVL26>:
+
+			if (EndpointIndex >= ENDPOINT_TOTAL_ENDPOINTS)
+ 7e4:	85 30       	cpi	r24, 0x05	; 5
+ 7e6:	08 f0       	brcs	.+2      	; 0x7ea <.LBB208>
+
+000007e8 <L0>:
+ 7e8:	99 cf       	rjmp	.-206    	; 0x71c <.L3>
+
+000007ea <.LBB208>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ 7ea:	80 93 e9 00 	sts	0x00E9, r24	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+000007ee <.LBB210>:
+			 *  \return Boolean \c true if the currently selected endpoint is stalled, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsStalled(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsStalled(void)
+			{
+				return ((UECONX & (1 << STALLRQ)) ? true : false);
+ 7ee:	80 91 eb 00 	lds	r24, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+000007f2 <.LVL29>:
+ 7f2:	85 fb       	bst	r24, 5
+ 7f4:	88 27       	eor	r24, r24
+ 7f6:	80 f9       	bld	r24, 0
+
+000007f8 <.LBB212>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ 7f8:	10 92 e9 00 	sts	0x00E9, r1	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+000007fc <.LBB215>:
+				#endif
+			}
+ 7fc:	06 c0       	rjmp	.+12     	; 0x80a <.L13>
+
+000007fe <.L11>:
+			if (USB_Device_CurrentlySelfPowered)
+			  CurrentStatus |= FEATURE_SELFPOWERED_ENABLED;
+			#endif
+
+			#if !defined(NO_DEVICE_REMOTE_WAKEUP)
+			if (USB_Device_RemoteWakeupEnabled)
+ 7fe:	80 91 24 01 	lds	r24, 0x0124	; 0x800124 <USB_Device_RemoteWakeupEnabled>
+
+00000802 <.LVL33>:
+ 802:	88 0f       	add	r24, r24
+ 804:	90 91 25 01 	lds	r25, 0x0125	; 0x800125 <USB_Device_CurrentlySelfPowered>
+ 808:	89 2b       	or	r24, r25
+
+0000080a <.L13>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 80a:	90 91 e8 00 	lds	r25, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 80e:	97 7f       	andi	r25, 0xF7	; 247
+ 810:	90 93 e8 00 	sts	0x00E8, r25	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000814 <.LBB218>:
+			 *  \param[in] Data  Data to write to the currently selected endpoint's FIFO buffer.
+			 */
+			static inline void Endpoint_Write_16_LE(const uint16_t Data) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_Write_16_LE(const uint16_t Data)
+			{
+				UEDATX = (Data & 0xFF);
+ 814:	80 93 f1 00 	sts	0x00F1, r24	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+00000818 <.Loc.170>:
+				UEDATX = (uint8_t)(Data >> 8);
+ 818:	10 92 f1 00 	sts	0x00F1, r1	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+0000081c <.L60>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ 81c:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 820:	8e 77       	andi	r24, 0x7E	; 126
+ 822:	19 c0       	rjmp	.+50     	; 0x856 <.L58>
+
+00000824 <.L6>:
+				}
+
+				break;
+			case REQ_ClearFeature:
+			case REQ_SetFeature:
+				if ((bmRequestType == (REQDIR_HOSTTODEVICE | REQTYPE_STANDARD | REQREC_DEVICE)) ||
+ 824:	81 11       	cpse	r24, r1
+ 826:	0b c0       	rjmp	.+22     	; 0x83e <.L14>
+
+00000828 <.LBB236>:
+	switch (USB_ControlRequest.bmRequestType & CONTROL_REQTYPE_RECIPIENT)
+	{
+		#if !defined(NO_DEVICE_REMOTE_WAKEUP)
+		case REQREC_DEVICE:
+		{
+			if ((uint8_t)USB_ControlRequest.wValue == FEATURE_SEL_DeviceRemoteWakeup)
+ 828:	80 91 2b 01 	lds	r24, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+
+0000082c <.LVL38>:
+ 82c:	81 30       	cpi	r24, 0x01	; 1
+ 82e:	09 f0       	breq	.+2      	; 0x832 <.Loc.190>
+
+00000830 <L0>:
+ 830:	75 cf       	rjmp	.-278    	; 0x71c <.L3>
+
+00000832 <.Loc.190>:
+			  USB_Device_RemoteWakeupEnabled = (USB_ControlRequest.bRequest == REQ_SetFeature);
+ 832:	93 30       	cpi	r25, 0x03	; 3
+ 834:	09 f0       	breq	.+2      	; 0x838 <.L18>
+ 836:	80 e0       	ldi	r24, 0x00	; 0
+
+00000838 <.L18>:
+ 838:	80 93 24 01 	sts	0x0124, r24	; 0x800124 <USB_Device_RemoteWakeupEnabled>
+
+0000083c <.Loc.192>:
+			else
+			  return;
+
+			break;
+ 83c:	07 c0       	rjmp	.+14     	; 0x84c <.L17>
+
+0000083e <.L14>:
+				}
+
+				break;
+			case REQ_ClearFeature:
+			case REQ_SetFeature:
+				if ((bmRequestType == (REQDIR_HOSTTODEVICE | REQTYPE_STANDARD | REQREC_DEVICE)) ||
+ 83e:	82 30       	cpi	r24, 0x02	; 2
+ 840:	09 f0       	breq	.+2      	; 0x844 <.LBB259>
+
+00000842 <L0>:
+ 842:	6c cf       	rjmp	.-296    	; 0x71c <.L3>
+
+00000844 <.LBB259>:
+		}
+		#endif
+		#if !defined(CONTROL_ONLY_DEVICE)
+		case REQREC_ENDPOINT:
+		{
+			if ((uint8_t)USB_ControlRequest.wValue == FEATURE_SEL_EndpointHalt)
+ 844:	80 91 2b 01 	lds	r24, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+
+00000848 <.LVL40>:
+ 848:	81 15       	cp	r24, r1
+ 84a:	49 f0       	breq	.+18     	; 0x85e <.L16>
+
+0000084c <.L17>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ 84c:	10 92 e9 00 	sts	0x00E9, r1	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000850 <.LBB240>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 850:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 854:	87 7f       	andi	r24, 0xF7	; 247
+
+00000856 <.L58>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ 856:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000085a <.LBE229>:
+	Endpoint_ClearSETUP();
+
+	Endpoint_Write_8(USB_Device_ConfigurationNumber);
+	Endpoint_ClearIN();
+
+	Endpoint_ClearStatusStage();
+ 85a:	e5 dd       	rcall	.-1078   	; 0x426 <Endpoint_ClearStatusStage>
+
+0000085c <.LVL43>:
+}
+ 85c:	5f cf       	rjmp	.-322    	; 0x71c <.L3>
+
+0000085e <.L16>:
+		#if !defined(CONTROL_ONLY_DEVICE)
+		case REQREC_ENDPOINT:
+		{
+			if ((uint8_t)USB_ControlRequest.wValue == FEATURE_SEL_EndpointHalt)
+			{
+				uint8_t EndpointIndex = ((uint8_t)USB_ControlRequest.wIndex & ENDPOINT_EPNUM_MASK);
+ 85e:	80 91 2d 01 	lds	r24, 0x012D	; 0x80012d <USB_ControlRequest+0x4>
+ 862:	8f 70       	andi	r24, 0x0F	; 15
+
+00000864 <.LVL45>:
+
+				if (EndpointIndex == ENDPOINT_CONTROLEP || EndpointIndex >= ENDPOINT_TOTAL_ENDPOINTS)
+ 864:	2f ef       	ldi	r18, 0xFF	; 255
+ 866:	28 0f       	add	r18, r24
+
+00000868 <.Loc.219>:
+ 868:	24 30       	cpi	r18, 0x04	; 4
+ 86a:	08 f0       	brcs	.+2      	; 0x86e <.LBB243>
+
+0000086c <L0>:
+ 86c:	57 cf       	rjmp	.-338    	; 0x71c <.L3>
+
+0000086e <.LBB243>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ 86e:	80 93 e9 00 	sts	0x00E9, r24	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000872 <.LBB245>:
+			 * \return Boolean \c true if the currently selected endpoint is enabled, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsEnabled(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsEnabled(void)
+			{
+				return ((UECONX & (1 << EPEN)) ? true : false);
+ 872:	20 91 eb 00 	lds	r18, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000876 <.LBE245>:
+				  return;
+
+				Endpoint_SelectEndpoint(EndpointIndex);
+
+				if (Endpoint_IsEnabled())
+ 876:	20 ff       	sbrs	r18, 0
+ 878:	e9 cf       	rjmp	.-46     	; 0x84c <.L17>
+
+0000087a <.Loc.230>:
+				{
+					if (USB_ControlRequest.bRequest == REQ_SetFeature)
+ 87a:	93 30       	cpi	r25, 0x03	; 3
+ 87c:	31 f4       	brne	.+12     	; 0x88a <.L20>
+
+0000087e <.LBB247>:
+			 *  \ingroup Group_EndpointPacketManagement_AVR8
+			 */
+			static inline void Endpoint_StallTransaction(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_StallTransaction(void)
+			{
+				UECONX |= (1 << STALLRQ);
+ 87e:	80 91 eb 00 	lds	r24, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000882 <.LVL48>:
+ 882:	80 62       	ori	r24, 0x20	; 32
+
+00000884 <.L57>:
+
+			/** Resets the data toggle of the currently selected endpoint. */
+			static inline void Endpoint_ResetDataToggle(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ResetDataToggle(void)
+			{
+				UECONX |= (1 << RSTDT);
+ 884:	80 93 eb 00 	sts	0x00EB, r24	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000888 <.Loc.238>:
+			}
+ 888:	e1 cf       	rjmp	.-62     	; 0x84c <.L17>
+
+0000088a <.L20>:
+			 *  \ingroup Group_EndpointPacketManagement_AVR8
+			 */
+			static inline void Endpoint_ClearStall(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearStall(void)
+			{
+				UECONX |= (1 << STALLRQC);
+ 88a:	90 91 eb 00 	lds	r25, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+0000088e <.Loc.243>:
+ 88e:	90 61       	ori	r25, 0x10	; 16
+ 890:	90 93 eb 00 	sts	0x00EB, r25	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+00000894 <.LBB254>:
+			 *  \param[in] Address  Endpoint address whose FIFO buffers are to be reset.
+			 */
+			static inline void Endpoint_ResetEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ResetEndpoint(const uint8_t Address)
+			{
+				UERST = (1 << (Address & ENDPOINT_EPNUM_MASK));
+ 894:	21 e0       	ldi	r18, 0x01	; 1
+ 896:	30 e0       	ldi	r19, 0x00	; 0
+ 898:	a9 01       	movw	r20, r18
+ 89a:	01 c0       	rjmp	.+2      	; 0x89e <.L21>
+
+0000089c <.L11>:
+ 89c:	44 0f       	add	r20, r20
+
+0000089e <.L21>:
+ 89e:	8a 95       	dec	r24
+ 8a0:	ea f7       	brpl	.-6      	; 0x89c <.L11>
+
+000008a2 <.Loc.248>:
+ 8a2:	40 93 ea 00 	sts	0x00EA, r20	; 0x8000ea <.Ldebug_line0+0x7f973e>
+
+000008a6 <.Loc.249>:
+				UERST = 0;
+ 8a6:	10 92 ea 00 	sts	0x00EA, r1	; 0x8000ea <.Ldebug_line0+0x7f973e>
+
+000008aa <.LBB256>:
+
+			/** Resets the data toggle of the currently selected endpoint. */
+			static inline void Endpoint_ResetDataToggle(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ResetDataToggle(void)
+			{
+				UECONX |= (1 << RSTDT);
+ 8aa:	80 91 eb 00 	lds	r24, 0x00EB	; 0x8000eb <.Ldebug_line0+0x7f973f>
+
+000008ae <.LVL53>:
+ 8ae:	88 60       	ori	r24, 0x08	; 8
+ 8b0:	e9 cf       	rjmp	.-46     	; 0x884 <.L57>
+
+000008b2 <.L4>:
+					USB_Device_ClearSetFeature();
+				}
+
+				break;
+			case REQ_SetAddress:
+				if (bmRequestType == (REQDIR_HOSTTODEVICE | REQTYPE_STANDARD | REQREC_DEVICE))
+ 8b2:	81 11       	cpse	r24, r1
+ 8b4:	33 cf       	rjmp	.-410    	; 0x71c <.L3>
+
+000008b6 <.LBB262>:
+	}
+}
+
+static void USB_Device_SetAddress(void)
+{
+	uint8_t DeviceAddress = (USB_ControlRequest.wValue & 0x7F);
+ 8b6:	10 91 2b 01 	lds	r17, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+ 8ba:	1f 77       	andi	r17, 0x7F	; 127
+
+000008bc <.LBB264>:
+			#endif
+
+			static inline void USB_Device_SetDeviceAddress(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void USB_Device_SetDeviceAddress(const uint8_t Address)
+			{
+				UDADDR = (UDADDR & (1 << ADDEN)) | (Address & 0x7F);
+ 8bc:	80 91 e3 00 	lds	r24, 0x00E3	; 0x8000e3 <.Ldebug_line0+0x7f9737>
+
+000008c0 <.LVL56>:
+ 8c0:	80 78       	andi	r24, 0x80	; 128
+ 8c2:	81 2b       	or	r24, r17
+
+000008c4 <.Loc.268>:
+ 8c4:	80 93 e3 00 	sts	0x00E3, r24	; 0x8000e3 <.Ldebug_line0+0x7f9737>
+
+000008c8 <.LBB266>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 8c8:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 8cc:	87 7f       	andi	r24, 0xF7	; 247
+ 8ce:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000008d2 <.LBE266>:
+
+	USB_Device_SetDeviceAddress(DeviceAddress);
+
+	Endpoint_ClearSETUP();
+
+	Endpoint_ClearStatusStage();
+ 8d2:	a9 dd       	rcall	.-1198   	; 0x426 <Endpoint_ClearStatusStage>
+
+000008d4 <.L21>:
+			 *  \return Boolean \c true if the current endpoint is ready for an IN packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsINReady(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsINReady(void)
+			{
+				return ((UEINTX & (1 << TXINI)) ? true : false);
+ 8d4:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+000008d8 <.LBE268>:
+
+	while (!(Endpoint_IsINReady()));
+ 8d8:	80 ff       	sbrs	r24, 0
+ 8da:	fc cf       	rjmp	.-8      	; 0x8d4 <.L21>
+
+000008dc <.LBB270>:
+			static inline void USB_Device_EnableDeviceAddress(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void USB_Device_EnableDeviceAddress(const uint8_t Address)
+			{
+				(void)Address;
+
+				UDADDR |= (1 << ADDEN);
+ 8dc:	80 91 e3 00 	lds	r24, 0x00E3	; 0x8000e3 <.Ldebug_line0+0x7f9737>
+
+000008e0 <.Loc.285>:
+ 8e0:	80 68       	ori	r24, 0x80	; 128
+ 8e2:	80 93 e3 00 	sts	0x00E3, r24	; 0x8000e3 <.Ldebug_line0+0x7f9737>
+
+000008e6 <.LBE270>:
+
+	USB_Device_EnableDeviceAddress(DeviceAddress);
+
+	USB_DeviceState = (DeviceAddress) ? DEVICE_STATE_Addressed : DEVICE_STATE_Default;
+ 8e6:	83 e0       	ldi	r24, 0x03	; 3
+
+000008e8 <.Loc.289>:
+ 8e8:	11 11       	cpse	r17, r1
+ 8ea:	01 c0       	rjmp	.+2      	; 0x8ee <.L22>
+
+000008ec <.Loc.290>:
+ 8ec:	82 e0       	ldi	r24, 0x02	; 2
+
+000008ee <.L22>:
+ 8ee:	80 93 28 01 	sts	0x0128, r24	; 0x800128 <USB_DeviceState>
+
+000008f2 <.LVL61>:
+}
+ 8f2:	14 cf       	rjmp	.-472    	; 0x71c <.L3>
+
+000008f4 <.L25>:
+ 8f4:	80 5d       	subi	r24, 0xD0	; 208
+
+000008f6 <.LVL63>:
+ 8f6:	58 cf       	rjmp	.-336    	; 0x7a8 <.L26>
+
+000008f8 <.L23>:
+		USB_Device_GetInternalSerialDescriptor();
+		return;
+	}
+	#endif
+
+	if ((DescriptorSize = CALLBACK_USB_GetDescriptor(USB_ControlRequest.wValue, USB_ControlRequest.wIndex,
+ 8f8:	60 91 2d 01 	lds	r22, 0x012D	; 0x80012d <USB_ControlRequest+0x4>
+ 8fc:	70 91 2e 01 	lds	r23, 0x012E	; 0x80012e <USB_ControlRequest+0x5>
+ 900:	ae 01       	movw	r20, r28
+ 902:	4f 5f       	subi	r20, 0xFF	; 255
+ 904:	5f 4f       	sbci	r21, 0xFF	; 255
+ 906:	eb dc       	rcall	.-1578   	; 0x2de <CALLBACK_USB_GetDescriptor>
+
+00000908 <.LVL65>:
+ 908:	bc 01       	movw	r22, r24
+
+0000090a <.LVL66>:
+ 90a:	89 2b       	or	r24, r25
+ 90c:	09 f4       	brne	.+2      	; 0x910 <.LBB202>
+
+0000090e <L0>:
+ 90e:	06 cf       	rjmp	.-500    	; 0x71c <.L3>
+
+00000910 <.LBB202>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 910:	90 91 e8 00 	lds	r25, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ 914:	97 7f       	andi	r25, 0xF7	; 247
+ 916:	90 93 e8 00 	sts	0x00E8, r25	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000091a <.LBE202>:
+	#if defined(USE_RAM_DESCRIPTORS) || !defined(ARCH_HAS_MULTI_ADDRESS_SPACE)
+	Endpoint_Write_Control_Stream_LE(DescriptorPointer, DescriptorSize);
+	#elif defined(USE_EEPROM_DESCRIPTORS)
+	Endpoint_Write_Control_EStream_LE(DescriptorPointer, DescriptorSize);
+	#elif defined(USE_FLASH_DESCRIPTORS)
+	Endpoint_Write_Control_PStream_LE(DescriptorPointer, DescriptorSize);
+ 91a:	89 81       	ldd	r24, Y+1	; 0x01
+ 91c:	9a 81       	ldd	r25, Y+2	; 0x02
+ 91e:	79 de       	rcall	.-782    	; 0x612 <Endpoint_Write_Control_PStream_LE>
+
+00000920 <.LVL67>:
+ 920:	53 cf       	rjmp	.-346    	; 0x7c8 <.L59>
+
+00000922 <.L8>:
+					USB_Device_GetDescriptor();
+				}
+
+				break;
+			case REQ_GetConfiguration:
+				if (bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_STANDARD | REQREC_DEVICE))
+ 922:	80 38       	cpi	r24, 0x80	; 128
+ 924:	09 f0       	breq	.+2      	; 0x928 <.LBB230>
+
+00000926 <L0>:
+ 926:	fa ce       	rjmp	.-524    	; 0x71c <.L3>
+
+00000928 <.LBB230>:
+ 928:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000092c <.LVL69>:
+ 92c:	87 7f       	andi	r24, 0xF7	; 247
+ 92e:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000932 <.LBE230>:
+
+static void USB_Device_GetConfiguration(void)
+{
+	Endpoint_ClearSETUP();
+
+	Endpoint_Write_8(USB_Device_ConfigurationNumber);
+ 932:	80 91 26 01 	lds	r24, 0x0126	; 0x800126 <USB_Device_ConfigurationNumber>
+
+00000936 <.LBB232>:
+			 *  \param[in] Data  Data to write into the the currently selected endpoint's FIFO buffer.
+			 */
+			static inline void Endpoint_Write_8(const uint8_t Data) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_Write_8(const uint8_t Data)
+			{
+				UEDATX = Data;
+ 936:	80 93 f1 00 	sts	0x00F1, r24	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+ 93a:	70 cf       	rjmp	.-288    	; 0x81c <.L60>
+
+0000093c <.L9>:
+				if (bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_STANDARD | REQREC_DEVICE))
+				  USB_Device_GetConfiguration();
+
+				break;
+			case REQ_SetConfiguration:
+				if (bmRequestType == (REQDIR_HOSTTODEVICE | REQTYPE_STANDARD | REQREC_DEVICE))
+ 93c:	81 11       	cpse	r24, r1
+ 93e:	ee ce       	rjmp	.-548    	; 0x71c <.L3>
+
+00000940 <.LBB274>:
+}
+
+static void USB_Device_SetConfiguration(void)
+{
+	#if defined(FIXED_NUM_CONFIGURATIONS)
+	if ((uint8_t)USB_ControlRequest.wValue > FIXED_NUM_CONFIGURATIONS)
+ 940:	90 91 2b 01 	lds	r25, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+ 944:	92 30       	cpi	r25, 0x02	; 2
+ 946:	08 f0       	brcs	.+2      	; 0x94a <.LBB276>
+
+00000948 <L0>:
+ 948:	e9 ce       	rjmp	.-558    	; 0x71c <.L3>
+
+0000094a <.LBB276>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ 94a:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+0000094e <.LVL73>:
+ 94e:	87 7f       	andi	r24, 0xF7	; 247
+ 950:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000954 <.LBE276>:
+	#endif
+	#endif
+
+	Endpoint_ClearSETUP();
+
+	USB_Device_ConfigurationNumber = (uint8_t)USB_ControlRequest.wValue;
+ 954:	90 93 26 01 	sts	0x0126, r25	; 0x800126 <USB_Device_ConfigurationNumber>
+
+00000958 <.Loc.336>:
+
+	Endpoint_ClearStatusStage();
+ 958:	66 dd       	rcall	.-1332   	; 0x426 <Endpoint_ClearStatusStage>
+
+0000095a <.LVL75>:
+
+	if (USB_Device_ConfigurationNumber)
+ 95a:	80 91 26 01 	lds	r24, 0x0126	; 0x800126 <USB_Device_ConfigurationNumber>
+ 95e:	81 15       	cp	r24, r1
+ 960:	29 f0       	breq	.+10     	; 0x96c <.L29>
+
+00000962 <.L61>:
+	  USB_DeviceState = DEVICE_STATE_Configured;
+	else
+	  USB_DeviceState = (USB_Device_IsAddressSet()) ? DEVICE_STATE_Configured : DEVICE_STATE_Powered;
+ 962:	84 e0       	ldi	r24, 0x04	; 4
+
+00000964 <.L31>:
+ 964:	80 93 28 01 	sts	0x0128, r24	; 0x800128 <USB_DeviceState>
+
+00000968 <.Loc.341>:
+
+	EVENT_USB_Device_ConfigurationChanged();
+ 968:	f5 db       	rcall	.-2070   	; 0x154 <EVENT_USB_Device_ConfigurationChanged>
+
+0000096a <.LVL76>:
+ 96a:	d8 ce       	rjmp	.-592    	; 0x71c <.L3>
+
+0000096c <.L29>:
+			}
+
+			static inline bool USB_Device_IsAddressSet(void) ATTR_ALWAYS_INLINE ATTR_WARN_UNUSED_RESULT;
+			static inline bool USB_Device_IsAddressSet(void)
+			{
+				return (UDADDR & (1 << ADDEN));
+ 96c:	80 91 e3 00 	lds	r24, 0x00E3	; 0x8000e3 <.Ldebug_line0+0x7f9737>
+
+00000970 <.LBE278>:
+	Endpoint_ClearStatusStage();
+
+	if (USB_Device_ConfigurationNumber)
+	  USB_DeviceState = DEVICE_STATE_Configured;
+	else
+	  USB_DeviceState = (USB_Device_IsAddressSet()) ? DEVICE_STATE_Configured : DEVICE_STATE_Powered;
+ 970:	87 fd       	sbrc	r24, 7
+ 972:	f7 cf       	rjmp	.-18     	; 0x962 <.L61>
+
+00000974 <.Loc.347>:
+ 974:	81 e0       	ldi	r24, 0x01	; 1
+ 976:	f6 cf       	rjmp	.-20     	; 0x964 <.L31>
+
+00000978 <USB_ResetInterface>:
+{
+	#if defined(USB_CAN_BE_BOTH)
+	bool UIDModeSelectEnabled = ((UHWCON & (1 << UIDE)) != 0);
+	#endif
+
+	USB_INT_DisableAllInterrupts();
+ 978:	51 d0       	rcall	.+162    	; 0xa1c <USB_INT_DisableAllInterrupts>
+
+0000097a <.LVL2>:
+	USB_INT_ClearAllInterrupts();
+ 97a:	53 d0       	rcall	.+166    	; 0xa22 <USB_INT_ClearAllInterrupts>
+
+0000097c <.LBB64>:
+			}
+
+			static inline void USB_Controller_Reset(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_Controller_Reset(void)
+			{
+				USBCON &= (uint8_t)~(1 << USBE);
+ 97c:	80 91 d8 00 	lds	r24, 0x00D8	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+ 980:	8f 77       	andi	r24, 0x7F	; 127
+ 982:	80 93 d8 00 	sts	0x00D8, r24	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+00000986 <.Loc.35>:
+				USBCON |=  (1 << USBE);
+ 986:	80 91 d8 00 	lds	r24, 0x00D8	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+0000098a <.Loc.36>:
+ 98a:	80 68       	ori	r24, 0x80	; 128
+ 98c:	80 93 d8 00 	sts	0x00D8, r24	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+00000990 <.LBB66>:
+			}
+
+			static inline void USB_CLK_Unfreeze(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_CLK_Unfreeze(void)
+			{
+				USBCON &= (uint8_t)~(1 << FRZCLK);
+ 990:	80 91 d8 00 	lds	r24, 0x00D8	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+ 994:	8f 7d       	andi	r24, 0xDF	; 223
+ 996:	80 93 d8 00 	sts	0x00D8, r24	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+0000099a <.LBE66>:
+		#if defined(USB_CAN_BE_DEVICE)
+		#if (defined(USB_SERIES_6_AVR) || defined(USB_SERIES_7_AVR))
+		UHWCON |=  (1 << UIMOD);
+		#endif
+
+		if (!(USB_Options & USB_OPT_MANUAL_PLL))
+ 99a:	80 91 27 01 	lds	r24, 0x0127	; 0x800127 <USB_Options>
+
+0000099e <.Loc.44>:
+ 99e:	82 fd       	sbrc	r24, 2
+ 9a0:	07 c0       	rjmp	.+14     	; 0x9b0 <.L5>
+
+000009a2 <.LBB68>:
+
+		/* Inline Functions: */
+			static inline void USB_PLL_On(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_PLL_On(void)
+			{
+				PLLCSR = USB_PLL_PSC;
+ 9a2:	84 e0       	ldi	r24, 0x04	; 4
+ 9a4:	89 bd       	out	0x29, r24	; 41
+
+000009a6 <.Loc.49>:
+				PLLCSR = (USB_PLL_PSC | (1 << PLLE));
+ 9a6:	86 e0       	ldi	r24, 0x06	; 6
+ 9a8:	89 bd       	out	0x29, r24	; 41
+
+000009aa <.L6>:
+		{
+			#if defined(USB_SERIES_2_AVR)
+			USB_PLL_On();
+			while (!(USB_PLL_IsReady()));
+ 9aa:	09 b4       	in	r0, 0x29	; 41
+ 9ac:	00 fe       	sbrs	r0, 0
+ 9ae:	fd cf       	rjmp	.-6      	; 0x9aa <.L6>
+
+000009b0 <.L5>:
+}
+
+#if defined(USB_CAN_BE_DEVICE)
+static void USB_Init_Device(void)
+{
+	USB_DeviceState                 = DEVICE_STATE_Unattached;
+ 9b0:	10 92 28 01 	sts	0x0128, r1	; 0x800128 <USB_DeviceState>
+
+000009b4 <.Loc.60>:
+	USB_Device_ConfigurationNumber  = 0;
+ 9b4:	10 92 26 01 	sts	0x0126, r1	; 0x800126 <USB_Device_ConfigurationNumber>
+
+000009b8 <.Loc.62>:
+
+	#if !defined(NO_DEVICE_REMOTE_WAKEUP)
+	USB_Device_RemoteWakeupEnabled  = false;
+ 9b8:	10 92 24 01 	sts	0x0124, r1	; 0x800124 <USB_Device_RemoteWakeupEnabled>
+
+000009bc <.Loc.64>:
+	#endif
+
+	#if !defined(NO_DEVICE_SELF_POWER)
+	USB_Device_CurrentlySelfPowered = false;
+ 9bc:	10 92 25 01 	sts	0x0125, r1	; 0x800125 <USB_Device_CurrentlySelfPowered>
+
+000009c0 <.LBB74>:
+				uint8_t Number = (Address & ENDPOINT_EPNUM_MASK);
+
+				if (Number >= ENDPOINT_TOTAL_ENDPOINTS)
+				  return false;
+
+				return Endpoint_ConfigureEndpoint_Prv(Number,
+ 9c0:	42 e0       	ldi	r20, 0x02	; 2
+ 9c2:	60 e0       	ldi	r22, 0x00	; 0
+ 9c4:	80 e0       	ldi	r24, 0x00	; 0
+ 9c6:	b1 dc       	rcall	.-1694   	; 0x32a <Endpoint_ConfigureEndpoint_Prv>
+
+000009c8 <.LBB76>:
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDINT  &= (uint8_t)~(1 << WAKEUPI);
+						break;
+					case USB_INT_SUSPI:
+						UDINT  &= (uint8_t)~(1 << SUSPI);
+ 9c8:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+ 9cc:	8e 7f       	andi	r24, 0xFE	; 254
+ 9ce:	80 93 e1 00 	sts	0x00E1, r24	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+000009d2 <.LBB78>:
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  |= (1 << WAKEUPE);
+						break;
+					case USB_INT_SUSPI:
+						UDIEN  |= (1 << SUSPE);
+ 9d2:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+000009d6 <.Loc.84>:
+ 9d6:	81 60       	ori	r24, 0x01	; 1
+ 9d8:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+000009dc <.LBB80>:
+						break;
+					case USB_INT_EORSTI:
+						UDIEN  |= (1 << EORSTE);
+ 9dc:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+000009e0 <.Loc.91>:
+ 9e0:	88 60       	ori	r24, 0x08	; 8
+ 9e2:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+000009e6 <.LBB82>:
+			 *  register and despite the datasheet making no mention of its requirement in host mode.
+			 */
+			static inline void USB_Attach(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_Attach(void)
+			{
+				UDCON  &= (uint8_t)~(1 << DETACH);
+ 9e6:	80 91 e0 00 	lds	r24, 0x00E0	; 0x8000e0 <.Ldebug_line0+0x7f9734>
+ 9ea:	8e 7f       	andi	r24, 0xFE	; 254
+ 9ec:	80 93 e0 00 	sts	0x00E0, r24	; 0x8000e0 <.Ldebug_line0+0x7f9734>
+
+000009f0 <.LBE72>:
+	}
+
+	#if (defined(USB_SERIES_4_AVR) || defined(USB_SERIES_6_AVR) || defined(USB_SERIES_7_AVR))
+	USB_OTGPAD_On();
+	#endif
+}
+ 9f0:	08 95       	ret
+
+000009f2 <USB_Init>:
+               const uint8_t Options
+               #endif
+               )
+{
+	#if !defined(USE_STATIC_OPTIONS)
+	USB_Options = Options;
+ 9f2:	80 93 27 01 	sts	0x0127, r24	; 0x800127 <USB_Options>
+
+000009f6 <.Loc.103>:
+	 * the loaded application. This causes VBUS detection to fail unless we first force
+	 * it off to reset it. */
+	USB_OTGPAD_Off();
+	#endif
+
+	if (!(USB_Options & USB_OPT_REG_DISABLED))
+ 9f6:	80 91 27 01 	lds	r24, 0x0127	; 0x800127 <USB_Options>
+
+000009fa <.LVL10>:
+ 9fa:	81 fd       	sbrc	r24, 1
+ 9fc:	0b c0       	rjmp	.+22     	; 0xa14 <.L10>
+
+000009fe <.LBB84>:
+			static inline void USB_REG_On(void)
+			{
+			#if defined(USB_SERIES_4_AVR) || defined(USB_SERIES_6_AVR) || defined(USB_SERIES_7_AVR)
+				UHWCON |=  (1 << UVREGE);
+			#else
+				REGCR  &= (uint8_t)~(1 << REGDIS);
+ 9fe:	80 91 63 00 	lds	r24, 0x0063	; 0x800063 <.Ldebug_line0+0x7f96b7>
+ a02:	8e 7f       	andi	r24, 0xFE	; 254
+
+00000a04 <.L12>:
+			static inline void USB_REG_Off(void)
+			{
+			#if defined(USB_SERIES_4_AVR) || defined(USB_SERIES_6_AVR) || defined(USB_SERIES_7_AVR)
+				UHWCON &= ~(1 << UVREGE);
+			#else
+				REGCR  |=  (1 << REGDIS);
+ a04:	80 93 63 00 	sts	0x0063, r24	; 0x800063 <.Ldebug_line0+0x7f96b7>
+
+00000a08 <.LBE86>:
+	  USB_REG_On();
+	else
+	  USB_REG_Off();
+
+	if (!(USB_Options & USB_OPT_MANUAL_PLL))
+ a08:	80 91 27 01 	lds	r24, 0x0127	; 0x800127 <USB_Options>
+
+00000a0c <.Loc.114>:
+		UHWCON &= ~(1 << UIDE);
+		USB_CurrentMode = Mode;
+	}
+	#endif
+
+	USB_IsInitialized = true;
+ a0c:	81 e0       	ldi	r24, 0x01	; 1
+ a0e:	80 93 31 01 	sts	0x0131, r24	; 0x800131 <USB_IsInitialized>
+
+00000a12 <.Loc.117>:
+
+	USB_ResetInterface();
+ a12:	b2 cf       	rjmp	.-156    	; 0x978 <USB_ResetInterface>
+
+00000a14 <.L10>:
+ a14:	80 91 63 00 	lds	r24, 0x0063	; 0x800063 <.Ldebug_line0+0x7f96b7>
+
+00000a18 <.Loc.121>:
+ a18:	81 60       	ori	r24, 0x01	; 1
+ a1a:	f4 cf       	rjmp	.-24     	; 0xa04 <.L12>
+
+00000a1c <USB_INT_DisableAllInterrupts>:
+	#if defined(USB_CAN_BE_HOST)
+	UHIEN   = 0;
+	#endif
+
+	#if defined(USB_CAN_BE_DEVICE)
+	UDIEN   = 0;
+ a1c:	10 92 e2 00 	sts	0x00E2, r1	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000a20 <.Loc.3>:
+	#endif
+}
+ a20:	08 95       	ret
+
+00000a22 <USB_INT_ClearAllInterrupts>:
+	#if defined(USB_CAN_BE_HOST)
+	UHINT  = 0;
+	#endif
+
+	#if defined(USB_CAN_BE_DEVICE)
+	UDINT  = 0;
+ a22:	10 92 e1 00 	sts	0x00E1, r1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000a26 <.Loc.7>:
+	#endif
+}
+ a26:	08 95       	ret
+
+00000a28 <__vector_11>:
+
+ISR(USB_GEN_vect, ISR_BLOCK)
+{
+ a28:	1f 92       	push	r1
+
+00000a2a <.LCFI0>:
+ a2a:	0f 92       	push	r0
+
+00000a2c <.LCFI1>:
+ a2c:	0f b6       	in	r0, 0x3f	; 63
+ a2e:	0f 92       	push	r0
+ a30:	11 24       	eor	r1, r1
+ a32:	2f 93       	push	r18
+
+00000a34 <.LCFI2>:
+ a34:	3f 93       	push	r19
+
+00000a36 <.LCFI3>:
+ a36:	4f 93       	push	r20
+
+00000a38 <.LCFI4>:
+ a38:	5f 93       	push	r21
+
+00000a3a <.LCFI5>:
+ a3a:	6f 93       	push	r22
+
+00000a3c <.LCFI6>:
+ a3c:	7f 93       	push	r23
+
+00000a3e <.LCFI7>:
+ a3e:	8f 93       	push	r24
+
+00000a40 <.LCFI8>:
+ a40:	9f 93       	push	r25
+
+00000a42 <.LCFI9>:
+ a42:	af 93       	push	r26
+
+00000a44 <.LCFI10>:
+ a44:	bf 93       	push	r27
+
+00000a46 <.LCFI11>:
+ a46:	ef 93       	push	r30
+
+00000a48 <.LCFI12>:
+ a48:	ff 93       	push	r31
+
+00000a4a <.LBB56>:
+					case USB_INT_SUSPI:
+						return (UDINT  & (1 << SUSPI));
+					case USB_INT_EORSTI:
+						return (UDINT  & (1 << EORSTI));
+					case USB_INT_SOFI:
+						return (UDINT  & (1 << SOFI));
+ a4a:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000a4e <.LBE56>:
+	#if defined(USB_CAN_BE_DEVICE)
+	#if !defined(NO_SOF_EVENTS)
+	if (USB_INT_HasOccurred(USB_INT_SOFI) && USB_INT_IsEnabled(USB_INT_SOFI))
+ a4e:	82 ff       	sbrs	r24, 2
+ a50:	0a c0       	rjmp	.+20     	; 0xa66 <.L4>
+
+00000a52 <.LBB58>:
+					case USB_INT_SUSPI:
+						return (UDIEN  & (1 << SUSPE));
+					case USB_INT_EORSTI:
+						return (UDIEN  & (1 << EORSTE));
+					case USB_INT_SOFI:
+						return (UDIEN  & (1 << SOFE));
+ a52:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000a56 <.LBE58>:
+ a56:	82 ff       	sbrs	r24, 2
+ a58:	06 c0       	rjmp	.+12     	; 0xa66 <.L4>
+
+00000a5a <.LBB60>:
+						break;
+					case USB_INT_EORSTI:
+						UDINT  &= (uint8_t)~(1 << EORSTI);
+						break;
+					case USB_INT_SOFI:
+						UDINT  &= (uint8_t)~(1 << SOFI);
+ a5a:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+ a5e:	8b 7f       	andi	r24, 0xFB	; 251
+ a60:	80 93 e1 00 	sts	0x00E1, r24	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000a64 <.LBE60>:
+	{
+		USB_INT_Clear(USB_INT_SOFI);
+
+		EVENT_USB_Device_StartOfFrame();
+ a64:	83 db       	rcall	.-2298   	; 0x16c <EVENT_USB_Device_StartOfFrame>
+
+00000a66 <.L4>:
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						return (UDINT  & (1 << WAKEUPI));
+					case USB_INT_SUSPI:
+						return (UDINT  & (1 << SUSPI));
+ a66:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000a6a <.LBE62>:
+			EVENT_USB_Device_Disconnect();
+		}
+	}
+	#endif
+
+	if (USB_INT_HasOccurred(USB_INT_SUSPI) && USB_INT_IsEnabled(USB_INT_SUSPI))
+ a6a:	80 ff       	sbrs	r24, 0
+ a6c:	1a c0       	rjmp	.+52     	; 0xaa2 <.L5>
+
+00000a6e <.LBB64>:
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						return (UDIEN  & (1 << WAKEUPE));
+					case USB_INT_SUSPI:
+						return (UDIEN  & (1 << SUSPE));
+ a6e:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000a72 <.LBE64>:
+ a72:	80 ff       	sbrs	r24, 0
+ a74:	16 c0       	rjmp	.+44     	; 0xaa2 <.L5>
+
+00000a76 <.LBB66>:
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  &= (uint8_t)~(1 << WAKEUPE);
+						break;
+					case USB_INT_SUSPI:
+						UDIEN  &= (uint8_t)~(1 << SUSPE);
+ a76:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+ a7a:	8e 7f       	andi	r24, 0xFE	; 254
+ a7c:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000a80 <.LBB68>:
+						USBCON |= (1 << IDTE);
+						break;
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  |= (1 << WAKEUPE);
+ a80:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000a84 <.Loc.54>:
+ a84:	80 61       	ori	r24, 0x10	; 16
+ a86:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000a8a <.LBB70>:
+			#endif
+
+			static inline void USB_CLK_Freeze(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_CLK_Freeze(void)
+			{
+				USBCON |=  (1 << FRZCLK);
+ a8a:	80 91 d8 00 	lds	r24, 0x00D8	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+00000a8e <.Loc.60>:
+ a8e:	80 62       	ori	r24, 0x20	; 32
+ a90:	80 93 d8 00 	sts	0x00D8, r24	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+00000a94 <.LBE70>:
+		USB_INT_Disable(USB_INT_SUSPI);
+		USB_INT_Enable(USB_INT_WAKEUPI);
+
+		USB_CLK_Freeze();
+
+		if (!(USB_Options & USB_OPT_MANUAL_PLL))
+ a94:	80 91 27 01 	lds	r24, 0x0127	; 0x800127 <USB_Options>
+
+00000a98 <.Loc.63>:
+ a98:	82 ff       	sbrs	r24, 2
+
+00000a9a <.LBB72>:
+			}
+
+			static inline void USB_PLL_Off(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_PLL_Off(void)
+			{
+				PLLCSR = 0;
+ a9a:	19 bc       	out	0x29, r1	; 41
+
+00000a9c <.LBE72>:
+		  USB_PLL_Off();
+
+		#if defined(USB_SERIES_2_AVR) && !defined(NO_LIMITED_CONTROLLER_CONNECT)
+		USB_DeviceState = DEVICE_STATE_Unattached;
+ a9c:	10 92 28 01 	sts	0x0128, r1	; 0x800128 <USB_DeviceState>
+
+00000aa0 <.Loc.70>:
+		EVENT_USB_Device_Disconnect();
+ aa0:	6e d0       	rcall	.+220    	; 0xb7e <USB_Event_Stub>
+
+00000aa2 <.L5>:
+					case USB_INT_IDTI:
+						return (USBINT & (1 << IDTI));
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						return (UDINT  & (1 << WAKEUPI));
+ aa2:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000aa6 <.LBE74>:
+		USB_DeviceState = DEVICE_STATE_Suspended;
+		EVENT_USB_Device_Suspend();
+		#endif
+	}
+
+	if (USB_INT_HasOccurred(USB_INT_WAKEUPI) && USB_INT_IsEnabled(USB_INT_WAKEUPI))
+ aa6:	84 ff       	sbrs	r24, 4
+ aa8:	2b c0       	rjmp	.+86     	; 0xb00 <.L7>
+
+00000aaa <.LBB76>:
+					case USB_INT_IDTI:
+						return (USBCON & (1 << IDTE));
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						return (UDIEN  & (1 << WAKEUPE));
+ aaa:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000aae <.LBE76>:
+ aae:	84 ff       	sbrs	r24, 4
+ ab0:	27 c0       	rjmp	.+78     	; 0xb00 <.L7>
+
+00000ab2 <.Loc.84>:
+	{
+		if (!(USB_Options & USB_OPT_MANUAL_PLL))
+ ab2:	80 91 27 01 	lds	r24, 0x0127	; 0x800127 <USB_Options>
+
+00000ab6 <.Loc.86>:
+ ab6:	82 fd       	sbrc	r24, 2
+ ab8:	07 c0       	rjmp	.+14     	; 0xac8 <.L8>
+
+00000aba <.LBB78>:
+
+		/* Inline Functions: */
+			static inline void USB_PLL_On(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_PLL_On(void)
+			{
+				PLLCSR = USB_PLL_PSC;
+ aba:	84 e0       	ldi	r24, 0x04	; 4
+ abc:	89 bd       	out	0x29, r24	; 41
+
+00000abe <.Loc.91>:
+				PLLCSR = (USB_PLL_PSC | (1 << PLLE));
+ abe:	86 e0       	ldi	r24, 0x06	; 6
+ ac0:	89 bd       	out	0x29, r24	; 41
+
+00000ac2 <.L9>:
+		{
+			USB_PLL_On();
+			while (!(USB_PLL_IsReady()));
+ ac2:	09 b4       	in	r0, 0x29	; 41
+ ac4:	00 fe       	sbrs	r0, 0
+ ac6:	fd cf       	rjmp	.-6      	; 0xac2 <.L9>
+
+00000ac8 <.L8>:
+			}
+
+			static inline void USB_CLK_Unfreeze(void) ATTR_ALWAYS_INLINE;
+			static inline void USB_CLK_Unfreeze(void)
+			{
+				USBCON &= (uint8_t)~(1 << FRZCLK);
+ ac8:	80 91 d8 00 	lds	r24, 0x00D8	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+ acc:	8f 7d       	andi	r24, 0xDF	; 223
+ ace:	80 93 d8 00 	sts	0x00D8, r24	; 0x8000d8 <.Ldebug_line0+0x7f972c>
+
+00000ad2 <.LBB84>:
+						USBINT &= ~(1 << IDTI);
+						break;
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDINT  &= (uint8_t)~(1 << WAKEUPI);
+ ad2:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+ ad6:	8f 7e       	andi	r24, 0xEF	; 239
+ ad8:	80 93 e1 00 	sts	0x00E1, r24	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000adc <.LBB86>:
+						USBCON &= ~(1 << IDTE);
+						break;
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  &= (uint8_t)~(1 << WAKEUPE);
+ adc:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+ ae0:	8f 7e       	andi	r24, 0xEF	; 239
+ ae2:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000ae6 <.LBB88>:
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  |= (1 << WAKEUPE);
+						break;
+					case USB_INT_SUSPI:
+						UDIEN  |= (1 << SUSPE);
+ ae6:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000aea <.Loc.120>:
+ aea:	81 60       	ori	r24, 0x01	; 1
+ aec:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000af0 <.LBE88>:
+		USB_INT_Clear(USB_INT_WAKEUPI);
+
+		USB_INT_Disable(USB_INT_WAKEUPI);
+		USB_INT_Enable(USB_INT_SUSPI);
+
+		if (USB_Device_ConfigurationNumber)
+ af0:	80 91 26 01 	lds	r24, 0x0126	; 0x800126 <USB_Device_ConfigurationNumber>
+ af4:	81 15       	cp	r24, r1
+ af6:	d9 f1       	breq	.+118    	; 0xb6e <.L10>
+
+00000af8 <.Loc.125>:
+		  USB_DeviceState = DEVICE_STATE_Configured;
+ af8:	84 e0       	ldi	r24, 0x04	; 4
+
+00000afa <.L12>:
+		else
+		  USB_DeviceState = (USB_Device_IsAddressSet()) ? DEVICE_STATE_Addressed : DEVICE_STATE_Powered;
+ afa:	80 93 28 01 	sts	0x0128, r24	; 0x800128 <USB_DeviceState>
+
+00000afe <.Loc.128>:
+
+		#if defined(USB_SERIES_2_AVR) && !defined(NO_LIMITED_CONTROLLER_CONNECT)
+		EVENT_USB_Device_Connect();
+ afe:	3f d0       	rcall	.+126    	; 0xb7e <USB_Event_Stub>
+
+00000b00 <.L7>:
+					case USB_INT_WAKEUPI:
+						return (UDINT  & (1 << WAKEUPI));
+					case USB_INT_SUSPI:
+						return (UDINT  & (1 << SUSPI));
+					case USB_INT_EORSTI:
+						return (UDINT  & (1 << EORSTI));
+ b00:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000b04 <.LBE90>:
+		#else
+		EVENT_USB_Device_WakeUp();
+		#endif
+	}
+
+	if (USB_INT_HasOccurred(USB_INT_EORSTI) && USB_INT_IsEnabled(USB_INT_EORSTI))
+ b04:	83 ff       	sbrs	r24, 3
+ b06:	22 c0       	rjmp	.+68     	; 0xb4c <.L3>
+
+00000b08 <.LBB92>:
+					case USB_INT_WAKEUPI:
+						return (UDIEN  & (1 << WAKEUPE));
+					case USB_INT_SUSPI:
+						return (UDIEN  & (1 << SUSPE));
+					case USB_INT_EORSTI:
+						return (UDIEN  & (1 << EORSTE));
+ b08:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000b0c <.LBE92>:
+ b0c:	83 ff       	sbrs	r24, 3
+ b0e:	1e c0       	rjmp	.+60     	; 0xb4c <.L3>
+
+00000b10 <.LBB94>:
+						break;
+					case USB_INT_SUSPI:
+						UDINT  &= (uint8_t)~(1 << SUSPI);
+						break;
+					case USB_INT_EORSTI:
+						UDINT  &= (uint8_t)~(1 << EORSTI);
+ b10:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+ b14:	87 7f       	andi	r24, 0xF7	; 247
+ b16:	80 93 e1 00 	sts	0x00E1, r24	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000b1a <.LBE94>:
+	{
+		USB_INT_Clear(USB_INT_EORSTI);
+
+		USB_DeviceState                = DEVICE_STATE_Default;
+ b1a:	82 e0       	ldi	r24, 0x02	; 2
+ b1c:	80 93 28 01 	sts	0x0128, r24	; 0x800128 <USB_DeviceState>
+
+00000b20 <.Loc.151>:
+		USB_Device_ConfigurationNumber = 0;
+ b20:	10 92 26 01 	sts	0x0126, r1	; 0x800126 <USB_Device_ConfigurationNumber>
+
+00000b24 <.LBB96>:
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDINT  &= (uint8_t)~(1 << WAKEUPI);
+						break;
+					case USB_INT_SUSPI:
+						UDINT  &= (uint8_t)~(1 << SUSPI);
+ b24:	80 91 e1 00 	lds	r24, 0x00E1	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+ b28:	8e 7f       	andi	r24, 0xFE	; 254
+ b2a:	80 93 e1 00 	sts	0x00E1, r24	; 0x8000e1 <.Ldebug_line0+0x7f9735>
+
+00000b2e <.LBB98>:
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  &= (uint8_t)~(1 << WAKEUPE);
+						break;
+					case USB_INT_SUSPI:
+						UDIEN  &= (uint8_t)~(1 << SUSPE);
+ b2e:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+ b32:	8e 7f       	andi	r24, 0xFE	; 254
+ b34:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000b38 <.LBB100>:
+						USBCON |= (1 << IDTE);
+						break;
+					#endif
+					#if defined(USB_CAN_BE_DEVICE)
+					case USB_INT_WAKEUPI:
+						UDIEN  |= (1 << WAKEUPE);
+ b38:	80 91 e2 00 	lds	r24, 0x00E2	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000b3c <.Loc.171>:
+ b3c:	80 61       	ori	r24, 0x10	; 16
+ b3e:	80 93 e2 00 	sts	0x00E2, r24	; 0x8000e2 <.Ldebug_line0+0x7f9736>
+
+00000b42 <.LBB102>:
+				uint8_t Number = (Address & ENDPOINT_EPNUM_MASK);
+
+				if (Number >= ENDPOINT_TOTAL_ENDPOINTS)
+				  return false;
+
+				return Endpoint_ConfigureEndpoint_Prv(Number,
+ b42:	42 e0       	ldi	r20, 0x02	; 2
+ b44:	60 e0       	ldi	r22, 0x00	; 0
+ b46:	80 e0       	ldi	r24, 0x00	; 0
+ b48:	f0 db       	rcall	.-2080   	; 0x32a <Endpoint_ConfigureEndpoint_Prv>
+
+00000b4a <.LBE102>:
+
+		#if defined(INTERRUPT_CONTROL_ENDPOINT)
+		USB_INT_Enable(USB_INT_RXSTPI);
+		#endif
+
+		EVENT_USB_Device_Reset();
+ b4a:	19 d0       	rcall	.+50     	; 0xb7e <USB_Event_Stub>
+
+00000b4c <.L3>:
+		USB_ResetInterface();
+
+		EVENT_USB_UIDChange();
+	}
+	#endif
+}
+ b4c:	ff 91       	pop	r31
+ b4e:	ef 91       	pop	r30
+ b50:	bf 91       	pop	r27
+ b52:	af 91       	pop	r26
+ b54:	9f 91       	pop	r25
+ b56:	8f 91       	pop	r24
+ b58:	7f 91       	pop	r23
+ b5a:	6f 91       	pop	r22
+ b5c:	5f 91       	pop	r21
+ b5e:	4f 91       	pop	r20
+ b60:	3f 91       	pop	r19
+ b62:	2f 91       	pop	r18
+ b64:	0f 90       	pop	r0
+ b66:	0f be       	out	0x3f, r0	; 63
+ b68:	0f 90       	pop	r0
+ b6a:	1f 90       	pop	r1
+ b6c:	18 95       	reti
+
+00000b6e <.L10>:
+			}
+
+			static inline bool USB_Device_IsAddressSet(void) ATTR_ALWAYS_INLINE ATTR_WARN_UNUSED_RESULT;
+			static inline bool USB_Device_IsAddressSet(void)
+			{
+				return (UDADDR & (1 << ADDEN));
+ b6e:	80 91 e3 00 	lds	r24, 0x00E3	; 0x8000e3 <.Ldebug_line0+0x7f9737>
+
+00000b72 <.LBE104>:
+		USB_INT_Enable(USB_INT_SUSPI);
+
+		if (USB_Device_ConfigurationNumber)
+		  USB_DeviceState = DEVICE_STATE_Configured;
+		else
+		  USB_DeviceState = (USB_Device_IsAddressSet()) ? DEVICE_STATE_Addressed : DEVICE_STATE_Powered;
+ b72:	87 ff       	sbrs	r24, 7
+ b74:	02 c0       	rjmp	.+4      	; 0xb7a <.L14>
+
+00000b76 <.Loc.188>:
+ b76:	83 e0       	ldi	r24, 0x03	; 3
+ b78:	c0 cf       	rjmp	.-128    	; 0xafa <.L12>
+
+00000b7a <.L14>:
+ b7a:	81 e0       	ldi	r24, 0x01	; 1
+ b7c:	be cf       	rjmp	.-132    	; 0xafa <.L12>
+
+00000b7e <USB_Event_Stub>:
+#include "Events.h"
+
+void USB_Event_Stub(void)
+{
+
+}
+ b7e:	08 95       	ret
+
+00000b80 <USB_USBTask>:
+#if defined(USB_CAN_BE_DEVICE) && !defined(DEVICE_STATE_AS_GPIOR)
+volatile uint8_t     USB_DeviceState;
+#endif
+
+void USB_USBTask(void)
+{
+ b80:	cf 93       	push	r28
+
+00000b82 <.LBB26>:
+}
+
+#if defined(USB_CAN_BE_DEVICE)
+static void USB_DeviceTask(void)
+{
+	if (USB_DeviceState == DEVICE_STATE_Unattached)
+ b82:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+00000b86 <.Loc.5>:
+ b86:	81 15       	cp	r24, r1
+ b88:	91 f0       	breq	.+36     	; 0xbae <.L1>
+
+00000b8a <.LBB28>:
+			 */
+			static inline uint8_t Endpoint_GetCurrentEndpoint(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline uint8_t Endpoint_GetCurrentEndpoint(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					return ((UENUM & ENDPOINT_EPNUM_MASK) | Endpoint_GetEndpointDirection());
+ b8a:	80 91 e9 00 	lds	r24, 0x00E9	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000b8e <.LBB30>:
+			 *  \return The currently selected endpoint's direction, as a \c ENDPOINT_DIR_* mask.
+			 */
+			static inline uint8_t Endpoint_GetEndpointDirection(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline uint8_t Endpoint_GetEndpointDirection(void)
+			{
+				return (UECFG0X & (1 << EPDIR)) ? ENDPOINT_DIR_IN : ENDPOINT_DIR_OUT;
+ b8e:	c0 91 ec 00 	lds	r28, 0x00EC	; 0x8000ec <.Ldebug_line0+0x7f9740>
+ b92:	8f 70       	andi	r24, 0x0F	; 15
+
+00000b94 <.Loc.13>:
+ b94:	c0 fb       	bst	r28, 0
+ b96:	cc 27       	eor	r28, r28
+ b98:	c7 f9       	bld	r28, 7
+ b9a:	c8 2b       	or	r28, r24
+
+00000b9c <.LBB32>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ b9c:	10 92 e9 00 	sts	0x00E9, r1	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000ba0 <.LBB34>:
+			 *  \return Boolean \c true if the selected endpoint has received a SETUP packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsSETUPReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsSETUPReceived(void)
+			{
+				return ((UEINTX & (1 << RXSTPI)) ? true : false);
+ ba0:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000ba4 <.LBE34>:
+
+	uint8_t PrevEndpoint = Endpoint_GetCurrentEndpoint();
+
+	Endpoint_SelectEndpoint(ENDPOINT_CONTROLEP);
+
+	if (Endpoint_IsSETUPReceived())
+ ba4:	83 fd       	sbrc	r24, 3
+
+00000ba6 <.Loc.25>:
+	  USB_Device_ProcessControlRequest();
+ ba6:	8f dd       	rcall	.-1250   	; 0x6c6 <USB_Device_ProcessControlRequest>
+
+00000ba8 <.LBB36>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ ba8:	cf 70       	andi	r28, 0x0F	; 15
+
+00000baa <.LVL3>:
+ baa:	c0 93 e9 00 	sts	0x00E9, r28	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000bae <.L1>:
+	#elif defined(USB_CAN_BE_HOST)
+		USB_HostTask();
+	#elif defined(USB_CAN_BE_DEVICE)
+		USB_DeviceTask();
+	#endif
+}
+ bae:	cf 91       	pop	r28
+ bb0:	08 95       	ret
+
+00000bb2 <HID_Device_ProcessControlRequest>:
+ * Leave unsupported SETUP requests pending for the USB core's STALL path.
+ */
+#define SNESTOUSB_INPUT_REPORT_BYTES 2u
+
+void HID_Device_ProcessControlRequest(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo)
+{
+ bb2:	cf 92       	push	r12
+
+00000bb4 <.LCFI0>:
+ bb4:	df 92       	push	r13
+
+00000bb6 <.LCFI1>:
+ bb6:	ef 92       	push	r14
+
+00000bb8 <.LCFI2>:
+ bb8:	ff 92       	push	r15
+
+00000bba <.LCFI3>:
+ bba:	0f 93       	push	r16
+
+00000bbc <.LCFI4>:
+ bbc:	1f 93       	push	r17
+
+00000bbe <.LCFI5>:
+ bbe:	cf 93       	push	r28
+
+00000bc0 <.LCFI6>:
+ bc0:	df 93       	push	r29
+
+00000bc2 <.LCFI7>:
+ bc2:	00 d0       	rcall	.+0      	; 0xbc4 <L0>
+
+00000bc4 <L0>:
+ bc4:	00 d0       	rcall	.+0      	; 0xbc6 <L0>
+
+00000bc6 <L0>:
+ bc6:	0f 92       	push	r0
+
+00000bc8 <.LCFI8>:
+ bc8:	cd b7       	in	r28, 0x3d	; 61
+ bca:	de b7       	in	r29, 0x3e	; 62
+
+00000bcc <.LCFI9>:
+ bcc:	7c 01       	movw	r14, r24
+
+00000bce <.LBB33>:
+			 *  \return Boolean \c true if the selected endpoint has received a SETUP packet, \c false otherwise.
+			 */
+			static inline bool Endpoint_IsSETUPReceived(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsSETUPReceived(void)
+			{
+				return ((UEINTX & (1 << RXSTPI)) ? true : false);
+ bce:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000bd2 <.LBE33>:
+    if (!Endpoint_IsSETUPReceived() ||
+ bd2:	83 ff       	sbrs	r24, 3
+ bd4:	88 c0       	rjmp	.+272    	; 0xce6 <.L1>
+
+00000bd6 <.Loc.8>:
+        USB_ControlRequest.wIndex != HIDInterfaceInfo->Config.InterfaceNumber ||
+ bd6:	d7 01       	movw	r26, r14
+ bd8:	2c 91       	ld	r18, X
+
+00000bda <.Loc.9>:
+ */
+#define SNESTOUSB_INPUT_REPORT_BYTES 2u
+
+void HID_Device_ProcessControlRequest(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo)
+{
+    if (!Endpoint_IsSETUPReceived() ||
+ bda:	80 91 2d 01 	lds	r24, 0x012D	; 0x80012d <USB_ControlRequest+0x4>
+ bde:	90 91 2e 01 	lds	r25, 0x012E	; 0x80012e <USB_ControlRequest+0x5>
+ be2:	28 17       	cp	r18, r24
+ be4:	19 06       	cpc	r1, r25
+ be6:	09 f0       	breq	.+2      	; 0xbea <.Loc.10>
+
+00000be8 <L0>:
+ be8:	7e c0       	rjmp	.+252    	; 0xce6 <.L1>
+
+00000bea <.Loc.10>:
+        USB_ControlRequest.wIndex != HIDInterfaceInfo->Config.InterfaceNumber ||
+ bea:	18 96       	adiw	r26, 0x08	; 8
+ bec:	8c 91       	ld	r24, X
+ bee:	82 30       	cpi	r24, 0x02	; 2
+ bf0:	09 f0       	breq	.+2      	; 0xbf4 <.Loc.11>
+
+00000bf2 <L0>:
+ bf2:	79 c0       	rjmp	.+242    	; 0xce6 <.L1>
+
+00000bf4 <.Loc.11>:
+        HIDInterfaceInfo->Config.PrevReportINBufferSize != SNESTOUSB_INPUT_REPORT_BYTES)
+      return;
+
+    switch (USB_ControlRequest.bRequest)
+ bf4:	80 91 2a 01 	lds	r24, 0x012A	; 0x80012a <USB_ControlRequest+0x1>
+
+00000bf8 <.Loc.13>:
+ bf8:	82 30       	cpi	r24, 0x02	; 2
+ bfa:	09 f4       	brne	.+2      	; 0xbfe <L0+0x2>
+
+00000bfc <L0>:
+ bfc:	82 c0       	rjmp	.+260    	; 0xd02 <.L3>
+ bfe:	8a 30       	cpi	r24, 0x0A	; 10
+ c00:	09 f4       	brne	.+2      	; 0xc04 <L0+0x2>
+
+00000c02 <L0>:
+ c02:	50 c0       	rjmp	.+160    	; 0xca4 <.L4>
+ c04:	81 30       	cpi	r24, 0x01	; 1
+ c06:	09 f0       	breq	.+2      	; 0xc0a <.Loc.14>
+
+00000c08 <L0>:
+ c08:	6e c0       	rjmp	.+220    	; 0xce6 <.L1>
+
+00000c0a <.Loc.14>:
+    {
+        case HID_REQ_GetReport:
+            if (USB_ControlRequest.bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_CLASS | REQREC_INTERFACE) &&
+ c0a:	80 91 29 01 	lds	r24, 0x0129	; 0x800129 <USB_ControlRequest>
+ c0e:	81 3a       	cpi	r24, 0xA1	; 161
+ c10:	09 f0       	breq	.+2      	; 0xc14 <.Loc.16>
+
+00000c12 <L0>:
+ c12:	69 c0       	rjmp	.+210    	; 0xce6 <.L1>
+
+00000c14 <.Loc.16>:
+ c14:	80 91 2b 01 	lds	r24, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+ c18:	90 91 2c 01 	lds	r25, 0x012C	; 0x80012c <USB_ControlRequest+0x3>
+ c1c:	81 15       	cp	r24, r1
+ c1e:	91 40       	sbci	r25, 0x01	; 1
+ c20:	09 f0       	breq	.+2      	; 0xc24 <.Loc.17>
+
+00000c22 <L0>:
+ c22:	61 c0       	rjmp	.+194    	; 0xce6 <.L1>
+
+00000c24 <.Loc.17>:
+                USB_ControlRequest.wValue == 0x0100u && USB_ControlRequest.wLength != 0u)
+ c24:	80 91 2f 01 	lds	r24, 0x012F	; 0x80012f <USB_ControlRequest+0x6>
+ c28:	90 91 30 01 	lds	r25, 0x0130	; 0x800130 <USB_ControlRequest+0x7>
+ c2c:	89 2b       	or	r24, r25
+ c2e:	09 f4       	brne	.+2      	; 0xc32 <.LBB35>
+
+00000c30 <L0>:
+ c30:	5a c0       	rjmp	.+180    	; 0xce6 <.L1>
+
+00000c32 <.LBB35>:
+            {
+                uint8_t ReportData[SNESTOUSB_INPUT_REPORT_BYTES] = {0};
+ c32:	1b 82       	std	Y+3, r1	; 0x03
+ c34:	1c 82       	std	Y+4, r1	; 0x04
+
+00000c36 <.Loc.20>:
+                uint8_t ReportID = 0;
+ c36:	1d 82       	std	Y+5, r1	; 0x05
+
+00000c38 <.Loc.22>:
+                uint16_t ReportSize = 0;
+ c38:	19 82       	std	Y+1, r1	; 0x01
+ c3a:	1a 82       	std	Y+2, r1	; 0x02
+
+00000c3c <.Loc.24>:
+                CALLBACK_HID_Device_CreateHIDReport(HIDInterfaceInfo, &ReportID, HID_REPORT_ITEM_In, ReportData, &ReportSize);
+ c3c:	6e 01       	movw	r12, r28
+ c3e:	e3 e0       	ldi	r30, 0x03	; 3
+ c40:	ce 0e       	add	r12, r30
+ c42:	d1 1c       	adc	r13, r1
+ c44:	8e 01       	movw	r16, r28
+ c46:	0f 5f       	subi	r16, 0xFF	; 255
+ c48:	1f 4f       	sbci	r17, 0xFF	; 255
+ c4a:	96 01       	movw	r18, r12
+ c4c:	40 e0       	ldi	r20, 0x00	; 0
+ c4e:	be 01       	movw	r22, r28
+ c50:	6b 5f       	subi	r22, 0xFB	; 251
+ c52:	7f 4f       	sbci	r23, 0xFF	; 255
+ c54:	c7 01       	movw	r24, r14
+ c56:	96 da       	rcall	.-2772   	; 0x184 <CALLBACK_HID_Device_CreateHIDReport>
+
+00000c58 <.LVL2>:
+                if (ReportID != 0u || ReportSize != sizeof(ReportData))
+ c58:	2d 81       	ldd	r18, Y+5	; 0x05
+ c5a:	c6 01       	movw	r24, r12
+ c5c:	21 11       	cpse	r18, r1
+ c5e:	43 c0       	rjmp	.+134    	; 0xce6 <.L1>
+
+00000c60 <.Loc.27>:
+ c60:	29 81       	ldd	r18, Y+1	; 0x01
+ c62:	3a 81       	ldd	r19, Y+2	; 0x02
+ c64:	22 30       	cpi	r18, 0x02	; 2
+ c66:	31 05       	cpc	r19, r1
+ c68:	09 f0       	breq	.+2      	; 0xc6c <.Loc.28>
+
+00000c6a <L0>:
+ c6a:	3d c0       	rjmp	.+122    	; 0xce6 <.L1>
+
+00000c6c <.Loc.28>:
+                  return;
+                if (HIDInterfaceInfo->Config.PrevReportINBuffer != NULL)
+ c6c:	d7 01       	movw	r26, r14
+ c6e:	16 96       	adiw	r26, 0x06	; 6
+ c70:	ed 91       	ld	r30, X+
+ c72:	fd 91       	ld	r31, X+
+
+00000c74 <.Loc.30>:
+ c74:	30 97       	sbiw	r30, 0x00	; 0
+ c76:	21 f0       	breq	.+8      	; 0xc80 <.L9>
+
+00000c78 <.Loc.31>:
+                  memcpy(HIDInterfaceInfo->Config.PrevReportINBuffer, ReportData, sizeof(ReportData));
+ c78:	2b 81       	ldd	r18, Y+3	; 0x03
+ c7a:	3c 81       	ldd	r19, Y+4	; 0x04
+ c7c:	20 83       	st	Z, r18
+ c7e:	31 83       	std	Z+1, r19	; 0x01
+
+00000c80 <.L9>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ c80:	10 92 e9 00 	sts	0x00E9, r1	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000c84 <.LBB38>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ c84:	20 91 e8 00 	lds	r18, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ c88:	27 7f       	andi	r18, 0xF7	; 247
+ c8a:	20 93 e8 00 	sts	0x00E8, r18	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000c8e <.LBE38>:
+                Endpoint_SelectEndpoint(ENDPOINT_CONTROLEP);
+                Endpoint_ClearSETUP();
+                /* LUFA control stream truncates to wLength and handles short packets. */
+                if (Endpoint_Write_Control_Stream_LE(ReportData, ReportSize) == ENDPOINT_RWCSTREAM_NoError)
+ c8e:	69 81       	ldd	r22, Y+1	; 0x01
+ c90:	7a 81       	ldd	r23, Y+2	; 0x02
+
+00000c92 <.L22>:
+            if (USB_ControlRequest.bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_CLASS | REQREC_INTERFACE) &&
+                USB_ControlRequest.wValue == 0u && USB_ControlRequest.wLength == 1u)
+            {
+                uint8_t Idle = (uint8_t)(HIDInterfaceInfo->State.IdleCount >> 2);
+                Endpoint_ClearSETUP();
+                if (Endpoint_Write_Control_Stream_LE(&Idle, sizeof(Idle)) == ENDPOINT_RWCSTREAM_NoError)
+ c92:	66 dc       	rcall	.-1844   	; 0x560 <Endpoint_Write_Control_Stream_LE>
+
+00000c94 <.LVL5>:
+ c94:	81 11       	cpse	r24, r1
+ c96:	27 c0       	rjmp	.+78     	; 0xce6 <.L1>
+
+00000c98 <.LBB41>:
+			 */
+			static inline void Endpoint_ClearOUT(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearOUT(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << RXOUTI) | (1 << FIFOCON));
+ c98:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ c9c:	8b 77       	andi	r24, 0x7B	; 123
+ c9e:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000ca2 <.Loc.49>:
+				#else
+					UEINTX &= ~(1 << RXOUTI);
+				#endif
+			}
+ ca2:	21 c0       	rjmp	.+66     	; 0xce6 <.L1>
+
+00000ca4 <.L4>:
+                if (Endpoint_Write_Control_Stream_LE(ReportData, ReportSize) == ENDPOINT_RWCSTREAM_NoError)
+                  Endpoint_ClearOUT();
+            }
+            break;
+        case HID_REQ_SetIdle:
+            if (USB_ControlRequest.bmRequestType == (REQDIR_HOSTTODEVICE | REQTYPE_CLASS | REQREC_INTERFACE) &&
+ ca4:	80 91 29 01 	lds	r24, 0x0129	; 0x800129 <USB_ControlRequest>
+ ca8:	81 32       	cpi	r24, 0x21	; 33
+ caa:	e9 f4       	brne	.+58     	; 0xce6 <.L1>
+
+00000cac <.Loc.52>:
+                (USB_ControlRequest.wValue & 0xFFu) == 0u && USB_ControlRequest.wLength == 0u)
+ cac:	20 91 2b 01 	lds	r18, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+
+00000cb0 <.Loc.53>:
+ cb0:	80 91 2f 01 	lds	r24, 0x012F	; 0x80012f <USB_ControlRequest+0x6>
+ cb4:	90 91 30 01 	lds	r25, 0x0130	; 0x800130 <USB_ControlRequest+0x7>
+ cb8:	82 2b       	or	r24, r18
+ cba:	89 2b       	or	r24, r25
+ cbc:	a1 f4       	brne	.+40     	; 0xce6 <.L1>
+
+00000cbe <.LBB45>:
+			 *  \note This is not applicable for non CONTROL type endpoints.
+			 */
+			static inline void Endpoint_ClearSETUP(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearSETUP(void)
+			{
+				UEINTX &= (uint8_t)~(1 << RXSTPI);
+ cbe:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ cc2:	87 7f       	andi	r24, 0xF7	; 247
+ cc4:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000cc8 <.LBE45>:
+            {
+                Endpoint_ClearSETUP();
+                Endpoint_ClearStatusStage();
+ cc8:	ae db       	rcall	.-2212   	; 0x426 <Endpoint_ClearStatusStage>
+
+00000cca <.LVL6>:
+                HIDInterfaceInfo->State.IdleCount = ((USB_ControlRequest.wValue & 0xFF00u) >> 6);
+ cca:	80 91 2b 01 	lds	r24, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+ cce:	90 91 2c 01 	lds	r25, 0x012C	; 0x80012c <USB_ControlRequest+0x3>
+ cd2:	36 e0       	ldi	r19, 0x06	; 6
+
+00000cd4 <.L11>:
+ cd4:	96 95       	lsr	r25
+ cd6:	87 95       	ror	r24
+ cd8:	3a 95       	dec	r19
+ cda:	e1 f7       	brne	.-8      	; 0xcd4 <.L11>
+ cdc:	8c 7f       	andi	r24, 0xFC	; 252
+ cde:	93 70       	andi	r25, 0x03	; 3
+
+00000ce0 <.Loc.61>:
+ ce0:	f7 01       	movw	r30, r14
+ ce2:	84 87       	std	Z+12, r24	; 0x0c
+ ce4:	95 87       	std	Z+13, r25	; 0x0d
+
+00000ce6 <.L1>:
+        case HID_REQ_GetProtocol:
+        case HID_REQ_SetProtocol:
+        default:
+            break;
+    }
+}
+ ce6:	0f 90       	pop	r0
+ ce8:	0f 90       	pop	r0
+ cea:	0f 90       	pop	r0
+ cec:	0f 90       	pop	r0
+ cee:	0f 90       	pop	r0
+ cf0:	df 91       	pop	r29
+ cf2:	cf 91       	pop	r28
+ cf4:	1f 91       	pop	r17
+ cf6:	0f 91       	pop	r16
+ cf8:	ff 90       	pop	r15
+ cfa:	ef 90       	pop	r14
+
+00000cfc <.LVL7>:
+ cfc:	df 90       	pop	r13
+ cfe:	cf 90       	pop	r12
+ d00:	08 95       	ret
+
+00000d02 <.L3>:
+                Endpoint_ClearStatusStage();
+                HIDInterfaceInfo->State.IdleCount = ((USB_ControlRequest.wValue & 0xFF00u) >> 6);
+            }
+            break;
+        case HID_REQ_GetIdle:
+            if (USB_ControlRequest.bmRequestType == (REQDIR_DEVICETOHOST | REQTYPE_CLASS | REQREC_INTERFACE) &&
+ d02:	80 91 29 01 	lds	r24, 0x0129	; 0x800129 <USB_ControlRequest>
+ d06:	81 3a       	cpi	r24, 0xA1	; 161
+ d08:	71 f7       	brne	.-36     	; 0xce6 <.L1>
+
+00000d0a <.Loc.66>:
+ d0a:	80 91 2b 01 	lds	r24, 0x012B	; 0x80012b <USB_ControlRequest+0x2>
+ d0e:	90 91 2c 01 	lds	r25, 0x012C	; 0x80012c <USB_ControlRequest+0x3>
+ d12:	89 2b       	or	r24, r25
+ d14:	41 f7       	brne	.-48     	; 0xce6 <.L1>
+
+00000d16 <.Loc.67>:
+                USB_ControlRequest.wValue == 0u && USB_ControlRequest.wLength == 1u)
+ d16:	80 91 2f 01 	lds	r24, 0x012F	; 0x80012f <USB_ControlRequest+0x6>
+ d1a:	90 91 30 01 	lds	r25, 0x0130	; 0x800130 <USB_ControlRequest+0x7>
+ d1e:	01 97       	sbiw	r24, 0x01	; 1
+ d20:	11 f7       	brne	.-60     	; 0xce6 <.L1>
+
+00000d22 <.LBB47>:
+            {
+                uint8_t Idle = (uint8_t)(HIDInterfaceInfo->State.IdleCount >> 2);
+ d22:	d7 01       	movw	r26, r14
+ d24:	1c 96       	adiw	r26, 0x0c	; 12
+ d26:	8d 91       	ld	r24, X+
+ d28:	9d 91       	ld	r25, X+
+ d2a:	96 95       	lsr	r25
+ d2c:	87 95       	ror	r24
+ d2e:	96 95       	lsr	r25
+ d30:	87 95       	ror	r24
+
+00000d32 <.Loc.70>:
+ d32:	89 83       	std	Y+1, r24	; 0x01
+
+00000d34 <.LBB43>:
+ d34:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ d38:	87 7f       	andi	r24, 0xF7	; 247
+ d3a:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000d3e <.LBE43>:
+                Endpoint_ClearSETUP();
+                if (Endpoint_Write_Control_Stream_LE(&Idle, sizeof(Idle)) == ENDPOINT_RWCSTREAM_NoError)
+ d3e:	61 e0       	ldi	r22, 0x01	; 1
+ d40:	70 e0       	ldi	r23, 0x00	; 0
+ d42:	ce 01       	movw	r24, r28
+ d44:	01 96       	adiw	r24, 0x01	; 1
+ d46:	a5 cf       	rjmp	.-182    	; 0xc92 <.L22>
+
+00000d48 <HID_Device_ConfigureEndpoints>:
+            break;
+    }
+}
+
+bool HID_Device_ConfigureEndpoints(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo)
+{
+ d48:	cf 93       	push	r28
+
+00000d4a <.LCFI10>:
+ d4a:	df 93       	push	r29
+
+00000d4c <.LCFI11>:
+ d4c:	fc 01       	movw	r30, r24
+
+00000d4e <.Loc.79>:
+	memset(&HIDInterfaceInfo->State, 0x00, sizeof(HIDInterfaceInfo->State));
+ d4e:	dc 01       	movw	r26, r24
+ d50:	1a 96       	adiw	r26, 0x0a	; 10
+ d52:	86 e0       	ldi	r24, 0x06	; 6
+
+00000d54 <.LVL10>:
+ d54:	ed 01       	movw	r28, r26
+
+00000d56 <.L01>:
+ d56:	19 92       	st	Y+, r1
+ d58:	8a 95       	dec	r24
+ d5a:	e9 f7       	brne	.-6      	; 0xd56 <.L01>
+
+00000d5c <.Loc.81>:
+	HIDInterfaceInfo->State.UsingReportProtocol = true;
+ d5c:	81 e0       	ldi	r24, 0x01	; 1
+ d5e:	81 87       	std	Z+9, r24	; 0x09
+
+00000d60 <.Loc.83>:
+	HIDInterfaceInfo->State.IdleCount           = 500;
+ d60:	84 ef       	ldi	r24, 0xF4	; 244
+ d62:	91 e0       	ldi	r25, 0x01	; 1
+ d64:	84 87       	std	Z+12, r24	; 0x0c
+ d66:	95 87       	std	Z+13, r25	; 0x0d
+
+00000d68 <.Loc.85>:
+
+	HIDInterfaceInfo->Config.ReportINEndpoint.Type = EP_TYPE_INTERRUPT;
+ d68:	83 e0       	ldi	r24, 0x03	; 3
+ d6a:	84 83       	std	Z+4, r24	; 0x04
+
+00000d6c <.Loc.87>:
+
+	if (!(Endpoint_ConfigureEndpointTable(&HIDInterfaceInfo->Config.ReportINEndpoint, 1)))
+ d6c:	61 e0       	ldi	r22, 0x01	; 1
+ d6e:	cf 01       	movw	r24, r30
+ d70:	01 96       	adiw	r24, 0x01	; 1
+
+00000d72 <.Loc.89>:
+	  return false;
+
+	return true;
+}
+ d72:	df 91       	pop	r29
+ d74:	cf 91       	pop	r28
+
+00000d76 <.Loc.90>:
+	HIDInterfaceInfo->State.UsingReportProtocol = true;
+	HIDInterfaceInfo->State.IdleCount           = 500;
+
+	HIDInterfaceInfo->Config.ReportINEndpoint.Type = EP_TYPE_INTERRUPT;
+
+	if (!(Endpoint_ConfigureEndpointTable(&HIDInterfaceInfo->Config.ReportINEndpoint, 1)))
+ d76:	0d cb       	rjmp	.-2534   	; 0x392 <Endpoint_ConfigureEndpointTable>
+
+00000d78 <HID_Device_USBTask>:
+
+	return true;
+}
+
+void HID_Device_USBTask(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo)
+{
+ d78:	bf 92       	push	r11
+
+00000d7a <.LCFI12>:
+ d7a:	cf 92       	push	r12
+
+00000d7c <.LCFI13>:
+ d7c:	df 92       	push	r13
+
+00000d7e <.LCFI14>:
+ d7e:	ef 92       	push	r14
+
+00000d80 <.LCFI15>:
+ d80:	ff 92       	push	r15
+
+00000d82 <.LCFI16>:
+ d82:	0f 93       	push	r16
+
+00000d84 <.LCFI17>:
+ d84:	1f 93       	push	r17
+
+00000d86 <.LCFI18>:
+ d86:	cf 93       	push	r28
+
+00000d88 <.LCFI19>:
+ d88:	df 93       	push	r29
+
+00000d8a <.LCFI20>:
+ d8a:	cd b7       	in	r28, 0x3d	; 61
+ d8c:	de b7       	in	r29, 0x3e	; 62
+
+00000d8e <.LCFI21>:
+ d8e:	28 97       	sbiw	r28, 0x08	; 8
+
+00000d90 <.LCFI22>:
+ d90:	0f b6       	in	r0, 0x3f	; 63
+ d92:	f8 94       	cli
+ d94:	de bf       	out	0x3e, r29	; 62
+ d96:	0f be       	out	0x3f, r0	; 63
+ d98:	cd bf       	out	0x3d, r28	; 61
+ d9a:	7c 01       	movw	r14, r24
+
+00000d9c <.Loc.94>:
+	if (USB_DeviceState != DEVICE_STATE_Configured ||
+ d9c:	80 91 28 01 	lds	r24, 0x0128	; 0x800128 <USB_DeviceState>
+
+00000da0 <.LVL13>:
+ da0:	84 30       	cpi	r24, 0x04	; 4
+ da2:	09 f0       	breq	.+2      	; 0xda6 <.Loc.97>
+
+00000da4 <L0>:
+ da4:	82 c0       	rjmp	.+260    	; 0xeaa <.L24>
+
+00000da6 <.Loc.97>:
+ da6:	f7 01       	movw	r30, r14
+ da8:	80 85       	ldd	r24, Z+8	; 0x08
+ daa:	82 30       	cpi	r24, 0x02	; 2
+ dac:	09 f0       	breq	.+2      	; 0xdb0 <.LBB48>
+
+00000dae <L0>:
+ dae:	7d c0       	rjmp	.+250    	; 0xeaa <.L24>
+
+00000db0 <.LBB48>:
+			 *  \return Current USB frame number from the USB controller.
+			 */
+			static inline uint16_t USB_Device_GetFrameNumber(void) ATTR_ALWAYS_INLINE ATTR_WARN_UNUSED_RESULT;
+			static inline uint16_t USB_Device_GetFrameNumber(void)
+			{
+				return UDFNUM;
+ db0:	80 91 e4 00 	lds	r24, 0x00E4	; 0x8000e4 <.Ldebug_line0+0x7f9738>
+ db4:	90 91 e5 00 	lds	r25, 0x00E5	; 0x8000e5 <.Ldebug_line0+0x7f9739>
+
+00000db8 <.LBE48>:
+	    HIDInterfaceInfo->Config.PrevReportINBufferSize != SNESTOUSB_INPUT_REPORT_BYTES)
+	  return;
+
+	if (HIDInterfaceInfo->State.PrevFrameNum == USB_Device_GetFrameNumber())
+ db8:	22 85       	ldd	r18, Z+10	; 0x0a
+ dba:	33 85       	ldd	r19, Z+11	; 0x0b
+ dbc:	28 17       	cp	r18, r24
+ dbe:	39 07       	cpc	r19, r25
+ dc0:	09 f4       	brne	.+2      	; 0xdc4 <.LBB50>
+
+00000dc2 <L0>:
+ dc2:	73 c0       	rjmp	.+230    	; 0xeaa <.L24>
+
+00000dc4 <.LBB50>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ dc4:	81 81       	ldd	r24, Z+1	; 0x01
+ dc6:	8f 70       	andi	r24, 0x0F	; 15
+
+00000dc8 <.Loc.107>:
+ dc8:	80 93 e9 00 	sts	0x00E9, r24	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000dcc <.LBB52>:
+			 *          on its direction.
+			 */
+			static inline bool Endpoint_IsReadWriteAllowed(void) ATTR_WARN_UNUSED_RESULT ATTR_ALWAYS_INLINE;
+			static inline bool Endpoint_IsReadWriteAllowed(void)
+			{
+				return ((UEINTX & (1 << RWAL)) ? true : false);
+ dcc:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000dd0 <.LBE52>:
+		#endif
+	}
+
+	Endpoint_SelectEndpoint(HIDInterfaceInfo->Config.ReportINEndpoint.Address);
+
+	if (Endpoint_IsReadWriteAllowed())
+ dd0:	85 ff       	sbrs	r24, 5
+ dd2:	6b c0       	rjmp	.+214    	; 0xeaa <.L24>
+
+00000dd4 <.LBB54>:
+	{
+		uint8_t  ReportINData[SNESTOUSB_INPUT_REPORT_BYTES];
+		uint8_t  ReportID     = 0;
+ dd4:	1d 82       	std	Y+5, r1	; 0x05
+
+00000dd6 <.Loc.117>:
+		uint16_t ReportINSize = 0;
+ dd6:	19 82       	std	Y+1, r1	; 0x01
+ dd8:	1a 82       	std	Y+2, r1	; 0x02
+
+00000dda <.Loc.119>:
+
+		memset(ReportINData, 0, sizeof(ReportINData));
+ dda:	6e 01       	movw	r12, r28
+ ddc:	f3 e0       	ldi	r31, 0x03	; 3
+ dde:	cf 0e       	add	r12, r31
+ de0:	d1 1c       	adc	r13, r1
+ de2:	1b 82       	std	Y+3, r1	; 0x03
+ de4:	1c 82       	std	Y+4, r1	; 0x04
+
+00000de6 <.Loc.120>:
+
+		bool ForceSend         = CALLBACK_HID_Device_CreateHIDReport(HIDInterfaceInfo, &ReportID, HID_REPORT_ITEM_In,
+ de6:	8e 01       	movw	r16, r28
+ de8:	0f 5f       	subi	r16, 0xFF	; 255
+ dea:	1f 4f       	sbci	r17, 0xFF	; 255
+ dec:	96 01       	movw	r18, r12
+ dee:	40 e0       	ldi	r20, 0x00	; 0
+ df0:	be 01       	movw	r22, r28
+ df2:	6b 5f       	subi	r22, 0xFB	; 251
+ df4:	7f 4f       	sbci	r23, 0xFF	; 255
+ df6:	c7 01       	movw	r24, r14
+ df8:	c5 d9       	rcall	.-3190   	; 0x184 <CALLBACK_HID_Device_CreateHIDReport>
+
+00000dfa <.LVL16>:
+ dfa:	b8 2e       	mov	r11, r24
+
+00000dfc <.LVL17>:
+		                                                             ReportINData, &ReportINSize);
+		if (ReportID != 0u || ReportINSize != sizeof(ReportINData))
+ dfc:	8d 81       	ldd	r24, Y+5	; 0x05
+ dfe:	0c 2d       	mov	r16, r12
+ e00:	de 82       	std	Y+6, r13	; 0x06
+ e02:	81 11       	cpse	r24, r1
+ e04:	52 c0       	rjmp	.+164    	; 0xeaa <.L24>
+
+00000e06 <.Loc.124>:
+ e06:	89 81       	ldd	r24, Y+1	; 0x01
+ e08:	9a 81       	ldd	r25, Y+2	; 0x02
+ e0a:	02 97       	sbiw	r24, 0x02	; 2
+ e0c:	09 f0       	breq	.+2      	; 0xe10 <.LVL18>
+
+00000e0e <L0>:
+ e0e:	4d c0       	rjmp	.+154    	; 0xeaa <.L24>
+
+00000e10 <.LVL18>:
+		  return;
+		bool StatesChanged     = false;
+		bool IdlePeriodElapsed = (HIDInterfaceInfo->State.IdleCount && !(HIDInterfaceInfo->State.IdleMSRemaining));
+ e10:	f7 01       	movw	r30, r14
+ e12:	84 85       	ldd	r24, Z+12	; 0x0c
+ e14:	95 85       	ldd	r25, Z+13	; 0x0d
+ e16:	89 2b       	or	r24, r25
+ e18:	29 f0       	breq	.+10     	; 0xe24 <.L39>
+
+00000e1a <.Loc.128>:
+ e1a:	11 e0       	ldi	r17, 0x01	; 1
+ e1c:	86 85       	ldd	r24, Z+14	; 0x0e
+ e1e:	97 85       	ldd	r25, Z+15	; 0x0f
+ e20:	89 2b       	or	r24, r25
+ e22:	09 f0       	breq	.+2      	; 0xe26 <.L30>
+
+00000e24 <.L39>:
+ e24:	10 e0       	ldi	r17, 0x00	; 0
+
+00000e26 <.L30>:
+
+		if (HIDInterfaceInfo->Config.PrevReportINBuffer != NULL)
+ e26:	f7 01       	movw	r30, r14
+ e28:	c6 80       	ldd	r12, Z+6	; 0x06
+ e2a:	d7 80       	ldd	r13, Z+7	; 0x07
+
+00000e2c <.Loc.131>:
+ e2c:	c1 14       	cp	r12, r1
+ e2e:	d1 04       	cpc	r13, r1
+ e30:	09 f4       	brne	.+2      	; 0xe34 <.Loc.132>
+
+00000e32 <L0>:
+ e32:	4b c0       	rjmp	.+150    	; 0xeca <.L32>
+
+00000e34 <.Loc.132>:
+		{
+			StatesChanged = (memcmp(ReportINData, HIDInterfaceInfo->Config.PrevReportINBuffer, ReportINSize) != 0);
+ e34:	42 e0       	ldi	r20, 0x02	; 2
+ e36:	50 e0       	ldi	r21, 0x00	; 0
+ e38:	b6 01       	movw	r22, r12
+ e3a:	80 2f       	mov	r24, r16
+ e3c:	9e 81       	ldd	r25, Y+6	; 0x06
+ e3e:	58 d0       	rcall	.+176    	; 0xef0 <memcmp>
+
+00000e40 <.LVL19>:
+ e40:	8f 83       	std	Y+7, r24	; 0x07
+ e42:	98 87       	std	Y+8, r25	; 0x08
+
+00000e44 <.LVL20>:
+			memcpy(HIDInterfaceInfo->Config.PrevReportINBuffer, ReportINData, HIDInterfaceInfo->Config.PrevReportINBufferSize);
+ e44:	f7 01       	movw	r30, r14
+ e46:	40 85       	ldd	r20, Z+8	; 0x08
+ e48:	50 e0       	ldi	r21, 0x00	; 0
+ e4a:	60 2f       	mov	r22, r16
+ e4c:	7e 81       	ldd	r23, Y+6	; 0x06
+ e4e:	c6 01       	movw	r24, r12
+ e50:	5c d0       	rcall	.+184    	; 0xf0a <memcpy>
+
+00000e52 <.LVL21>:
+		}
+
+		if (ReportINSize && (ForceSend || StatesChanged || IdlePeriodElapsed))
+ e52:	89 81       	ldd	r24, Y+1	; 0x01
+ e54:	9a 81       	ldd	r25, Y+2	; 0x02
+ e56:	89 2b       	or	r24, r25
+ e58:	09 f1       	breq	.+66     	; 0xe9c <.L36>
+
+00000e5a <.Loc.137>:
+ e5a:	b1 10       	cpse	r11, r1
+ e5c:	06 c0       	rjmp	.+12     	; 0xe6a <.L34>
+
+00000e5e <.Loc.138>:
+ e5e:	8f 81       	ldd	r24, Y+7	; 0x07
+ e60:	98 85       	ldd	r25, Y+8	; 0x08
+ e62:	89 2b       	or	r24, r25
+
+00000e64 <.L56>:
+ e64:	11 f4       	brne	.+4      	; 0xe6a <.L34>
+
+00000e66 <.Loc.140>:
+ e66:	11 15       	cp	r17, r1
+ e68:	c9 f0       	breq	.+50     	; 0xe9c <.L36>
+
+00000e6a <.L34>:
+		{
+			HIDInterfaceInfo->State.IdleMSRemaining = HIDInterfaceInfo->State.IdleCount;
+ e6a:	f7 01       	movw	r30, r14
+ e6c:	84 85       	ldd	r24, Z+12	; 0x0c
+ e6e:	95 85       	ldd	r25, Z+13	; 0x0d
+ e70:	86 87       	std	Z+14, r24	; 0x0e
+ e72:	97 87       	std	Z+15, r25	; 0x0f
+
+00000e74 <.LBB55>:
+			 */
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_SelectEndpoint(const uint8_t Address)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UENUM = (Address & ENDPOINT_EPNUM_MASK);
+ e74:	81 81       	ldd	r24, Z+1	; 0x01
+ e76:	8f 70       	andi	r24, 0x0F	; 15
+
+00000e78 <.Loc.147>:
+ e78:	80 93 e9 00 	sts	0x00E9, r24	; 0x8000e9 <.Ldebug_line0+0x7f973d>
+
+00000e7c <.LBE55>:
+
+			Endpoint_SelectEndpoint(HIDInterfaceInfo->Config.ReportINEndpoint.Address);
+
+			if (ReportID)
+ e7c:	8d 81       	ldd	r24, Y+5	; 0x05
+
+00000e7e <.Loc.151>:
+ e7e:	81 11       	cpse	r24, r1
+
+00000e80 <.LBB57>:
+			 *  \param[in] Data  Data to write into the the currently selected endpoint's FIFO buffer.
+			 */
+			static inline void Endpoint_Write_8(const uint8_t Data) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_Write_8(const uint8_t Data)
+			{
+				UEDATX = Data;
+ e80:	80 93 f1 00 	sts	0x00F1, r24	; 0x8000f1 <.Ldebug_line0+0x7f9745>
+
+00000e84 <.LBE57>:
+			  Endpoint_Write_8(ReportID);
+
+			Endpoint_Write_Stream_LE(ReportINData, ReportINSize, NULL);
+ e84:	69 81       	ldd	r22, Y+1	; 0x01
+ e86:	7a 81       	ldd	r23, Y+2	; 0x02
+ e88:	40 e0       	ldi	r20, 0x00	; 0
+ e8a:	50 e0       	ldi	r21, 0x00	; 0
+ e8c:	80 2f       	mov	r24, r16
+ e8e:	9e 81       	ldd	r25, Y+6	; 0x06
+ e90:	1a db       	rcall	.-2508   	; 0x4c6 <Endpoint_Write_Stream_LE>
+
+00000e92 <.LBB59>:
+			 */
+			static inline void Endpoint_ClearIN(void) ATTR_ALWAYS_INLINE;
+			static inline void Endpoint_ClearIN(void)
+			{
+				#if !defined(CONTROL_ONLY_DEVICE)
+					UEINTX &= (uint8_t)~((1 << TXINI) | (1 << FIFOCON));
+ e92:	80 91 e8 00 	lds	r24, 0x00E8	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+ e96:	8e 77       	andi	r24, 0x7E	; 126
+ e98:	80 93 e8 00 	sts	0x00E8, r24	; 0x8000e8 <.Ldebug_line0+0x7f973c>
+
+00000e9c <.L36>:
+ e9c:	80 91 e4 00 	lds	r24, 0x00E4	; 0x8000e4 <.Ldebug_line0+0x7f9738>
+ ea0:	90 91 e5 00 	lds	r25, 0x00E5	; 0x8000e5 <.Ldebug_line0+0x7f9739>
+
+00000ea4 <.LBE61>:
+
+			Endpoint_ClearIN();
+		}
+
+		HIDInterfaceInfo->State.PrevFrameNum = USB_Device_GetFrameNumber();
+ ea4:	f7 01       	movw	r30, r14
+ ea6:	82 87       	std	Z+10, r24	; 0x0a
+ ea8:	93 87       	std	Z+11, r25	; 0x0b
+
+00000eaa <.L24>:
+	}
+}
+ eaa:	28 96       	adiw	r28, 0x08	; 8
+ eac:	0f b6       	in	r0, 0x3f	; 63
+ eae:	f8 94       	cli
+ eb0:	de bf       	out	0x3e, r29	; 62
+ eb2:	0f be       	out	0x3f, r0	; 63
+ eb4:	cd bf       	out	0x3d, r28	; 61
+ eb6:	df 91       	pop	r29
+ eb8:	cf 91       	pop	r28
+ eba:	1f 91       	pop	r17
+ ebc:	0f 91       	pop	r16
+ ebe:	ff 90       	pop	r15
+ ec0:	ef 90       	pop	r14
+
+00000ec2 <.LVL29>:
+ ec2:	df 90       	pop	r13
+ ec4:	cf 90       	pop	r12
+ ec6:	bf 90       	pop	r11
+ ec8:	08 95       	ret
+
+00000eca <.L32>:
+		{
+			StatesChanged = (memcmp(ReportINData, HIDInterfaceInfo->Config.PrevReportINBuffer, ReportINSize) != 0);
+			memcpy(HIDInterfaceInfo->Config.PrevReportINBuffer, ReportINData, HIDInterfaceInfo->Config.PrevReportINBufferSize);
+		}
+
+		if (ReportINSize && (ForceSend || StatesChanged || IdlePeriodElapsed))
+ eca:	b1 14       	cp	r11, r1
+ ecc:	cb cf       	rjmp	.-106    	; 0xe64 <.L56>
+
+00000ece <__mulhi3>:
+ ece:	00 24       	eor	r0, r0
+
+00000ed0 <.Loc.1>:
+ ed0:	55 27       	eor	r21, r21
+
+00000ed2 <.Loc.2>:
+ ed2:	04 c0       	rjmp	.+8      	; 0xedc <.L31>
+
+00000ed4 <.L11>:
+ ed4:	08 0e       	add	r0, r24
+
+00000ed6 <.Loc.4>:
+ ed6:	59 1f       	adc	r21, r25
+
+00000ed8 <.L21>:
+ ed8:	88 0f       	add	r24, r24
+
+00000eda <.Loc.6>:
+ eda:	99 1f       	adc	r25, r25
+
+00000edc <.L31>:
+ edc:	00 97       	sbiw	r24, 0x00	; 0
+
+00000ede <.Loc.8>:
+ ede:	29 f0       	breq	.+10     	; 0xeea <.L91>
+
+00000ee0 <.Loc.9>:
+ ee0:	76 95       	lsr	r23
+
+00000ee2 <.Loc.10>:
+ ee2:	67 95       	ror	r22
+
+00000ee4 <.Loc.11>:
+ ee4:	b8 f3       	brcs	.-18     	; 0xed4 <.L11>
+
+00000ee6 <.Loc.12>:
+ ee6:	71 05       	cpc	r23, r1
+
+00000ee8 <.Loc.13>:
+ ee8:	b9 f7       	brne	.-18     	; 0xed8 <.L21>
+
+00000eea <.L91>:
+ eea:	80 2d       	mov	r24, r0
+
+00000eec <.Loc.15>:
+ eec:	95 2f       	mov	r25, r21
+
+00000eee <.Loc.16>:
+ eee:	08 95       	ret
+
+00000ef0 <memcmp>:
+ ef0:	fb 01       	movw	r30, r22
+ ef2:	dc 01       	movw	r26, r24
+ ef4:	04 c0       	rjmp	.+8      	; 0xefe <.L_memcmp_start>
+
+00000ef6 <.L_memcmp_loop>:
+ ef6:	8d 91       	ld	r24, X+
+ ef8:	01 90       	ld	r0, Z+
+ efa:	80 19       	sub	r24, r0
+ efc:	21 f4       	brne	.+8      	; 0xf06 <.L_memcmp_done>
+
+00000efe <.L_memcmp_start>:
+ efe:	41 50       	subi	r20, 0x01	; 1
+ f00:	50 40       	sbci	r21, 0x00	; 0
+ f02:	c8 f7       	brcc	.-14     	; 0xef6 <.L_memcmp_loop>
+ f04:	88 1b       	sub	r24, r24
+
+00000f06 <.L_memcmp_done>:
+ f06:	99 0b       	sbc	r25, r25
+ f08:	08 95       	ret
+
+00000f0a <memcpy>:
+ f0a:	fb 01       	movw	r30, r22
+ f0c:	dc 01       	movw	r26, r24
+ f0e:	02 c0       	rjmp	.+4      	; 0xf14 <.L_memcpy_start>
+
+00000f10 <.L_memcpy_loop>:
+ f10:	01 90       	ld	r0, Z+
+ f12:	0d 92       	st	X+, r0
+
+00000f14 <.L_memcpy_start>:
+ f14:	41 50       	subi	r20, 0x01	; 1
+ f16:	50 40       	sbci	r21, 0x00	; 0
+ f18:	d8 f7       	brcc	.-10     	; 0xf10 <.L_memcpy_loop>
+ f1a:	08 95       	ret
+
+00000f1c <_exit>:
+ f1c:	f8 94       	cli
+
+00000f1e <__stop_program>:
+ f1e:	ff cf       	rjmp	.-2      	; 0xf1e <__stop_program>

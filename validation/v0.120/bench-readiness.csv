@@ -1,0 +1,14 @@
+ID,Gate,Status,Evidence,Notes
+P01,Actual candidate ELF and HEX identity,PASS_STATIC_HID_ONLY,validation/v0.120/build-binary-stack-audit.json,HID-only binary identity; other candidates retain prior status; no device readback
+P02,Application flash boundary and stack budget,BLOCKED_OVERALL,validation/v0.120/build-binary-stack-audit.json,HID-only static screen passes known VLA gate; combined image and runtime watermark pending
+P03,Prototype assembly approval and inspection,NOT_RUN,,No fabrication approval
+P04,Single nominal 5 V supply and rail measurements,NOT_RUN,,Current limited no backfeed
+P05,MCU signature fuse and lock readback,NOT_RUN,,No writes
+P06,Flash EEPROM bootloader backup and recovery,NOT_RUN,,Stop if protected or unreadable
+P07,Exact image programming and fuse approval,BLOCKED,,"HID-only fix verified statically; integration, runtime verification and separate approval pending"
+P08,Reset CPU clock and oscillator startup,NOT_RUN,,POR external watchdog BOD applicable USB reset and boot paths
+P09,Nominal voltage baseline and clock-only tests,BLOCKED,,"HID-only fix verified statically; integration, runtime verification and separate approval pending"
+P10,Controller supply and logic compatibility,NOT_RUN,,Check actual controller variants
+P11,Voltage architecture and BOD qualification,NOT_RUN,,No low-voltage sweep until separately reviewed
+P12,DFU qualification if retained,NOT_RUN,,Independent target-specific build and recovery
+P13,Promotion decision,BLOCKED,,"HID-only fix verified statically; integration, runtime verification and separate approval pending"

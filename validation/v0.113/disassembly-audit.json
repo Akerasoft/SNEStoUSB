@@ -1,0 +1,39 @@
+{
+  "status": "PASS_STATIC_SCREEN",
+  "checks": {
+    "toolchain_and_target": true,
+    "strict_flags": true,
+    "successful_build_no_diagnostics": true,
+    "build_sizes": true,
+    "avr_elf": true,
+    "map_sizes": true,
+    "lss_sizes": true,
+    "map_symbols": true,
+    "lss_symbols": true,
+    "instruction_listing_unique": true,
+    "idle_mode_mask": true,
+    "interrupt_mask_and_three_guards": true,
+    "arm_sleep_adjacent_sei_sleep_and_disarm": true,
+    "normal_hid_path": true,
+    "usb_interrupt_vector": true,
+    "suspend_guards_and_pll_off": true,
+    "wake_guards_pll_lock_clock_restore": true,
+    "wake_interrupt_rearm_and_state_restore": true,
+    "interrupt_return": true,
+    "explicit_sleep_mnemonics": true
+  },
+  "memory_bytes": {
+    "flash": 4354,
+    "static_sram": 50
+  },
+  "limitations": [
+    "Exact reviewed v0.112 code windows and symbol layout only; changed compiler or layout requires manual review.",
+    "No ELF/HEX provided; text evidence cannot authenticate a flash image.",
+    "No runtime, wake latency, current, stack high-water or compliance evidence."
+  ],
+  "input_sha256": {
+    "build_log": "f2b09cc8b53a1d6cf7f63f6e3493d91e8d45b8d6a4b4f99148fdbea410afd77f",
+    "lss": "7f1869a5bd1356f5312f79b18bfacf1f115cc8c7968e39b4a3cbc519c4bb52e2",
+    "map": "2b9afec36516cdf87f615b36fcfd661c270b9869db3c83c3078aa2dc087a771e"
+  }
+}

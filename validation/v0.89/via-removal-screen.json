@@ -1,0 +1,39 @@
+{
+  "status": "STATIC_SCREEN_ONLY",
+  "source_v088_sha256": "5958e4d6ab44a84f92b8bb3ed691ceb2985938b2a660a4388255cff8294e37ad",
+  "candidate_v089_sha256": "d882c3f8420c1f3444d2bb98e8639b995628456c06535e13858559b1a1609c22",
+  "removed_via": {
+    "at_mm": [
+      124.7,
+      109.0
+    ],
+    "net": "GND",
+    "uuid": "752e44d9-cb36-4772-bd00-abbd28341e3d",
+    "size_mm": 0.6,
+    "drill_mm": 0.3
+  },
+  "minimum_explicit_track_to_via_copper_gap_mm": 0.2154744383391463,
+  "top_zone_outline_to_via_center_mm": 2.200000000000003,
+  "via_count_before": 31,
+  "via_count_after": 30,
+  "segment_count": 154,
+  "all_other_pcb_nodes_equal": true,
+  "usb_audit_equal": true,
+  "power_audit_equal_except_hash": true,
+  "v088_uploaded_files_sha256": {
+    "summary.csv": "dae6fc217028021c082b3534a858c541f2ee1a9b38f620cb129fcb9da7165537",
+    "firmware-build.log": "860bd445f49b286f637c421bfa81e5ec93c167b727a03ec10dc19c329281e33c",
+    "drc.rpt": "2561c41506a46b7395b2eec3e7c0d3ce642a4be4dd08b5d9661fed0dfcf42b32",
+    "erc.rpt": "3a0cab9e3d71467323f5b6639abcfeb9707b3312b449d20b1cdfee9e94450210",
+    "filled/SNEStoUSB.kicad_pcb": "b0a9020a7d8b569b62017af8bb51301e7f6695bf387fce4b43554bdeb022ad8d",
+    "power-path-audit.json": "14f17e5a94aa0c6e749991367d020a6f7111e50a15ec23dd91145f61c15ae198",
+    "oscillator-ground-audit.json": "2a07d90e89cfb17e67a32c2c8c0d4f70eb4480be4239c17e41c320902cdbab10",
+    "filled-drc.rpt": "8579c853097dd8c5f95f74d2a301efa05c0b29b24d71e3bf969453a798aa105d"
+  },
+  "v088_capture_manifest_present": false,
+  "limitations": [
+    "No KiCad DRC or new zone fill performed locally.",
+    "Static screen of track and zone geometry is not electrical validation.",
+    "v0.88 uploaded filled file DRC failed; not a validated manufacturing board."
+  ]
+}

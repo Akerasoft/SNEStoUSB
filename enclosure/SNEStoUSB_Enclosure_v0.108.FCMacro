@@ -1,0 +1,109 @@
+# Copyright (c) Akerasoft 2026
+# SPDX-License-Identifier: CC-BY-4.0
+# https://creativecommons.org/licenses/by/4.0/legalcode
+# FreeCAD macro: SNEStoUSB enclosure, dimensions in mm
+import FreeCAD as App
+import Part, Mesh, Draft
+from FreeCAD import Vector as V
+import os
+# Select a TrueType font installed on the host; override with environment variable.
+font_candidates = [os.environ.get("AKERASOFT_FONT", ""),
+    os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts", "arialbd.ttf"),
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/Library/Fonts/Arial Bold.ttf"]
+font = next((f for f in font_candidates if f and os.path.isfile(f)), None)
+if not font: raise RuntimeError("Set AKERASOFT_FONT to an installed TrueType font")
+# Editable design parameters; PCB origin maps to (2.5,2.5).
+W,D,H = 65.0,60.0,25.0
+wall,floor,lid_t = 2.0,2.0,2.0
+standoff,pcb_t = 4.0,1.6
+pcb_x,pcb_y = 2.5,2.5
+# Photo-derived SNES reference envelope, not manufacturer dimensions.
+# J2 pad row maps from KiCad (116.75,143.5), outer pin span 26.5 mm.
+snes_cx = pcb_x + 16.75 + 26.5/2 + 1.5
+snes_row_y = pcb_y + 43.5
+snes_pcb_top = floor + standoff + pcb_t
+snes_flange_w,snes_flange_h,snes_flange_t = 44.0,14.0,1.5
+snes_body_w,snes_body_h,snes_depth = 41.0,12.0,12.0
+snes_pin_to_face = 14.0 # uncertain; actual plug reach requires measurement
+snes_face_y = snes_row_y + snes_pin_to_face
+snes_w,snes_z = 48.0,6.6 # provisional 2 mm lateral clearance per side
+snes_h = H-lid_t-snes_z
+usb_w,usb_h,usb_z,usb_y = 12.0,7.0,7.0,22.5 # provisional
+out = os.path.join(os.path.expanduser('~'),'SNEStoUSB_enclosure_v0.108_output')
+os.makedirs(out,exist_ok=True)
+doc=App.newDocument('SNEStoUSB_Enclosure')
+def box(x,y,z,a,b,c): return Part.makeBox(a,b,c,V(x,y,z))
+def cyl(x,y,z,r,h): return Part.makeCylinder(r,h,V(x,y,z))
+base=box(0,0,0,W,D,H-lid_t).cut(box(wall,wall,floor,W-2*wall,D-2*wall,H-floor))
+# Openings through front (+Y) and left (-X) walls.
+base=base.cut(box(snes_cx-snes_w/2,D-wall-0.1,snes_z,snes_w,wall+0.2,snes_h+0.1))
+base=base.cut(box(-0.1,usb_y-usb_w/2,usb_z,wall+0.2,usb_w,usb_h))
+# PCB standoffs: pilot holes for M3 thread-forming screws; verify with test print.
+for x,y in [(4,4),(56,4),(4,51),(56,45)]:
+    x+=pcb_x; y+=pcb_y
+    base=base.fuse(cyl(x,y,floor,3.5,standoff)).cut(cyl(x,y,floor,1.25,standoff+0.1))
+# Lid bosses located outside PCB side edges; narrow wall-integrated bosses.
+# Use M2 screws for lid, pilot holes from top, not through floor.
+fix=[(2.8,17),(W-2.8,17),(2.8,43),(W-2.8,43)]
+cover=box(0,0,H-lid_t,W,D,lid_t)
+for x,y in fix:
+    base=base.fuse(cyl(x,y,H-lid_t-5,2.4,5)).cut(cyl(x,y,H-lid_t-4.5,0.8,4.6))
+    cover=cover.cut(cyl(x,y,H-lid_t-0.1,1.15,lid_t+0.2))
+# Recessed branding on the outside of the lid, centered in XY.
+logo_depth, logo_size = 0.6, 5.0
+logo = Draft.make_shapestring("Akerasoft", font, logo_size, 0.0)
+doc.recompute()
+shape = logo.Shape.copy()
+if shape.isNull() or not shape.Faces:
+    raise RuntimeError("Brand lettering has no faces")
+bb = shape.BoundBox
+if bb.XLength > W-14 or bb.YLength > D-14:
+    raise RuntimeError("Brand lettering exceeds lid safe area")
+shape.translate(V(W/2-(bb.XMin+bb.XMax)/2, D/2-(bb.YMin+bb.YMax)/2, H-logo_depth-bb.ZMin))
+for face in shape.Faces:
+    cover = cover.cut(face.extrude(V(0,0,logo_depth+0.1)))
+doc.removeObject(logo.Name)
+base=base.removeSplitter(); cover=cover.removeSplitter()
+for name,shape in [('Base',base),('Lid',cover)]:
+    if not shape.isValid() or len(shape.Solids)!=1: raise RuntimeError(name+' invalid or disconnected')
+    obj=doc.addObject('Part::Feature',name); obj.Shape=shape
+# Imported from v0.107 KiCad export, translated J2 and updated drill bores for v0.108.
+# Set SNESTOUSB_PCB_STEP if running from FreeCAD's copied macro directory.
+step_path=os.environ.get('SNESTOUSB_PCB_STEP') or os.path.join(os.path.dirname(os.path.abspath(globals().get('__file__', 'SNEStoUSB_Enclosure.FCMacro'))), 'generated-v0.108', 'PCB_reference.step')
+if not os.path.isfile(step_path): raise RuntimeError('Set SNESTOUSB_PCB_STEP to generated-v0.108/PCB_reference.step')
+pcb=doc.addObject('Part::Feature','PCB_reference'); pcb.Shape=Part.read(step_path)
+# Reference-only D-ended outer profile. Rounded +X end is the pin 5–7 side.
+# Radius = half profile height (provisional); flat end retains square corners.
+def snes_profile(xc,y,z,w,h,depth):
+    x0, x1 = xc-w/2, xc+w/2
+    rad = h/2
+    a,b,c,d,e = V(x0,y,z), V(x1-rad,y,z), V(x1,y,z+rad), V(x1-rad,y,z+h), V(x0,y,z+h)
+    wire = Part.Wire([Part.makeLine(a,b),Part.Arc(b,c,d).toShape(),Part.makeLine(d,e),Part.makeLine(e,a)])
+    return Part.Face(wire).extrude(V(0,depth,0))
+body = snes_profile(snes_cx,snes_face_y-snes_depth,snes_pcb_top,snes_body_w,snes_body_h,snes_depth-snes_flange_t)
+flange = snes_profile(snes_cx,snes_face_y-snes_flange_t,snes_pcb_top,snes_flange_w,snes_flange_h,snes_flange_t)
+envelope = body.fuse(flange).removeSplitter()
+if not envelope.isValid() or len(envelope.Solids)!=1: raise RuntimeError('SNES reference invalid')
+socket = doc.addObject('Part::Feature','SNES_connector_envelope'); socket.Shape=envelope
+# PCB reference already includes detailed J2; don't check it against its own envelope.
+for a,b in [(base,pcb.Shape),(cover,pcb.Shape),(base,envelope),(cover,envelope),(base,cover)]:
+    if a.common(b).Volume > 1e-5: raise RuntimeError('Mechanical envelope interference')
+doc.recompute()
+if App.GuiUp:
+    pcb.ViewObject.Visibility=True
+    pcb.ViewObject.ShapeColor=(0.15,0.5,0.25)
+    socket.ViewObject.ShapeColor=(0.35,0.35,0.35)
+    socket.ViewObject.Visibility=False
+    doc.Lid.ViewObject.Visibility=False
+    Gui.activeDocument().activeView().viewAxonometric(); Gui.activeDocument().activeView().fitAll()
+doc.saveAs(os.path.join(out,'SNEStoUSB_Enclosure.FCStd'))
+Part.export([doc.Base,doc.Lid],os.path.join(out,'SNEStoUSB_Enclosure.step'))
+Part.export([doc.Base,doc.Lid,pcb],os.path.join(out,'SNEStoUSB_Enclosure_reference.step'))
+Part.export([socket],os.path.join(out,'SNES_connector_envelope.step'))
+Mesh.export([doc.Base],os.path.join(out,'Base.stl'))
+# Move lid to print bed for standalone STL, then restore assembled position.
+doc.Lid.Placement.Base=V(0,0,-(H-lid_t)); doc.recompute()
+Mesh.export([doc.Lid],os.path.join(out,'Lid.stl'))
+doc.Lid.Placement.Base=V(0,0,0); doc.recompute()
+App.Console.PrintMessage('Enclosure files saved to '+out+'\n')

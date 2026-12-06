@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Nintendo")(type "KiCad")(uri "${KIPRJMOD}/../../hardware/footprints/Nintendo.pretty")(options "")(descr "User supplied Nintendo socket"))
+  (lib (name "SNEStoUSB_USB")(type "KiCad")(uri "${KIPRJMOD}/../../hardware/footprints/SNEStoUSB_USB.pretty")(options "")(descr "Modified KiCad USB4085 footprint"))
+  (lib (name "SNEStoUSB_Local")(type "KiCad")(uri "${KIPRJMOD}/../../hardware/footprints/SNEStoUSB_Local.pretty")(options "")(descr "Project-local provisional footprints"))
+)

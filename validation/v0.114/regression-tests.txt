@@ -1,0 +1,8 @@
+Clock-only experimental workspace: /tmp/tmpvg8e_x13/candidate
+Experimental firmware workspace: /tmp/tmprfv9k3bq/candidate
+Experimental firmware workspace: /tmp/tmpcvagv621/candidate
+..................................................................................
+----------------------------------------------------------------------
+Ran 82 tests in 0.933s
+
+OK

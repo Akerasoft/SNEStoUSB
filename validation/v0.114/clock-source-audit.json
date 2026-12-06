@@ -1,0 +1,9 @@
+{
+  "dry_run_exit": 0,
+  "compile_command_count": 14,
+  "all_compile_commands_use_F_CPU_8000000_and_F_USB_16000000": true,
+  "all_compile_commands_use_Werror": true,
+  "candidate_manifest_file_count": 1465,
+  "avr_compilation": "NOT_RUN",
+  "physical_verification": "NOT_RUN"
+}

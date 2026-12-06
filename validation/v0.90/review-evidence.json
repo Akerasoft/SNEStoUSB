@@ -1,0 +1,55 @@
+{
+  "status": "PROPOSAL_ONLY",
+  "validated_v089_board_sha256": "d882c3f8420c1f3444d2bb98e8639b995628456c06535e13858559b1a1609c22",
+  "filled_board_sha256": "49cd01e89e2ed89b6847e348d7c8ecdfd4c4a2f7a62c169af05878e4e3701703",
+  "v089_uploaded_files_sha256": {
+    "summary.csv": "6f373322ae3a3dd42acb349d25d93ee5354270a07add7d25897a74d06f9124bc",
+    "firmware-build.log": "860bd445f49b286f637c421bfa81e5ec93c167b727a03ec10dc19c329281e33c",
+    "drc.rpt": "f20f934f49a85ec9d1c884e3063e34314f38b9fb41c62922b66bd0ad593a6c92",
+    "erc.rpt": "9008420a20d4ad901b779b12426767590f2716843ae3efa2bab198aac946563c",
+    "filled/SNEStoUSB.kicad_pcb": "49cd01e89e2ed89b6847e348d7c8ecdfd4c4a2f7a62c169af05878e4e3701703",
+    "power-path-audit.json": "302af8aa4123bf5484224c52ab80d2def8b22a896319bf1bc3722a1ea6f72eac",
+    "oscillator-ground-audit.json": "db97b7c5851496ae15f239a28e456e428659723b31f075d199d4bf9cc6729bbf",
+    "filled-drc.rpt": "3375c0cfb15bbec758d28631ca16ac3ea3e5fba7d405d77abc4ce2c3de9349e2",
+    "ground-capture.json": "31bc91bc7e0165a8ffb5b13a9d37b233c2c25d2abe36884f7fc105bbcb401b3b",
+    "ground-fill-audit.json": "59a7c8b0a7fcfc4849c4ae19851ba9a1e10119b7f932579bfb57b76644fc0b40"
+  },
+  "all_five_standard_gates_pass": true,
+  "all_capture_hashes_match": true,
+  "all_three_audits_match": true,
+  "schematic_proposal": {
+    "sha256": "39cb6b5e2a6fd837205a45042ab6f20760a2e774552b7f11b5f4f92e19a7a63c",
+    "new_symbols": 1,
+    "new_wires": 2,
+    "changed_existing_labels": 2,
+    "expected_nets": {
+      "5V": [
+        "U1.4",
+        "U1.31",
+        "C2.1",
+        "C3.1",
+        "FB1.1"
+      ],
+      "AVCC_FILTERED": [
+        "U1.32",
+        "C4.1",
+        "FB1.2"
+      ],
+      "GND": [
+        "C4.2"
+      ]
+    },
+    "static_label_and_wire_checks_pass": true,
+    "erc_run": false
+  },
+  "routing_screen": {
+    "UVCC_feed_min_screened_clearance_mm": 0.26221929050911963,
+    "top_placement_candidates_screened_narrow": 858,
+    "top_placement_candidates_screened_expanded": 1424,
+    "two_layer_local_avcc_via_candidates": 20,
+    "right_side_bead_via_placement_candidates": 86,
+    "wide_bead_via_placement_candidates": 1711,
+    "complete_candidate_adopted": false,
+    "limitations": "Bounded geometry searches; counts are preliminary eligible placements, not completed routes; some searches stopped at time limit. No exhaustive impossibility claim."
+  }
+}

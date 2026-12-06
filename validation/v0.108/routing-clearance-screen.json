@@ -1,0 +1,43 @@
+{
+  "status": "STATIC_SCREEN_ONLY",
+  "J2_old_xy_mm": [
+    116.75,
+    139
+  ],
+  "J2_new_xy_mm": [
+    116.75,
+    143.5
+  ],
+  "shift_mm": 4.5,
+  "changed_segments": [
+    "024602e1-07f3-4f70-9252-13556e71c932",
+    "1b8695e9-291b-4662-8823-e33ad14c77cd",
+    "5f733c0a-fbfa-4da5-92a3-f96e02bc9a72",
+    "95621c4f-1def-489d-9906-46d5ed08cb4d",
+    "b07ab2c8-39c1-4c37-9958-d99704cc91c8",
+    "e3d284d1-8c87-4c0b-af63-34b6fe8a4cac",
+    "ecf2f6dc-1c9c-4bc0-b0dc-cbd440fda58e"
+  ],
+  "min_changed_copper_clearance_mm": [
+    0.22073020472519161,
+    "5f733c0a-fbfa-4da5-92a3-f96e02bc9a72",
+    "24f539e3-e1f8-4e4c-83c9-46ea72a4c53a",
+    "SNES_DATA",
+    "SNES_LATCH"
+  ],
+  "min_changed_copper_board_edge_mm": 9.259999999999991,
+  "mounting_courtyard_gaps_mm": {
+    "H1": 34.63785895794091,
+    "H2": 34.585312539796476,
+    "H3": 0.7999999999999998,
+    "H4": 0.2999999999999998
+  },
+  "USB_routing_unchanged": true,
+  "old_J2_VBUS_planar_mm": 40.961676149759306,
+  "new_J2_VBUS_planar_mm": 45.4579117569116,
+  "decoupling_unchanged": true,
+  "limitations": [
+    "Non-zone geometric copper screen, not KiCad DRC; pad shapes approximated, drill, mask and silk checks pending.",
+    "Fresh ground fill, DRC/ERC/parity and export required."
+  ]
+}

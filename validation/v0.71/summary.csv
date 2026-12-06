@@ -1,0 +1,5 @@
+"Check","Status","Detail"
+"Schematic ERC","PASS","Command completed"
+"PCB DRC","PASS","Command completed"
+"Firmware build","FAIL","make failed with exit code 2"
+"Compiler/linker warnings","PASS","Count: 0"

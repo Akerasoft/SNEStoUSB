@@ -1,0 +1,23 @@
+test_id,firmware_role,firmware_sha256,prototype_id,host_os,controller_id_or_none,cable_orientation,fixture_id,ambient_C,trials_attempted,trials_passed,vbus_V,vcc_min_V,uvcc_min_V,avcc_min_V,ucap_V,j2_supply_V,active_current_mA,suspend_avg_mA,current_uncertainty_mA,resume_latency_ms,evidence_path,status,notes
+T01,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T02,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T03,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T04,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T05,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T06,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T07,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T08,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T09,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T10,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T11,active_baseline,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T01,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T02,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T03,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T04,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T05,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T06,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T07,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T08,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T09,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T10,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.
+T11,v0.112_candidate,,,,,,,,,,,,,,,,,,,,,NOT_RUN,Duplicate for each controller/cable configuration; record per-trial evidence.

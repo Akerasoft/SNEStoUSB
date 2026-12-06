@@ -1,0 +1,93 @@
+{
+  "source_FreeCAD_sha256": "11e76dd057a8490da0488a7c7b400a2efdb06932d37674639a8b828aaef34f12",
+  "source_screenshot_sha256": "5164900e9290e5376a831017ba5beab74ed179d5dff6b002b6573e7835b4bd5f",
+  "source_solids": {
+    "base": 1,
+    "lid": 1,
+    "pcb": 109,
+    "envelope": 1
+  },
+  "opening": {
+    "width_mm": 45,
+    "height_mm": 15,
+    "round_end_radius_mm": 7.5,
+    "clearance_mm": 0.5,
+    "x_bounds_mm": [
+      11.5,
+      56.5
+    ],
+    "z_bounds_mm": [
+      7.1,
+      22.1
+    ],
+    "top_rail_mm": 0.9,
+    "wall_mm": 2
+  },
+  "base_added_mm3": 272.685413235573,
+  "base_removed_mm3": 0.0,
+  "interference_checks": {
+    "PCB_vs_base_mm3": 0.0,
+    "PCB_vs_lid_mm3": 0.0,
+    "envelope_vs_base_mm3": 0.0,
+    "envelope_vs_lid_mm3": 0.0,
+    "base_vs_lid_mm3": 0.0,
+    "nominal_D_gauge_vs_base_mm3": 0.0,
+    "nominal_D_gauge_vs_lid_mm3": 0.0
+  },
+  "oversize_D_gauge_collision_mm3": 115.34734306532079,
+  "usb_nominal_gauge_collision_mm3": 0.0,
+  "step_solid_counts": {
+    "Base.step": 1,
+    "PCB_reference.step": 109,
+    "SNEStoUSB_Enclosure_reference.step": 111,
+    "Lid.step": 1
+  },
+  "meshes": {
+    "Base.stl": {
+      "watertight": true,
+      "volume_mm3": 17251.390613828396,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          60.0,
+          23.0
+        ]
+      ]
+    },
+    "Lid.stl": {
+      "watertight": true,
+      "volume_mm3": 7725.6032882460895,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          60.0,
+          2.0
+        ]
+      ]
+    }
+  },
+  "generated_sha256": {
+    "Base.step": "68c4a24ac234a5a6406b9ce84fdb5af36da34926a8882beb576b04321f65351e",
+    "PCB_reference.step": "960cdc876081483bc8e2e5d4bc8c07f8a8b087027d4b46c9ab4823956c3945c9",
+    "SNEStoUSB_Enclosure_reference.step": "13ff8bf9471582e618a0bfb09ef67ac8d838d2330dcf7fbb1d4b6d764e2e0a29",
+    "Lid.step": "f012f23b9bd30fb8565e423f287ef0ab38a5f17964a79d7f68812d7dd1c39d70",
+    "Base.stl": "b051983dbcba0360430003d58c27b96c2e403bd5361857922f6846eee0bb06c0",
+    "Lid.stl": "2d7b2b59a16f5b47dcfbd3f5070b7f96e9af1b3dd40a9ac2d98657f4c43052ba"
+  },
+  "limitations": [
+    "Nominal photo-derived connector model; 0.5 mm clearance is a design choice, not verified physical fit.",
+    "Top rail is 0.9 mm; check print strength and insertion force.",
+    "CAD from uploaded FreeCAD solids; macro not executed locally; no native FCStd generated.",
+    "STEP export does not preserve all original colors."
+  ]
+}

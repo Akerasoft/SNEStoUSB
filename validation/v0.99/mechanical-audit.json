@@ -1,0 +1,99 @@
+{
+  "status": "PROVISIONAL_MECHANICAL_SCREEN",
+  "input_fcstd_sha256": "b4c90e57bb1b45b7969dd0b2939a523259e42641814694ded80b2ef407a05583",
+  "active_pcb_sha256": "093023d0717c4ed2c7de4d535ba89cbe0d599d711ca785796086066fb41a2958",
+  "connector": {
+    "outer_pin_span_mm": 26.5,
+    "row_center_xy_mm": [
+      32.5,
+      41.5
+    ],
+    "body_w_h_depth_mm": [
+      36,
+      12,
+      12
+    ],
+    "flange_w_h_t_mm": [
+      39,
+      14,
+      1.5
+    ],
+    "pin_to_face_mm": 14,
+    "face_y_mm": 55.5,
+    "face_setback_mm": 4.5,
+    "pcb_top_z_mm": 7.6,
+    "flange_top_z_mm": 21.6,
+    "lid_clearance_mm": 1.3999999999999986,
+    "max_estimated_height_lid_clearance_mm": 0.3999999999999986
+  },
+  "opening": {
+    "old_width_height_mm": [
+      41,
+      15
+    ],
+    "new_width_height_mm": [
+      43,
+      16.4
+    ],
+    "x_range_mm": [
+      11,
+      54
+    ],
+    "z_range_mm": [
+      6.6,
+      23
+    ],
+    "open_top": true
+  },
+  "intersections_mm3": {
+    "base_pcb_mm3": 0.0,
+    "lid_pcb_mm3": 0.0,
+    "base_connector_mm3": 0.0,
+    "lid_connector_mm3": 0.0,
+    "pcb_connector_mm3": 0.0,
+    "base_lid_mm3": 0.0
+  },
+  "base_volume_before_mm3": 17323.33001240707,
+  "base_volume_after_mm3": 17142.930012407065,
+  "mesh_checks": {
+    "Base": {
+      "watertight": true,
+      "winding_consistent": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          60.0,
+          23.0
+        ]
+      ],
+      "volume_mm3": 17142.631990575203
+    },
+    "Lid": {
+      "watertight": true,
+      "winding_consistent": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          65.0,
+          60.0,
+          2.0
+        ]
+      ],
+      "volume_mm3": 7725.6032882460895
+    }
+  },
+  "limitations": [
+    "Photographic bounding envelope only; no pin or plug geometry, component height, USB alignment, tolerance stack or physical assembly test.",
+    "STEP/STL generated using OpenCascade/CadQuery from uploaded FreeCAD BREP; updated FreeCAD macro syntax checked, not executed here.",
+    "No PCB modifications."
+  ]
+}

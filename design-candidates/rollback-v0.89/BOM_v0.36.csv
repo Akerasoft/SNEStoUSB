@@ -1,0 +1,22 @@
+Reference,Value,Footprint candidate,Specification,Status
+U1,ATmega16U2-AU,Package_QFP:TQFP-32_7x7mm_P0.8mm,TQFP-32,Provisional; verify part and land pattern
+J1,GCT USB4085-GF-A,SNEStoUSB_USB:USB_C_Receptacle_GCT_USB4085_PCBWay,USB 2.0 through-hole receptacle; provisional placement,PCBWay geometry accepted; pending Windows DRC and mechanical qualification
+J2,SNES_AE_2251832647647315,,"https://www.aliexpress.us/item/2251832647647315.html; verify variant, dimensions and pinout",User selected; footprint pending
+J3,AVR_ISP,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,Standard AVR 2x3,Provisional; verify part and land pattern
+R1,5.1k,Resistor_SMD:R_0603_1608Metric,"1%, 0603, >=0.1 W",Provisional; verify part and land pattern
+R2,5.1k,Resistor_SMD:R_0603_1608Metric,"1%, 0603, >=0.1 W",Provisional; verify part and land pattern
+R3,22R,Resistor_SMD:R_0603_1608Metric,"1%, 0603, >=0.1 W",Provisional; verify part and land pattern
+R4,22R,Resistor_SMD:R_0603_1608Metric,"1%, 0603, >=0.1 W",Provisional; verify part and land pattern
+R5,10k,Resistor_SMD:R_0603_1608Metric,"1%, 0603, >=0.1 W",Provisional; verify part and land pattern
+R6,10k,Resistor_SMD:R_0603_1608Metric,"1%, 0603, >=0.1 W",Provisional; verify part and land pattern
+C1,1uF,Capacitor_SMD:C_0603_1608Metric,"0603, >=10 V; X7R; verify effective capacitance",Provisional; verify part and land pattern
+C2,100nF,Capacitor_SMD:C_0603_1608Metric,"0603, >=10 V; X7R; verify effective capacitance",Provisional; verify part and land pattern
+C3,100nF,Capacitor_SMD:C_0603_1608Metric,"0603, >=10 V; X7R; verify effective capacitance",Provisional; verify part and land pattern
+C4,100nF,Capacitor_SMD:C_0603_1608Metric,"0603, >=10 V; X7R; verify effective capacitance",Provisional; verify part and land pattern
+C5,4.7uF,Capacitor_SMD:C_0603_1608Metric,"0603, >=10 V; X7R; verify effective capacitance",Provisional; verify part and land pattern
+C6,18pF_TBD,Capacitor_SMD:C_0603_1608Metric,C0G/NP0; value pending crystal CL,Provisional; verify part and land pattern
+C7,18pF_TBD,Capacitor_SMD:C_0603_1608Metric,C0G/NP0; value pending crystal CL,Provisional; verify part and land pattern
+Y1,Abracon ABM3B-16.000MHZ-12-B2-T,Crystal:Crystal_SMD_5032-4Pin_5.0x3.2mm,Candidate; exact datasheet and mechanical compatibility pending,Provisional footprint installed
+SW1,Omron B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,Candidate; exact datasheet and mechanical compatibility pending,Provisional footprint installed
+SW2,Omron B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,Candidate; exact datasheet and mechanical compatibility pending,Provisional footprint installed
+D1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,ST two-line ESD array; verify pinout and land pattern,Draft schematic added; unverified

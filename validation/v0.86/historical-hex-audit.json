@@ -1,0 +1,10 @@
+{
+  "application_hex": {
+    "sha256": "35b35fd0eb58c4dce3ee23497fe86c1d75de75b41b63db3d6b212de9d2fcb700",
+    "data_bytes": 4304,
+    "first_byte": 0,
+    "last_byte": 4303,
+    "application_limit_exclusive": 12288,
+    "fits_reserved_boot_region": true
+  }
+}

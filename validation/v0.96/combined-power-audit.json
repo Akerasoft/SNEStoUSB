@@ -1,0 +1,136 @@
+{
+  "status": "SCREEN_ONLY",
+  "board_sha256": "3b1f5495f7850bd7e708aceb407f89b851e41b81cf1429a6e1637b71afc68f99",
+  "expected_pad_nets": {
+    "U1.4": "5V",
+    "U1.31": "5V",
+    "U1.32": "AVCC_FILTERED",
+    "FB1.1": "5V",
+    "FB1.2": "AVCC_FILTERED",
+    "C4.1": "AVCC_FILTERED",
+    "C4.2": "GND",
+    "U1.27": "UCAP",
+    "J2.1": "5V",
+    "J2.2": "SNES_CLK",
+    "J2.3": "SNES_LATCH",
+    "J2.4": "SNES_DATA",
+    "J2.7": "GND"
+  },
+  "VBUS_paths": {
+    "U1.4": {
+      "planar_mm": 19.482832879001407,
+      "trace_ohms_20C": 0.03838674729531248,
+      "drop_mV_at_100mA": 3.838674729531248
+    },
+    "U1.31": {
+      "planar_mm": 24.88755185802102,
+      "trace_ohms_20C": 0.0490355878894037,
+      "drop_mV_at_100mA": 4.90355878894037
+    },
+    "J3.2": {
+      "planar_mm": 60.83235745911959,
+      "trace_ohms_20C": 0.11985712486802533,
+      "drop_mV_at_100mA": 11.985712486802532
+    },
+    "R5.2": {
+      "planar_mm": 42.404659536853764,
+      "trace_ohms_20C": 0.08354929490461242,
+      "drop_mV_at_100mA": 8.354929490461242
+    },
+    "R6.2": {
+      "planar_mm": 45.404659536853764,
+      "trace_ohms_20C": 0.08946015204746957,
+      "drop_mV_at_100mA": 8.946015204746956
+    },
+    "C2.1": {
+      "planar_mm": 29.17226420808476,
+      "trace_ohms_20C": 0.05747769542255786,
+      "drop_mV_at_100mA": 5.747769542255786
+    },
+    "C3.1": {
+      "planar_mm": 25.945351699348677,
+      "trace_ohms_20C": 0.05111975580534527,
+      "drop_mV_at_100mA": 5.111975580534527
+    },
+    "C5.1": {
+      "planar_mm": 13.187508337349085,
+      "trace_ohms_20C": 0.02598315928410265,
+      "drop_mV_at_100mA": 2.598315928410265
+    },
+    "J2.1": {
+      "planar_mm": 40.961676149759306,
+      "trace_ohms_20C": 0.08070620535106861,
+      "drop_mV_at_100mA": 8.07062053510686
+    },
+    "D1.5": {
+      "planar_mm": 10.762167766752224,
+      "trace_ohms_20C": 0.021204545405578097,
+      "drop_mV_at_100mA": 2.1204545405578097
+    },
+    "J1.A4": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "J1.A9": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "J1.B4": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "J1.B9": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "FB1.1": {
+      "planar_mm": 22.638130786358516,
+      "trace_ohms_20C": 0.0446035856864938,
+      "drop_mV_at_100mA": 4.46035856864938
+    }
+  },
+  "filtered_paths_from_FB1_output": {
+    "U1.32": {
+      "planar_mm": 10.194010501721529,
+      "trace_ohms_20C": 0.020085113262820472,
+      "drop_mV_at_100mA": 2.008511326282047
+    },
+    "C4.1": {
+      "planar_mm": 8.647593271476076,
+      "trace_ohms_20C": 0.017038229485742573,
+      "drop_mV_at_100mA": 1.7038229485742573
+    }
+  },
+  "decoupling_supply_paths": {
+    "U1.27->C1.1": {
+      "planar_mm": 3.8375000000000057,
+      "trace_ohms_20C": 0.007560971428571439,
+      "drop_mV_at_100mA": 0.7560971428571439
+    },
+    "U1.4->C3.1": {
+      "planar_mm": 6.462518820347268,
+      "trace_ohms_20C": 0.012733008510032787,
+      "drop_mV_at_100mA": 1.2733008510032788
+    },
+    "U1.31->C2.1": {
+      "planar_mm": 4.2847123500637405,
+      "trace_ohms_20C": 0.008442107533154157,
+      "drop_mV_at_100mA": 0.8442107533154157
+    },
+    "U1.32->C4.1": {
+      "planar_mm": 1.5464172302454526,
+      "trace_ohms_20C": 0.0030468837770778975,
+      "drop_mV_at_100mA": 0.3046883777077897
+    }
+  },
+  "duplicate_power_segment_records": 0,
+  "limitations": [
+    "Endpoint graphs only; cross-net geometry, zones, bead impedance and physical continuity not modeled.",
+    "DC trace estimates assume 35 um copper at 20 C and omit via barrels, pad spreading, contacts and return paths.",
+    "KiCad DRC, schematic parity, physical testing and filter characterization required."
+  ]
+}

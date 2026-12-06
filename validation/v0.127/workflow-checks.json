@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "name": "exact stage copy",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate stage refused",
+      "status": "PASS"
+    },
+    {
+      "name": "seven command plan",
+      "status": "PASS"
+    },
+    {
+      "name": "refill gate",
+      "status": "PASS"
+    },
+    {
+      "name": "missing CLI fails closed",
+      "status": "PASS"
+    },
+    {
+      "name": "existing output refused",
+      "status": "PASS"
+    }
+  ],
+  "real_kicad_run": false,
+  "CAM_inspection": "PENDING",
+  "fabrication": "BLOCKED"
+}

@@ -1,0 +1,101 @@
+{
+  "board_thickness_mm": 1.6,
+  "explicit_stackup": false,
+  "zones": [
+    {
+      "net": [
+        "GND"
+      ],
+      "layer": [
+        "B.Cu"
+      ],
+      "saved_filled_polygons": 0
+    },
+    {
+      "net": [
+        "GND"
+      ],
+      "layer": [
+        "F.Cu"
+      ],
+      "saved_filled_polygons": 0
+    }
+  ],
+  "zone_clearance_mm": 0.3,
+  "sampling_max_step_mm": 0.025,
+  "nets": {
+    "MCU_DM": {
+      "front_mm": 11.417904953268755,
+      "back_mm": 0.0,
+      "front_projected_near_bottom_nonground_mm": 0.0,
+      "front_potential_void_nets": {},
+      "same_layer_opposite_within_1mm_mm": 1.3005623344337267,
+      "widths_mm": [
+        0.25
+      ]
+    },
+    "MCU_DP": {
+      "front_mm": 10.856970838883548,
+      "back_mm": 0.0,
+      "front_projected_near_bottom_nonground_mm": 0.0,
+      "front_potential_void_nets": {},
+      "same_layer_opposite_within_1mm_mm": 1.789252501098054,
+      "widths_mm": [
+        0.25
+      ]
+    },
+    "USB_DM": {
+      "front_mm": 10.8564363032428,
+      "back_mm": 10.596410983190122,
+      "front_projected_near_bottom_nonground_mm": 5.456958662145015,
+      "front_potential_void_nets": {
+        "5V": 3.298633930125639,
+        "USB_DM": 1.2111120240902238,
+        "USB_DP": 0.9472127079291601
+      },
+      "same_layer_opposite_within_1mm_mm": 1.9941695949207687,
+      "widths_mm": [
+        0.25
+      ]
+    },
+    "USB_DP": {
+      "front_mm": 25.23448669470382,
+      "back_mm": 1.595305613354374,
+      "front_projected_near_bottom_nonground_mm": 1.1732258026661833,
+      "front_potential_void_nets": {
+        "5V": 0.8986410403400549,
+        "USB_DP": 0.4243582690494706
+      },
+      "same_layer_opposite_within_1mm_mm": 0.6739807802550414,
+      "widths_mm": [
+        0.25
+      ]
+    }
+  },
+  "signal_vias": [
+    {
+      "net": "USB_DM",
+      "at_mm": [
+        114.2375,
+        119.95
+      ],
+      "nearest_ground_via_mm": 1.0198039027185575,
+      "ground_via_at_mm": [
+        115.2375,
+        120.15
+      ]
+    },
+    {
+      "net": "USB_DM",
+      "at_mm": [
+        119.62095,
+        111.01627
+      ],
+      "nearest_ground_via_mm": 1.9999940008409949,
+      "ground_via_at_mm": [
+        120.8209,
+        112.6163
+      ]
+    }
+  ]
+}

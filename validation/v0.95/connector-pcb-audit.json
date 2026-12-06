@@ -1,0 +1,126 @@
+{
+  "status": "STATIC_ONLY",
+  "source_board_sha256": "d882c3f8420c1f3444d2bb98e8639b995628456c06535e13858559b1a1609c22",
+  "candidate_board_sha256": "d529dd972b76bb5c34c207e56212f1d49bfcbf57da6a7a4e2ba27d3fba6af3dd",
+  "candidate_schematic_sha256": "9a19141472ab92f15ba00155886101f329282fabe90dea9dc90cab8868583ac6",
+  "pad_mapping": [
+    {
+      "pin": 1,
+      "absolute_mm": [
+        116.75,
+        139.0
+      ],
+      "net": "5V",
+      "track_endpoints": 1,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    },
+    {
+      "pin": 2,
+      "absolute_mm": [
+        120.75,
+        139.0
+      ],
+      "net": "SNES_CLK",
+      "track_endpoints": 1,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    },
+    {
+      "pin": 3,
+      "absolute_mm": [
+        124.75,
+        139.0
+      ],
+      "net": "SNES_LATCH",
+      "track_endpoints": 1,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    },
+    {
+      "pin": 4,
+      "absolute_mm": [
+        128.75,
+        139.0
+      ],
+      "net": "SNES_DATA",
+      "track_endpoints": 1,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    },
+    {
+      "pin": 5,
+      "absolute_mm": [
+        135.25,
+        139.0
+      ],
+      "net": "NC",
+      "track_endpoints": 0,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    },
+    {
+      "pin": 6,
+      "absolute_mm": [
+        139.25,
+        139.0
+      ],
+      "net": "NC",
+      "track_endpoints": 0,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    },
+    {
+      "pin": 7,
+      "absolute_mm": [
+        143.25,
+        139.0
+      ],
+      "net": "GND",
+      "track_endpoints": 0,
+      "pad_size_mm": [
+        "2.3",
+        "2.3"
+      ],
+      "drill_mm": 1.3
+    }
+  ],
+  "unchanged_tracks": 154,
+  "unchanged_vias": 30,
+  "old_courtyard_local_mm": [
+    -9.25,
+    -2.25,
+    35.75,
+    15.0
+  ],
+  "candidate_courtyard_local_mm": [
+    -8.5,
+    -1.65,
+    35.5,
+    5.0
+  ],
+  "usb_routing_identical": true,
+  "limitations": [
+    "J2 ground uses the bottom zone; fresh KiCad refill/DRC required.",
+    "Smaller holes and pads require physical fit, solderability and continuity verification.",
+    "No ERC, DRC, actual enclosure fit or redistribution clearance established."
+  ]
+}

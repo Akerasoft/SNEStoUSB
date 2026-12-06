@@ -1,0 +1,94 @@
+{
+  "pass": true,
+  "target": "ATmega16U2",
+  "entry": 0,
+  "hex_records": 271,
+  "flash_bytes": 4304,
+  "flash_range": [
+    "0x0000",
+    "0x10CF"
+  ],
+  "text_bytes_matched_to_LSS": 4270,
+  "initialized_data_bytes": 34,
+  "bss_bytes": 16,
+  "static_sram_bytes": 50,
+  "sram_remaining_before_stack": 462,
+  "proposed_boot_start": "0x3000",
+  "application_space_remaining": 7984,
+  "load_segments": [
+    [
+      148,
+      0,
+      0,
+      4270,
+      4270,
+      5
+    ],
+    [
+      4418,
+      8388864,
+      4270,
+      34,
+      34,
+      6
+    ],
+    [
+      0,
+      8388898,
+      8388898,
+      0,
+      16,
+      6
+    ]
+  ],
+  "sha256": {
+    "snestousb.elf": "51e13e00b8c4784c7460c26bf1b163d675f7121e40222669373cf842e3654406",
+    "snestousb.hex": "a2cd1e9b8b7f510fa85417a3b731e273557d93cd65d78d91ad8f10beaed9bdd0",
+    "snestousb.lss": "9e8e89a68f63e9e94ae51bea0c7b81c0a0d697b12b298f340851d5e628ac522a",
+    "snestousb.map": "89df4a144f33c893a04caa5d21630e1b4f3c367f76573f2ce86be61dcc6d343a",
+    "canonical_flash_0000_10cf.bin": "60bbd9097330eb5bff269582615dd76d5d8e25f43569575a66d9e327acc7e0b6"
+  },
+  "limitations": "LSS proves .text identity; map proves layout, not prior .data identity. No independent rebuild, stack bound, physical readback, actual fuse/bootloader verification or runtime tests.",
+  "negative_controls": [
+    {
+      "name": "bad HEX checksum",
+      "rejected": true,
+      "reason": "HEX length/checksum"
+    },
+    {
+      "name": "valid checksum, modified HEX payload",
+      "rejected": true,
+      "reason": "ELF/HEX flash byte mismatch"
+    },
+    {
+      "name": "missing HEX EOF",
+      "rejected": true,
+      "reason": "missing EOF or data"
+    },
+    {
+      "name": "duplicate HEX record",
+      "rejected": true,
+      "reason": "overlapping HEX records"
+    },
+    {
+      "name": "extra byte in proposed boot area",
+      "rejected": true,
+      "reason": "ELF/HEX flash byte mismatch"
+    },
+    {
+      "name": "modified LSS byte",
+      "rejected": true,
+      "reason": "ELF/LSS .text byte mismatch"
+    },
+    {
+      "name": "modified ELF initialized data",
+      "rejected": true,
+      "reason": "ELF/HEX flash byte mismatch"
+    },
+    {
+      "name": "map size disagreement",
+      "rejected": true,
+      "reason": "ELF/map layout mismatch: text"
+    }
+  ]
+}

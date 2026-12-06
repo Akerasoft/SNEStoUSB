@@ -1,0 +1,2 @@
+Native GCC; -Wall -Wextra -Wformat=2 -Wshadow -Wundef -Wstrict-prototypes -Wmissing-prototypes -Wconversion -Wsign-conversion -Werror
+PASS: 65536 input patterns; button mapping, hat mapping, reserved bits; 2-byte report

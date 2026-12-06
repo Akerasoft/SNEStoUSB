@@ -1,4 +1,77 @@
+# SNEStoUSB v0.115 — static 8 MHz clock candidate verification
+
+See `docs/CLOCK_BUILD_VERIFICATION_v0.115.md`. Owner build passed; active design unchanged; no flash, fabrication or GitHub approval. Historical notes follow.
+
+# SNEStoUSB v0.114 — 8 MHz CPU feasibility candidate
+
+Separate clock-only candidate in `design-candidates/clock-v0.114`; original active firmware and accepted v0.112 suspend candidate remain unchanged. See `docs/CPU_CLOCK_REVIEW_v0.114.md` for Windows build, clock architecture, voltage and reset-time limitations. No fuse changes, flash approval, fabrication or GitHub publication. Historical notes follow.
+
+# SNEStoUSB v0.113 — Compile-verified suspend candidate and bench-test readiness
+
+Owner accepted isolated v0.112 candidate after successful AVR-GCC 15.1.0 compilation and static disassembly review. Original active firmware and validated v0.108 PCB remain unchanged; verified rounded enclosure remains v0.110/v0.111. See `docs/SUSPEND_BENCH_VALIDATION_v0.113.md` and `validation/v0.113/` for archived evidence, repeatable audit and NOT_RUN bench template. No flashing, promotion, fabrication or GitHub publication approval. Physical current, resume, supply voltage, fit and manufacturing gates remain open. Historical notes follow.
+
+# SNEStoUSB v0.111 — Verified native enclosure and USB suspend experiment
+
+Active PCB and firmware remain the validated v0.108 design. The owner-generated rounded enclosure is archived in `validation/v0.111/verified-enclosure.FCStd`; the matching print files remain in `enclosure/generated-v0.110/`. No mechanical, PCB or active firmware changes. The experimental suspend helper is isolated in `design-candidates/suspend-v0.111`; run `python tools/prepare_suspend_candidate.py` from the project root, then build in the newly created `suspend-candidate-v0.111` workspace. See `docs/SUSPEND_POWER_REVIEW_v0.111.md` for exact Windows commands, voltage review and pending gates. Host tests pass; AVR build, current/resume measurements, physical fit and fabrication remain pending. Do not flash experimental code as a released firmware. GitHub deferred. Historical notes follow.
+
+# v0.110 — Rounded SNES enclosure opening (2026-12-05)
+
+User screenshot confirmed the previous rectangular opening left exposed corners around the asymmetric SNES flange. The uploaded v0.109 FreeCAD document was opened at the BREP level: Base and Lid each one valid solid, PCB reference 109 valid solids, envelope one valid solid. The new opening is D-shaped, flat on the pin 1–4 side, semicircular on the pin 5–7 (+X) side. The outer flange is 44 x 14 mm, nominal offset 0.5 mm on each side gives a 45 x 15 mm cutout with 7.5 mm curved radius, x=11.5..56.5, z=7.1..22.1. Front face y=60 mm remains flush. Case 65 x 60 x 25 mm, wall 2 mm, USB-C opening, PCB, lid, mounting positions unchanged. The new base restores 272.6854 mm³ of wall material with no removed existing material; 0.9 mm top rail needs physical print-strength/assembly check. Nominal full PCB, envelope, lid, base and D-gauge intersection volumes are zero; an oversized D-shaped control collides (115.3473 mm³). USB gauge still clears. STEP exports reimport as valid 111 assembly solids, both STL meshes watertight. Existing rectangular gauge from v0.109 is superseded by the D-shaped gauge; real plugs and dimensions still unverified. The base and lid STL and assembly STEP are derived from the user's uploaded FreeCAD geometry; lid STL exactly matches v0.109. Actual FreeCAD unavailable locally; both macros syntax checked but not executed. Use updated main macro to regenerate with verified v0.109 positioned reference, or open the user's original v0.109 FCStd and execute Patch_Rounded_Opening_v0.110.FCMacro to save a revised native FCStd. Output ~/SNEStoUSB_enclosure_v0.110_output. Pre-generated files are in enclosure/generated-v0.110. Source document and screenshot archived under validation/v0.110. All active hardware and firmware bytes remain unchanged. Validated electrical baseline v0.108 remains current; no fabrication approval; GitHub deferred. Physical measurements, plug insertion and tolerance, rail strength, USB power/suspend/impedance and other manufacturing gates remain open.
+
+Historical notes follow.
+
+# v0.109 — Verified populated PCB reference
+
+Current active PCB is validated v0.108; use `enclosure/generated-v0.109` (from project root) and see `docs/VERIFIED_ENCLOSURE_v0.109.md`. Historical notes follow. Nominal CAD passes; physical fit, FreeCAD execution and manufacturing gates remain open.
+
+# v0.108 — Flush SNES connector candidate
+
+J2 moved outward 4.5 mm; use enclosure/generated-v0.108. See docs/FLUSH_SNES_CONNECTOR_v0.108.md. Fresh KiCad validation and physical fit pending.
+
+# v0.107 — H4 mounting clearance candidate
+
+See `docs/MECHANICAL_INTEGRATION_v0.107.md`. H4 moved 6 mm toward board center; use generated-v0.107 enclosure. Fresh Windows validation pending.
+
+# v0.106 — Wider curved SNES groove
+
+See `docs/CONNECTOR_CURVED_GROOVE_v0.106.md`. Provisional 48 mm enclosure opening; generated-v0.106; H4 courtyard conflict open.
+
+# v0.105 — Individual SNES mating pin rims
+
+See `docs/CONNECTOR_PIN_RIMS_v0.105.md`. Outer connector geometry and enclosure unchanged.
+
+# v0.104 — Solid SNES mating pins
+
+See `docs/CONNECTOR_SOLID_PINS_v0.104.md`. The v0.103 enclosure geometry and macro remain unchanged.
+
+# v0.103 — Wider SNES connector
+
+See `docs/CONNECTOR_WIDTH_v0.103.md` at project root. Current enclosure macro exports to `~/SNEStoUSB_enclosure_v0.103_output`; generated files in `enclosure/generated-v0.103`.
+
+# v0.102 — PCB 3D model refinement
+
+See `docs/PCB_3D_MODELS_v0.102.md` at the project root. Earlier notes below.
+
+# v0.101 — J2 3D STEP attached
+
+Active PCB and connector library now reference the project-local approximate SNES STEP. See `docs/CONNECTOR_STEP_v0.101.md` (project root). Earlier notes below.
+
+# v0.100 — Corrected SNES connector reference
+
+Single rounded end; see `docs/ENCLOSURE_PROFILE_v0.100.md` in project root. Updated macro exports to `~/SNEStoUSB_enclosure_v0.100_output`. New reference STEP files in `enclosure/generated-v0.100/`; base and lid unchanged. Historical notes below.
+
+# SNEStoUSB — v0.99
+
+Mechanical-only revision. Active v0.98 hardware is unchanged; new provisional SNES connector envelope and enlarged enclosure window are in `enclosure/`. Open the updated FreeCAD macro or inspect the generated STEP/STL files. See `docs/ENCLOSURE_MECHANICAL_v0.99.md`. Windows v0.98 active hardware validation remains pending; physical fit and fabrication approval remain open.
+
+---
+
 # SNEStoUSB
+
+## Current release — v0.98
+
+Active KiCad project: `hardware/SNEStoUSB.kicad_pro`. The v0.97 combined design passed ERC, DRC and schematic parity. This release promotes the exact source design, updates standard Windows validation, and keeps historical v0.89 hardware under `design-candidates/rollback-v0.89`. Use `hardware/BOM_v0.98.csv`. Run `validate.ps1` and `capture-ground.ps1`. Enclosure generation: open and run `enclosure/SNEStoUSB_Enclosure.FCMacro` in FreeCAD; output in `~/SNEStoUSB_enclosure_output`. Mechanical fit unverified; not fabrication-approved. The material below describes historical releases, not current status.
+
 
 One-controller SNES-to-USB HID adapter based on the ATmega16U2-AU (TQFP-32).
 
@@ -144,3 +217,8 @@ Windows firmware build verified; see requirements.md and validation/windows-v0.2
 
 ## v0.23
 See docs/HARDWARE_AUDIT_v0.23.md. Open hardware/SNEStoUSB.kicad_pro and rerun validation. Not fabrication-ready.
+
+
+## v0.112 — Suspend compiler fix
+
+Isolated experimental candidate only. See `docs/SUSPEND_COMPILER_FIX_v0.112.md` for Windows build steps. Active hardware, firmware, and enclosure unchanged; 69 unit tests and strict host mock passed. AVR build and physical tests pending.

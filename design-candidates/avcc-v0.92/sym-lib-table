@@ -1,0 +1,4 @@
+(sym_lib_table (version 7)
+ (lib (name "Draft")(type "KiCad")(uri "${KIPRJMOD}/../../hardware/symbols/Draft.kicad_sym")(options "")(descr "Existing draft symbols"))
+ (lib (name "Nintendo")(type "KiCad")(uri "${KIPRJMOD}/../../hardware/symbols/Nintendo.kicad_sym")(options "")(descr "Existing symbol library; licensing gate remains"))
+ (lib (name "AVCC_Proposal")(type "KiCad")(uri "${KIPRJMOD}/AVCC_Proposal.kicad_sym")(options "")(descr "Unreleased ferrite symbol")))

@@ -1,0 +1,11 @@
+Output,Required review,File / SHA256,Reviewer,Status
+F.Cu/B.Cu,"Pads, routing, pours, ESD and USB return paths; verify no copper opens/shorts",,,PENDING
+F.Mask/B.Mask,"Pad openings, mask webs, USB slots",,,PENDING
+F.SilkS/B.SilkS,"Ref labels, pin 1, no over-pad markings",,,PENDING
+Edge.Cuts,"Single closed 60 x 55 mm outline, no duplicated border",,,PENDING
+PTH drill,"Finished 1.3 mm J2 holes, 0.4 mm J1 pins, J1 plated slots 0.6 x 2.1/1.4; confirm fab convention",,,PENDING
+NPTH drill,Mount holes and correct separation from PTH,,,PENDING
+Paste layers if assembled,Confirm stencil plan and SMD pad apertures,,,PENDING
+Gerber job and drill map,"Common origin, units, layer assignment and plated status",,,PENDING
+BOM and centroid if assembled,"Approved MPNs; references, rotations, side, units and origin; mark THT/manual assembly",,,PENDING
+Assembly drawings if assembled,"Pin 1, USB/SNES insertion sides, J3 orientation, polarity and process notes",,,PENDING

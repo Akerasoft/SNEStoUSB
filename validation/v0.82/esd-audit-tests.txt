@@ -1,0 +1,9 @@
+test_circle (test_esd_return_audit.GeometryTests.test_circle) ... ok
+test_horizontal_capsule (test_esd_return_audit.GeometryTests.test_horizontal_capsule) ... ok
+test_rotation (test_esd_return_audit.GeometryTests.test_rotation) ... ok
+test_vertical_capsule (test_esd_return_audit.GeometryTests.test_vertical_capsule) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

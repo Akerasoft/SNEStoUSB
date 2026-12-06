@@ -1,0 +1,140 @@
+{
+  "status": "NOMINAL_SCREEN_PASS",
+  "source_STEP_sha256": "debe65f4bcbca02ee9cd2e2a3d4a674129b8358a18415f7438baa45b235fbc54",
+  "source_STEP_solids": 109,
+  "coordinate_transform": "mirror XZ, translate (-97.5,-97.5,6.005) mm; same verified enclosure frame; no J2 or bore edits",
+  "threshold_mm3": 1e-06,
+  "bounds_mm": {
+    "J1": [
+      -0.01000000000000582,
+      9.159999999999998,
+      18.03,
+      26.970000000000045,
+      5.489999999999999,
+      11.05
+    ],
+    "J2": [
+      12.0,
+      56.0,
+      45.6,
+      60.00000000000002,
+      4.6,
+      21.6
+    ],
+    "J3": [
+      38.959999999999994,
+      44.040000000000006,
+      5.689999999999998,
+      13.310000000000002,
+      4.6,
+      16.1
+    ],
+    "PCB": [
+      2.5,
+      62.5,
+      2.5,
+      57.5,
+      6.005,
+      7.515
+    ]
+  },
+  "SNES_face_setback_mm": -2.1316282072803006e-14,
+  "USB_shell_protrusion_mm": 0.01000000000000582,
+  "J2_overhang_mm": 2.5000000000000213,
+  "J2_lid_clearance_mm": 1.3999999999999986,
+  "J2_terminal_floor_clearance_mm": 2.5999999999999996,
+  "checks_mm3": {
+    "base": {},
+    "lid": {},
+    "J2_vs_board": {},
+    "J2_other_components": {},
+    "H1_head": {},
+    "H1_driver": {},
+    "H2_head": {},
+    "H2_driver": {},
+    "H3_head": {},
+    "H3_driver": {},
+    "H4_head": {},
+    "H4_driver": {}
+  },
+  "SNES_bore_probe_mm3": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0
+  },
+  "aperture_only_gauges": {
+    "SNES_44x14": {
+      "base_mm3": 0.0,
+      "lid_mm3": 0.0,
+      "bounds_mm": [
+        12.0,
+        56.0,
+        57.9,
+        65.0,
+        7.6,
+        21.6
+      ]
+    },
+    "USB_10x5": {
+      "base_mm3": 0.0,
+      "lid_mm3": 0.0,
+      "bounds_mm": [
+        -5.0,
+        2.0999999999999996,
+        17.5,
+        27.5,
+        8.0,
+        13.0
+      ]
+    },
+    "SNES_oversize_control_49x17": {
+      "base_mm3": 62.20000000000003,
+      "lid_mm3": 30.87000000000009,
+      "bounds_mm": [
+        9.5,
+        58.5,
+        57.9,
+        65.0,
+        6.3,
+        23.3
+      ]
+    },
+    "USB_oversize_control_13x8": {
+      "base_mm3": 39.999999999999986,
+      "lid_mm3": 0.0,
+      "bounds_mm": [
+        -5.0,
+        2.0999999999999996,
+        16.0,
+        29.0,
+        6.5,
+        14.5
+      ]
+    }
+  },
+  "reimported_solid_counts": {
+    "PCB_reference.step": 109,
+    "SNES_connector_reference.step": 15,
+    "SNEStoUSB_Enclosure_reference.step": 111
+  },
+  "generated_sha256": {
+    "Base.step": "278e2ed6cbe712011d4879717a4b49e395e77c200cf15953a7b67a9e0eeaefc6",
+    "PCB_reference.step": "80b8cb78a243eea405b960b179672a12202c648596645d831b75258f4512b248",
+    "SNES_connector_reference.step": "1df6e5cf257f93cbd456851e80c7bc5225a8d36ba6c89d6243a98fee068d4dbf",
+    "SNEStoUSB_Enclosure_reference.step": "e68b1858d06e7c2ef1e073b42d55bf74523722db17d6e2a6fc09daf71100a873",
+    "Lid.step": "392107b17fba4ef0171aceb5360359166778cc001dcbaf76752454a945fcce88",
+    "Base.stl": "296514e6b0c6e878db5aed8b6a39db78fba2dc587b491dca3e3c18ffa7e577a1",
+    "Lid.stl": "2d7b2b59a16f5b47dcfbd3f5070b7f96e9af1b3dd40a9ac2d98657f4c43052ba"
+  },
+  "limitations": [
+    "Exact source STEP verified, but physical connector and passive model dimensions remain estimates.",
+    "Export substrate 1.51 mm vs nominal 1.6 mm; frame uses prior mounting-plane alignment.",
+    "Bounding gauge checks do not establish mating engagement, contact fit, overmold dimensions, insertion force or tolerances.",
+    "Screw and driver diameter assumed 6.4 mm; actual hardware not measured.",
+    "Transformed STEP reference groups colors by assembly rather than preserving original materials; original export archived."
+  ]
+}

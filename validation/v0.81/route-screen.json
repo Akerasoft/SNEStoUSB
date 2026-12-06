@@ -1,0 +1,61 @@
+{
+  "baseline": {
+    "USB_DM": 2.4726471369181313,
+    "USB_DP": 0.0,
+    "MCU_DM": 0.0,
+    "MCU_DP": 0.0
+  },
+  "baseline_length": 8.716910648274425,
+  "candidate": [
+    0.6624999999999943,
+    9.66216776675223,
+    [
+      [
+        114.2375,
+        119.0
+      ],
+      [
+        113.4,
+        119.0
+      ],
+      [
+        113.4,
+        120.3
+      ],
+      [
+        106.1,
+        122.125
+      ]
+    ],
+    {
+      "USB_DM": 0.6624999999999943,
+      "USB_DP": 0.0,
+      "MCU_DM": 0.0,
+      "MCU_DP": 0.0
+    }
+  ],
+  "clearance": 0.305500734439482,
+  "baseline_sample_overlay": {
+    "USB_DP": {
+      "old_only_clearance_uncovered_mm": 0.0,
+      "new_only_clearance_previously_covered_mm": 0.0
+    },
+    "USB_DM": {
+      "old_only_clearance_uncovered_mm": 1.8298913043478295,
+      "new_only_clearance_previously_covered_mm": 0.7483695652173883
+    },
+    "MCU_DP": {
+      "old_only_clearance_uncovered_mm": 0.0,
+      "new_only_clearance_previously_covered_mm": 0.0
+    },
+    "MCU_DM": {
+      "old_only_clearance_uncovered_mm": 0.0,
+      "new_only_clearance_previously_covered_mm": 0.0
+    }
+  },
+  "candidate_count": 556,
+  "model_note": "Candidate screening only: 0.425 mm track centerline buffer = half 0.25 mm width + 0.3 mm nominal GND clearance. Excludes other modeled bottom-layer non-GND copper clearance envelopes. Baseline sample overlay uses actual saved copper with <=0.05 mm samples; recovery and loss estimates do not predict KiCad zone filling, topology or thermal connections. Clearance uses conservative pad envelopes and track/via copper shapes, not KiCad DRC.",
+  "predicted_net_sample_opportunity_mm": 1.0815217391304413,
+  "source_board_sha256": "35153c24c6e0299f7d694f3179c9a7100b207c8aef0e88821f47f11199487279",
+  "candidate_board_sha256": "0859215ffc9a5d61d4739737d3e562e58e8f4197532005e91f5486ad7be453cd"
+}

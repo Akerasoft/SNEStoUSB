@@ -1,0 +1,106 @@
+{
+  "status": "PROVISIONAL_CAD_CHECKS_PASS",
+  "contact_type": "solid projecting mating pins",
+  "pin_diameter_mm": 1.0,
+  "exposed_pin_length_mm": 2.5,
+  "tip_recess_mm": 0.8,
+  "contacts": [
+    {
+      "pin": 1,
+      "x_mm": 0,
+      "solid_pin_volume_mm3": 4.2804199905160925,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    },
+    {
+      "pin": 2,
+      "x_mm": 4,
+      "solid_pin_volume_mm3": 4.2804199905160925,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    },
+    {
+      "pin": 3,
+      "x_mm": 8,
+      "solid_pin_volume_mm3": 4.280419990516092,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    },
+    {
+      "pin": 4,
+      "x_mm": 12,
+      "solid_pin_volume_mm3": 4.280419990516092,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    },
+    {
+      "pin": 5,
+      "x_mm": 18.5,
+      "solid_pin_volume_mm3": 4.2804199905160925,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    },
+    {
+      "pin": 6,
+      "x_mm": 22.5,
+      "solid_pin_volume_mm3": 4.2804199905160925,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    },
+    {
+      "pin": 7,
+      "x_mm": 26.5,
+      "solid_pin_volume_mm3": 4.2804199905160925,
+      "solid_center_probe": "PASS",
+      "exposed_length_mm": 2.5,
+      "no_plastic_obstruction": "PASS",
+      "terminal_center": "PASS",
+      "tip_recess_mm": 0.8
+    }
+  ],
+  "valid_step_solids": 15,
+  "bounds_mm": [
+    -7.25,
+    34.75,
+    -14.0,
+    0.4,
+    -3.0,
+    14.0
+  ],
+  "previous_bounds_mm": [
+    -7.25,
+    34.75,
+    -14.0,
+    0.4,
+    -3.0,
+    14.0
+  ],
+  "connector_enclosure_intersections_mm3": {
+    "base": 0.0,
+    "lid": 0.0
+  },
+  "step_sha256": "3f393ece0929c141d63385b2fda6c6bc34b1d4fa85bc9bbf95a04e83be27dd6a",
+  "limitations": [
+    "Mating pin dimensions are provisional design assumptions, not physical measurements.",
+    "No physical plug fit, contact performance, or new KiCad rendering verified.",
+    "Enclosure CAD retains the same outer envelope and cutout; full populated assembly not checked."
+  ]
+}

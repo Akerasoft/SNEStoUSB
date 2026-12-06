@@ -1,0 +1,159 @@
+{
+  "status": "STATIC_ONLY",
+  "source_file_hashes_verified": 23,
+  "report_hashes_verified": 2,
+  "filled_hash_verified": true,
+  "previous_report": {
+    "physical_drc": 0,
+    "unconnected": 0,
+    "parity_warnings": 107,
+    "erc": 0
+  },
+  "net_name_changes": {
+    "UCAP": "/UCAP",
+    "GND": "/GND",
+    "5V": "/5V",
+    "AVCC_FILTERED": "/AVCC_FILTERED",
+    "XTAL1": "/XTAL1",
+    "XTAL2": "/XTAL2",
+    "USB_DP": "/USB_DP",
+    "USB_DM": "/USB_DM",
+    "CC1": "/CC1",
+    "CC2": "/CC2",
+    "SNES_DATA": "/SNES_DATA",
+    "SNES_LATCH": "/SNES_LATCH",
+    "SNES_CLK": "/SNES_CLK",
+    "MISO": "/MISO",
+    "SCK": "/SCK",
+    "MOSI": "/MOSI",
+    "RESET": "/RESET",
+    "MCU_DP": "/MCU_DP",
+    "MCU_DM": "/MCU_DM",
+    "HWB": "/HWB"
+  },
+  "no_connect_assignments": [
+    {
+      "reference": "J1",
+      "pad": "A8",
+      "net_id": "21",
+      "schematic_net": "unconnected-(J1-SBU1-PadA8)"
+    },
+    {
+      "reference": "J1",
+      "pad": "B8",
+      "net_id": "22",
+      "schematic_net": "unconnected-(J1-SBU2-PadB8)"
+    },
+    {
+      "reference": "J2",
+      "pad": "5",
+      "net_id": "23",
+      "schematic_net": "unconnected-(J2-NC-Pad5)"
+    },
+    {
+      "reference": "J2",
+      "pad": "6",
+      "net_id": "24",
+      "schematic_net": "unconnected-(J2-NC-Pad6)"
+    },
+    {
+      "reference": "U1",
+      "pad": "10",
+      "net_id": "25",
+      "schematic_net": "unconnected-(U1-PD4-Pad10)"
+    },
+    {
+      "reference": "U1",
+      "pad": "11",
+      "net_id": "26",
+      "schematic_net": "unconnected-(U1-PD5-Pad11)"
+    },
+    {
+      "reference": "U1",
+      "pad": "12",
+      "net_id": "27",
+      "schematic_net": "unconnected-(U1-PD6-Pad12)"
+    },
+    {
+      "reference": "U1",
+      "pad": "14",
+      "net_id": "28",
+      "schematic_net": "unconnected-(U1-PB0-Pad14)"
+    },
+    {
+      "reference": "U1",
+      "pad": "18",
+      "net_id": "29",
+      "schematic_net": "unconnected-(U1-PB4-Pad18)"
+    },
+    {
+      "reference": "U1",
+      "pad": "19",
+      "net_id": "30",
+      "schematic_net": "unconnected-(U1-PB5-Pad19)"
+    },
+    {
+      "reference": "U1",
+      "pad": "20",
+      "net_id": "31",
+      "schematic_net": "unconnected-(U1-PB6-Pad20)"
+    },
+    {
+      "reference": "U1",
+      "pad": "21",
+      "net_id": "32",
+      "schematic_net": "unconnected-(U1-PB7-Pad21)"
+    },
+    {
+      "reference": "U1",
+      "pad": "22",
+      "net_id": "33",
+      "schematic_net": "unconnected-(U1-PC7-Pad22)"
+    },
+    {
+      "reference": "U1",
+      "pad": "23",
+      "net_id": "34",
+      "schematic_net": "unconnected-(U1-PC6-Pad23)"
+    },
+    {
+      "reference": "U1",
+      "pad": "25",
+      "net_id": "35",
+      "schematic_net": "unconnected-(U1-PC5-Pad25)"
+    },
+    {
+      "reference": "U1",
+      "pad": "26",
+      "net_id": "36",
+      "schematic_net": "unconnected-(U1-PC4-Pad26)"
+    },
+    {
+      "reference": "U1",
+      "pad": "5",
+      "net_id": "37",
+      "schematic_net": "unconnected-(U1-PC2-Pad5)"
+    },
+    {
+      "reference": "U1",
+      "pad": "9",
+      "net_id": "38",
+      "schematic_net": "unconnected-(U1-PD3-Pad9)"
+    }
+  ],
+  "reported_named_pad_matches": 89,
+  "reported_no_connect_matches": 18,
+  "source_net_ids_preserved": 20,
+  "candidate_net_count": 38,
+  "track_records_unchanged": 161,
+  "via_records_unchanged": 32,
+  "all_non_net_board_records_unchanged": true,
+  "ground_rules_updated": 2,
+  "source_sha256": "3b1f5495f7850bd7e708aceb407f89b851e41b81cf1429a6e1637b71afc68f99",
+  "candidate_sha256": "093023d0717c4ed2c7de4d535ba89cbe0d599d711ca785796086066fb41a2958",
+  "limitations": [
+    "No actual new KiCad ERC/DRC or parity run; static replay of previous report.",
+    "No copper geometry changes; new fill must be verified."
+  ],
+  "audit_backward_compatibility_and_synthetic_alias_fill": "PASS"
+}

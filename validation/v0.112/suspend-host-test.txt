@@ -1,0 +1,4 @@
+Host GCC 14.2.0; not an AVR compile.
+gcc -std=c99 -O2 -Wall -Wextra -Wformat=2 -Wshadow -Wundef -Wmissing-prototypes -Wstrict-prototypes -Wconversion -Wsign-conversion -Werror test_suspend_idle.c -o host-test
+PASS: all 256 SMCR starting values; Idle selected, other bits preserved
+PASS: 24 state/clock/wake combinations plus simulated wake and re-entry

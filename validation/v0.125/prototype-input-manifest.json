@@ -1,0 +1,99 @@
+{
+  "scope": "Inventory, not release approval; active firmware is not the integrated candidate. Historical baseline images are not device backups.",
+  "candidate": "validation/v0.124/snestousb.hex",
+  "source_overlay": "design-candidates/integrated-v0.123",
+  "files": {
+    "validation/v0.124/snestousb.hex": {
+      "sha256": "bbf71ce81db5e69ec262f7c7205eaee7b7c99b1706a6cec95b37d53dc6fc6000",
+      "bytes": 11162
+    },
+    "validation/v0.124/snestousb.elf": {
+      "sha256": "1bd0f08b298671e4dd2c297e9414ea3f0cb2cda8a61eca6bdf9b92c6f96fe6d4",
+      "bytes": 169896
+    },
+    "validation/v0.124/snestousb.lss": {
+      "sha256": "ff921556672b60f84ff65cdb094d143c7ed3aa0d303c6b7a0612b212b572a4ec",
+      "bytes": 153815
+    },
+    "validation/v0.124/snestousb.map": {
+      "sha256": "b4c85bdbfd21c9e91a95614ec6ff09624da443479f81a63a8c7c238aa357052a",
+      "bytes": 56905
+    },
+    "validation/v0.124/integrated-candidate-v0.123-build.log": {
+      "sha256": "7942cb22a87ac3813d69ea4f426f9c6eca466d73bddc0a1ee3517965e7bfdf97",
+      "bytes": 22478
+    },
+    "firmware/snestousb.hex": {
+      "sha256": "35b35fd0eb58c4dce3ee23497fe86c1d75de75b41b63db3d6b212de9d2fcb700",
+      "bytes": 12131
+    },
+    "firmware/snestousb.elf": {
+      "sha256": "eb5eb2871e3cdc6f7ea371b6dba3cf01b9a962dfc4336d79bf517837e456172e",
+      "bytes": 176020
+    },
+    "firmware/snestousb.bin": {
+      "sha256": "14735b6817f804776900562cf2c5ee397b083e2e2a65f3e54a080d5f2d0e7937",
+      "bytes": 4304
+    },
+    "hardware/SNEStoUSB.kicad_pcb": {
+      "sha256": "c194190e4b4adf59b91c30b818014cc033d38984888d4d062ecee0be2f8dee4d",
+      "bytes": 82877
+    },
+    "hardware/SNEStoUSB.kicad_sch": {
+      "sha256": "1fd5439ceff1085abb885e8560cdd584bea6ade519a3563e9e87f25420414f9b",
+      "bytes": 64692
+    },
+    "hardware/SNEStoUSB.kicad_pro": {
+      "sha256": "88d27fd131c31007295df28f6699dc208ea35833e637f0591f6add553646e599",
+      "bytes": 16597
+    },
+    "hardware/SNEStoUSB.kicad_dru": {
+      "sha256": "1d6940ccf8d3d457ebc8b39b0036ca63f70568085e07fa46f6f9ae46e05ce1d7",
+      "bytes": 1075
+    },
+    "hardware/BOM_v0.98.csv": {
+      "sha256": "33f967192a46c3ad31fac1798b02ed2fe9337cf104db675b31856876d08c32ae",
+      "bytes": 2983
+    },
+    "enclosure/SNEStoUSB_Enclosure.FCMacro": {
+      "sha256": "d799d34d4599b5d7607b3b49b410ec420a0e235b91c5cec575234e9bdd71eb64",
+      "bytes": 7003
+    },
+    "enclosure/generated-v0.110/Base.stl": {
+      "sha256": "b051983dbcba0360430003d58c27b96c2e403bd5361857922f6846eee0bb06c0",
+      "bytes": 380684
+    },
+    "enclosure/generated-v0.110/Lid.stl": {
+      "sha256": "2d7b2b59a16f5b47dcfbd3f5070b7f96e9af1b3dd40a9ac2d98657f4c43052ba",
+      "bytes": 611784
+    },
+    "firmware/LUFA/LUFA/DoxygenPages/VIDAndPIDValues.txt": {
+      "sha256": "99285b79e449aeeda3aeb1d4b5f6de16879b6a08aee7eae29e22c87663707e63",
+      "bytes": 5192
+    },
+    "design-candidates/integrated-v0.123/HIDClassDevice.c": {
+      "sha256": "412717faad522fc4ff3b68a42fd733cff47bb7159999aa0ec2ce0b8e4cb52b37",
+      "bytes": 6766
+    },
+    "design-candidates/integrated-v0.123/Makefile": {
+      "sha256": "92ffadbeda225a87eba9a46facd154875aab93851ea194bb7acd11e063cc5c6c",
+      "bytes": 1103
+    },
+    "design-candidates/integrated-v0.123/baseline-sha256.json": {
+      "sha256": "b41dc37bc093bf83bb29c6080be014099210a034689b8196a35e52ae051f23e3",
+      "bytes": 180666
+    },
+    "design-candidates/integrated-v0.123/main.c": {
+      "sha256": "e7e66551db626be5bac314234d601501e009df8ac1345f904fd5c0fed7b31d19",
+      "bytes": 1979
+    },
+    "design-candidates/integrated-v0.123/suspend_idle.h": {
+      "sha256": "cb8857346af0099f540af232db416e621426097285b1f92d3497b73bba65fb97",
+      "bytes": 1192
+    },
+    "design-candidates/integrated-v0.123/test_suspend_idle.c": {
+      "sha256": "94eb5f412ddfb56247c0b54c71b6ccf82a9c2d475c108a88060d9dc52e2fd4a7",
+      "bytes": 2461
+    }
+  }
+}

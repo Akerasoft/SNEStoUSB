@@ -1,0 +1,30 @@
+** Drc report for SNEStoUSB.kicad_pcb **
+** Created on 2026-12-05T07:31:15 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.5000 mm, 105.5000 mm): Zone [GND] on F.Cu, priority 0
+    @(121.8375 mm, 118.8000 mm): Pad 3 [GND] of U1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.5000 mm, 105.5000 mm): Zone [GND] on F.Cu, priority 0
+    @(106.1000 mm, 117.0250 mm): PTH pad A1 [GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.5000 mm, 105.5000 mm): Zone [GND] on F.Cu, priority 0
+    @(105.1200 mm, 115.6750 mm): PTH pad SH [GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(100.5000 mm, 105.5000 mm): Zone [GND] on F.Cu, priority 0
+    @(105.1200 mm, 124.3250 mm): PTH pad SH [GND] of J1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **

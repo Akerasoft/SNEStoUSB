@@ -1,0 +1,7 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "SNEStoUSB-cache")(type "Legacy")(uri "${KIPRJMOD}/SNEStoUSB-cache.lib")(options "")(descr "Draft symbols"))
+ (lib (name "Draft")(type "KiCad")(uri "${KIPRJMOD}/symbols/Draft.kicad_sym")(options "")(descr "Migrated provisional symbols"))
+ (lib (name "Akerasoft_SNES")(type "KiCad")(uri "${KIPRJMOD}/Akerasoft_SNES.kicad_sym")(options "")(descr "Akerasoft 2026; Fiverr-derived connector; CC BY 4.0 (owner authorization)"))
+ (lib (name "AVCC_Proposal")(type "KiCad")(uri "${KIPRJMOD}/AVCC_Proposal.kicad_sym")(options "")(descr "AVCC ferrite candidate"))
+)

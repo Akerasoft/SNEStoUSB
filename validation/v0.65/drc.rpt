@@ -1,0 +1,68 @@
+** Drc report for SNEStoUSB.kicad_pcb **
+** Created on 2026-12-05T04:38:35 **
+** Report includes: Errors, Warnings **
+
+** Found 17 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(120.0000 mm, 124.0000 mm): Footprint C3
+    @(126.0000 mm, 120.0000 mm): Footprint U1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(108.0000 mm, 126.0000 mm): Footprint R2
+    @(106.1000 mm, 117.0250 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(108.0000 mm, 114.0000 mm): Footprint R1
+    @(106.1000 mm, 117.0250 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'ISP_2x3_2.54mm' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(139.0000 mm, 107.0000 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'R_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(108.0000 mm, 114.0000 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'R_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(108.0000 mm, 126.0000 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'R_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(119.0000 mm, 107.0000 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'R_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(120.0000 mm, 110.0000 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(135.0000 mm, 122.0000 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'R_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(135.0000 mm, 125.0000 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(128.0000 mm, 112.0000 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(123.0000 mm, 112.0000 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(120.0000 mm, 124.0000 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(123.0000 mm, 109.0000 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(111.0000 mm, 110.0000 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(112.0000 mm, 114.0000 mm): Footprint C6
+[lib_footprint_mismatch]: Footprint 'C_0603' does not match copy in library 'SNEStoUSB_Local'
+    Local override; warning
+    @(117.0000 mm, 110.5000 mm): Footprint C7
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **

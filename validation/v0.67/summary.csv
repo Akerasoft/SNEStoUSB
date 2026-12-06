@@ -1,0 +1,4 @@
+"Check","Status","Detail"
+"Schematic ERC","PASS","Command completed"
+"PCB DRC","PASS","Command completed"
+"Firmware build","PASS","Command completed"

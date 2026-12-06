@@ -1,0 +1,39 @@
+{
+  "status": "static target check only; no KiCad execution",
+  "matches": [
+    {
+      "ref": "U1",
+      "pad": "3",
+      "x": 121.8375,
+      "y": 118.8,
+      "type": "smd",
+      "front_connection": "solid"
+    },
+    {
+      "ref": "J1",
+      "pad": "A1",
+      "x": 106.1,
+      "y": 117.025,
+      "type": "thru_hole",
+      "front_connection": "none"
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "x": 105.12,
+      "y": 115.675,
+      "type": "thru_hole",
+      "front_connection": "none"
+    },
+    {
+      "ref": "J1",
+      "pad": "SH",
+      "x": 105.12,
+      "y": 124.325,
+      "type": "thru_hole",
+      "front_connection": "none"
+    }
+  ],
+  "min_resolved_spokes": 2,
+  "starved_thermal": "error"
+}

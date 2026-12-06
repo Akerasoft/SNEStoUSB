@@ -1,0 +1,9 @@
+test_disconnected (test_crystal_audit.CrystalTests.test_disconnected) ... ok
+test_layer_distinction (test_crystal_audit.CrystalTests.test_layer_distinction) ... ok
+test_rounding (test_crystal_audit.CrystalTests.test_rounding) ... ok
+test_shortest (test_crystal_audit.CrystalTests.test_shortest) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

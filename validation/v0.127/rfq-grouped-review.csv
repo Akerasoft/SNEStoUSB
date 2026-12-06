@@ -1,0 +1,17 @@
+References,Quantity per board,Value,Footprint,Specification,Approved MPN,Supplier evidence,Status
+U1,1,ATmega16U2-AU,Package_QFP:TQFP-32_7x7mm_P0.8mm,TQFP-32,,,OPEN - NOT FOR PURCHASE
+J1,1,GCT USB4085-GF-A,SNEStoUSB_USB:USB_C_Receptacle_GCT_USB4085_PCBWay,USB 2.0 through-hole receptacle; provisional placement,,,OPEN - NOT FOR PURCHASE
+J2,1,SNES_AE_2251832647647315,Akerasoft_SNES:SNES_CONN,Fiverr-derived mirrored F.Cu candidate; 2.3 mm circular pads; 1.3 mm plated drills; verify physical part,,,OPEN - NOT FOR PURCHASE
+J3,1,AVR_ISP,SNEStoUSB_Local:ISP_2x3_2.54mm,Standard AVR 2x3,,,OPEN - NOT FOR PURCHASE
+R1 R2,2,5.1k,SNEStoUSB_Local:R_0603,"1%, 0603, >=0.1 W",,,OPEN - NOT FOR PURCHASE
+R3 R4,2,22R,SNEStoUSB_Local:R_0603,"1%, 0603, >=0.1 W",,,OPEN - NOT FOR PURCHASE
+R5 R6,2,10k,SNEStoUSB_Local:R_0603,"1%, 0603, >=0.1 W",,,OPEN - NOT FOR PURCHASE
+C1,1,1uF,SNEStoUSB_Local:C_0603,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN - NOT FOR PURCHASE
+C2 C3,2,100nF,SNEStoUSB_Local:C_0603,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN - NOT FOR PURCHASE
+C4,1,100nF,SNEStoUSB_Local:C_0603,"0603, >=10 V; X7R; verify effective capacitance; AVCC_FILTERED, 100 nF",,,OPEN - NOT FOR PURCHASE
+C5,1,4.7uF,SNEStoUSB_Local:C_0603,"0603, >=10 V; X7R; verify effective capacitance",,,OPEN - NOT FOR PURCHASE
+C6 C7,2,18pF_TBD,SNEStoUSB_Local:C_0603,C0G/NP0; value pending crystal CL,,,OPEN - NOT FOR PURCHASE
+Y1,1,Abracon ABM3B-16.000MHZ-12-B3Y-T,SNEStoUSB_Local:Crystal_Abracon_ABM3B_5032,16 MHz fundamental; 12 pF CL; 50 ohm ESR; Rev U recommended land pattern,,,OPEN - NOT FOR PURCHASE
+SW1 SW2,2,Omron B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,Candidate; exact datasheet and mechanical compatibility pending,,,OPEN - NOT FOR PURCHASE
+D1,1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,ST two-line ESD array; verify pinout and land pattern,,,OPEN - NOT FOR PURCHASE
+FB1,1,BLM18PG221SN1D,SNEStoUSB_Local:R_0603,220 ohm at 100 MHz; 0603; filter candidate,,,OPEN - NOT FOR PURCHASE

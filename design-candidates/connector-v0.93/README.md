@@ -1,0 +1,15 @@
+# Connector v0.93 — isolated schematic/library candidate
+
+Do not fabricate or update the active PCB from this project. Open SNEStoUSB.kicad_pro here for schematic review. Run the root validate-connector-proposal.ps1 for strict ERC. The active hardware remains v0.89; the isolated AVCC PCB v0.92 is unchanged and requires its own validation.
+
+- source-originals contains exact user-delivered Fiverr files (not cleared for publication).
+- SNES_CONN_numbering_only.kicad_mod reverses pad numbers 1↔7, 2↔6, 3↔5, 4 unchanged, with no other byte changes.
+- Akerasoft_SNES.pretty/SNES_CONN.kicad_mod is the separate candidate footprint: same corrected pad geometry, updated KiCad line syntax, provisional courtyard and pin 1 marking. No fabricated or measured body outline or 3D model supplied. Courtyard is only a proxy from supplied silkscreen and pad bounds.
+- Akerasoft_SNES.kicad_sym is a new simple rectangle symbol authored for this project's existing net roles and wire endpoints; it does not incorporate the unrelated Fiverr symbols or use their graphical artwork. Existing electrical roles/pin names match the active schematic; original Fiverr labels CUP, OUT0, D0, D1, PP are retained in archived source, not claimed as verified equivalents.
+- SNEStoUSB.kicad_sch replaces only the J2 embedded definition and J2 library/footprint IDs, retaining all wires, labels, no-connect markers, instance UUIDs and other symbols. The proposal uses a matching project file and project-relative library tables with no Nintendo nickname in the proposal tables. Historical and active copies still retain Nintendo material.
+
+## Orientation gate
+The old footprint positions by pin 1..7 are 0,4,8,12,18.5,22.5,26.5 mm. Corrected Fiverr positions by pin 1..7 are 26.5,22.5,18.5,14.5,8,4,0 mm. A 180° F.Cu placement at (143.25,139) aligns all seven pin centers with current J2. But the supplied positive-Y body outline then points into the board, unlike the current connector outline toward the south board edge. A rotation is NOT approved, and mirroring the footprint would alter the intended physical handedness. The geometry differs from the old footprint (2.3 mm round pads, 1.3 mm drill vs 2.5×3.5 mm oval, 1.5 mm drill). Existing route endpoints may align but physical fit and copper/thermal behavior need fresh DRC. No PCB replacement attempted.
+
+## Required physical evidence
+With the connector disconnected and unpowered, verify each numbered contact against the actual mating contact/pad from the mounting side; label orientation in a top and underside photo, mark pin 1 and mating face. Measure all hole centers, maximum pin width/diagonal, housing dimensions, PCB seating and any locating/mounting features; check the enclosure opening and mating clearance. Compare against pin-map.csv. Do not apply power until 5V/GND mapping and absence of shorts are confirmed. Confirm drill clearance with connector pin tolerances; do not assume 1.3 mm is sufficient. Obtain written Fiverr provenance and redistribution/modification terms, including third-party source/license if used. The candidate library nickname is an identifier, not a claim of ownership or license.

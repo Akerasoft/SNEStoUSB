@@ -1,0 +1,10 @@
+test_disconnection (test_power_path_audit.PowerPathTests.test_disconnection) ... ok
+test_invalid_width (test_power_path_audit.PowerPathTests.test_invalid_width) ... ok
+test_minimum_resistance_not_length (test_power_path_audit.PowerPathTests.test_minimum_resistance_not_length) ... ok
+test_project_and_filled_match (test_power_path_audit.PowerPathTests.test_project_and_filled_match) ... ok
+test_resistance (test_power_path_audit.PowerPathTests.test_resistance) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.031s
+
+OK

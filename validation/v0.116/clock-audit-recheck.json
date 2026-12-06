@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "compiler_15_1_0": true,
+    "14_compile_units": true,
+    "all_clock_and_target_flags": true,
+    "strict_application_flags": true,
+    "no_diagnostics": true,
+    "link_and_completion": true,
+    "size_log": true,
+    "size_map": true,
+    "clock_unlock_and_divide": true,
+    "prescale_before_init": true,
+    "pll_init": true,
+    "pll_wake": true,
+    "latch_delay": true,
+    "clock_low_delay": true,
+    "clock_high_delay": true,
+    "sixteen_iterations": true
+  },
+  "pass": true,
+  "flash_bytes": 4304,
+  "static_sram_bytes": 50,
+  "sha256": {
+    "snestousb.lss": "9e8e89a68f63e9e94ae51bea0c7b81c0a0d697b12b298f340851d5e628ac522a",
+    "snestousb.map": "89df4a144f33c893a04caa5d21630e1b4f3c367f76573f2ce86be61dcc6d343a",
+    "clock-candidate-v0.114-build.log": "83182e49d6b8c12ded2d1cd217f5a30cd8f1427f18ad312ed8b17d982d6331e1"
+  },
+  "scope": "exact uploaded compiler layout; not runtime or ELF/HEX verification"
+}

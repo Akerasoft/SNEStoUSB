@@ -1,0 +1,158 @@
+{
+  "board_thickness_mm": 1.6,
+  "explicit_stackup": false,
+  "zones": [
+    {
+      "net": [
+        "GND"
+      ],
+      "layer": [
+        "B.Cu"
+      ],
+      "saved_filled_polygons": 0
+    }
+  ],
+  "zone_clearance_mm": 0.3,
+  "sampling_max_step_mm": 0.025,
+  "nets": {
+    "MCU_DM": {
+      "front_mm": 11.417904953268755,
+      "back_mm": 0.0,
+      "front_projected_near_bottom_nonground_mm": 0.0,
+      "front_potential_void_nets": {},
+      "same_layer_opposite_within_1mm_mm": 1.3005623344337267,
+      "widths_mm": [
+        0.25
+      ]
+    },
+    "MCU_DP": {
+      "front_mm": 10.856970838883548,
+      "back_mm": 0.0,
+      "front_projected_near_bottom_nonground_mm": 0.0,
+      "front_potential_void_nets": {},
+      "same_layer_opposite_within_1mm_mm": 1.789252501098054,
+      "widths_mm": [
+        0.25
+      ]
+    },
+    "USB_DM": {
+      "front_mm": 10.8564363032428,
+      "back_mm": 10.596410983190122,
+      "front_projected_near_bottom_nonground_mm": 5.456958662145015,
+      "front_potential_void_nets": {
+        "5V": 3.298633930125639,
+        "USB_DM": 1.2111120240902238,
+        "USB_DP": 0.9472127079291601
+      },
+      "same_layer_opposite_within_1mm_mm": 1.9941695949207687,
+      "widths_mm": [
+        0.25
+      ]
+    },
+    "USB_DP": {
+      "front_mm": 25.23448669470382,
+      "back_mm": 1.595305613354374,
+      "front_projected_near_bottom_nonground_mm": 1.1732258026661833,
+      "front_potential_void_nets": {
+        "5V": 0.8986410403400549,
+        "USB_DP": 0.4243582690494706
+      },
+      "same_layer_opposite_within_1mm_mm": 0.6739807802550414,
+      "widths_mm": [
+        0.25
+      ]
+    }
+  },
+  "signal_vias": [
+    {
+      "net": "USB_DM",
+      "at_mm": [
+        114.2375,
+        119.95
+      ],
+      "nearest_ground_via_mm": 4.574726767797172,
+      "ground_via_at_mm": [
+        109.7625,
+        119.0
+      ]
+    },
+    {
+      "net": "USB_DM",
+      "at_mm": [
+        119.62095,
+        111.01627
+      ],
+      "nearest_ground_via_mm": 3.9972964132523323,
+      "ground_via_at_mm": [
+        119.95,
+        115.0
+      ]
+    }
+  ],
+  "illustrative_uniform_microstrip_only": [
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.2,
+      "dielectric_height_mm": 1.45,
+      "er": 4.0,
+      "copper_mm": 0.035,
+      "estimated_ohm": 156.42704798347597
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.25,
+      "dielectric_height_mm": 1.45,
+      "er": 4.0,
+      "copper_mm": 0.035,
+      "estimated_ohm": 160.12256382147373
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.2,
+      "dielectric_height_mm": 1.45,
+      "er": 4.6,
+      "copper_mm": 0.035,
+      "estimated_ohm": 148.4134450037478
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.25,
+      "dielectric_height_mm": 1.45,
+      "er": 4.6,
+      "copper_mm": 0.035,
+      "estimated_ohm": 151.91964321980757
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.2,
+      "dielectric_height_mm": 1.53,
+      "er": 4.0,
+      "copper_mm": 0.035,
+      "estimated_ohm": 157.95508140344376
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.25,
+      "dielectric_height_mm": 1.53,
+      "er": 4.0,
+      "copper_mm": 0.035,
+      "estimated_ohm": 161.53727303494134
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.2,
+      "dielectric_height_mm": 1.53,
+      "er": 4.6,
+      "copper_mm": 0.035,
+      "estimated_ohm": 149.86319878266093
+    },
+    {
+      "width_mm": 0.25,
+      "gap_mm": 0.25,
+      "dielectric_height_mm": 1.53,
+      "er": 4.6,
+      "copper_mm": 0.035,
+      "estimated_ohm": 153.26187827925486
+    }
+  ]
+}

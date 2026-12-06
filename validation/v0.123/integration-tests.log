@@ -1,0 +1,17 @@
+test_dry_run (__main__.IntegrationTests.test_dry_run) ... ok
+test_gamepad_host (__main__.IntegrationTests.test_gamepad_host) ... PASS: 65536 input patterns; button mapping, hat mapping, reserved bits; 2-byte report
+ok
+test_main_composition (__main__.IntegrationTests.test_main_composition) ... ok
+test_parents (__main__.IntegrationTests.test_parents) ... ok
+test_stage (__main__.IntegrationTests.test_stage) ... ok
+test_suspend_host (__main__.IntegrationTests.test_suspend_host) ... PASS: all 256 SMCR starting values; Idle selected, other bits preserved
+PASS: 24 state/clock/wake combinations plus simulated wake and re-entry
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.002s
+
+OK
+Clock + HID + suspend experimental workspace: /tmp/tmpc2301gez/candidate
+Clock + HID + suspend experimental workspace: /tmp/tmpvoprbd06/candidate
+Clock + HID + suspend experimental workspace: /tmp/tmp0mp3m19n/candidate

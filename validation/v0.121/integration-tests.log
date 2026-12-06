@@ -1,0 +1,11 @@
+test_clean_workspace (test_integrated_candidate_v121.IntegratedTests.test_clean_workspace) ... ok
+test_clock_and_report_guards (test_integrated_candidate_v121.IntegratedTests.test_clock_and_report_guards) ... ok
+test_dry_run (test_integrated_candidate_v121.IntegratedTests.test_dry_run) ... ok
+test_exact_composition (test_integrated_candidate_v121.IntegratedTests.test_exact_composition) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.530s
+
+OK
+Clock + HID experimental workspace: /tmp/tmpomikb9t4/candidate
+Clock + HID experimental workspace: /tmp/tmpr7qanctj/candidate

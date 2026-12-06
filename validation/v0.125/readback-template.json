@@ -1,0 +1,52 @@
+{
+  "status": "NOT_RUN",
+  "prototype_id": null,
+  "mcu_markings": null,
+  "programmer_model_and_version": null,
+  "target_supply_V": null,
+  "sck_Hz": null,
+  "single_supply_verified": null,
+  "expected_signature_hex": "1e9489",
+  "actual_signature_hex": null,
+  "actual_fuses": {
+    "lfuse": null,
+    "hfuse": null,
+    "efuse": null,
+    "lock": null
+  },
+  "files": {
+    "signature.bin": {
+      "bytes": 3,
+      "sha256": null
+    },
+    "lfuse.bin": {
+      "bytes": 1,
+      "sha256": null
+    },
+    "hfuse.bin": {
+      "bytes": 1,
+      "sha256": null
+    },
+    "efuse.bin": {
+      "bytes": 1,
+      "sha256": null
+    },
+    "lock.bin": {
+      "bytes": 1,
+      "sha256": null
+    },
+    "flash.bin": {
+      "bytes": 16384,
+      "sha256": null
+    },
+    "eeprom.bin": {
+      "bytes": 512,
+      "sha256": null
+    }
+  },
+  "read_protection_or_errors": null,
+  "bootloader_presence_and_hash": null,
+  "restore_method_reviewed": null,
+  "authorization_reference": null,
+  "notes": "Raw readback if readable, no writes. Stop on wrong signature/protection/unreadable data. Do not erase to bypass protection."
+}

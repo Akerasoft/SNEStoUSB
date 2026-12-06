@@ -1,0 +1,30 @@
+# Copyright (c) Akerasoft 2026; SPDX-License-Identifier: CC-BY-4.0
+# Open the original v0.109 FCStd before running this macro. Saves a new file.
+import FreeCAD as App
+import Part, Mesh, os
+from FreeCAD import Vector as V
+doc=App.ActiveDocument
+if doc is None or not all(doc.getObject(n) for n in ('Base','Lid','PCB_reference','SNES_connector_envelope')):
+    raise RuntimeError('Open the v0.109 SNEStoUSB FCStd first')
+base=doc.Base.Shape.copy(); lid=doc.Lid.Shape; pcb=doc.PCB_reference.Shape; env=doc.SNES_connector_envelope.Shape
+bb=base.BoundBox; eb=env.BoundBox
+if any(abs(a-b)>1e-5 for a,b in zip((bb.XMin,bb.XMax,bb.YMin,bb.YMax,bb.ZMin,bb.ZMax,eb.XMin,eb.XMax,eb.ZMin,eb.ZMax,eb.YMax),(0,65,0,60,0,23,12,56,7.6,21.6,60))):
+    raise RuntimeError('Unexpected source geometry; use the original v0.109 enclosure')
+clearance=0.5
+x0,x1,z0,z1=12-clearance,56+clearance,7.6-clearance,21.6+clearance
+r=(z1-z0)/2; y=57.9
+a,b,c,d,e=V(x0,y,z0),V(x1-r,y,z0),V(x1,y,z0+r),V(x1-r,y,z1),V(x0,y,z1)
+wire=Part.Wire([Part.makeLine(a,b),Part.Arc(b,c,d).toShape(),Part.makeLine(d,e),Part.makeLine(e,a)])
+cut=Part.Face(wire).extrude(V(0,2.2,0))
+restored=Part.makeBox(48,2,16.4,V(10,58,6.6))
+newbase=base.fuse(restored).cut(cut).removeSplitter()
+if not newbase.isValid() or len(newbase.Solids)!=1 or base.cut(newbase).Volume>1e-6:
+    raise RuntimeError('Unexpected base geometry')
+for a,b in [(newbase,pcb),(newbase,env),(newbase,lid)]:
+    if a.common(b).Volume>1e-6: raise RuntimeError('Interference')
+doc.Base.Shape=newbase;doc.recompute()
+out=os.path.join(os.path.expanduser('~'),'SNEStoUSB_enclosure_v0.110_output');os.makedirs(out,exist_ok=True)
+doc.saveAs(os.path.join(out,'SNEStoUSB_Enclosure.FCStd'))
+Mesh.export([doc.Base],os.path.join(out,'Base.stl'))
+Part.export([doc.Base,doc.Lid,doc.PCB_reference],os.path.join(out,'SNEStoUSB_Enclosure_reference.step'))
+App.Console.PrintMessage('Corrected rounded opening saved to '+out+'\n')

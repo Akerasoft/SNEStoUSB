@@ -1,0 +1,159 @@
+{
+  "board_sha256": "ef2034d4e1b9a923e73a7529224a5b31f064f5aad9e755c6729674ff01eb23a1",
+  "status": "SCREEN_ONLY",
+  "D1_ground": {
+    "pad_center_mm": [
+      110.8625,
+      119.0
+    ],
+    "via_center_mm": [
+      109.7625,
+      119.0
+    ],
+    "direct_track_length_mm": 1.0999999999999943,
+    "direct_track_width_mm": 0.25,
+    "via_diameter_mm": 0.6,
+    "via_drill_mm": 0.3,
+    "annulus_samples_per_layer": 32,
+    "via_annulus_in_fill": {
+      "F.Cu": 30,
+      "B.Cu": 32
+    }
+  },
+  "J1_ground_pads": [
+    {
+      "pad": "A1",
+      "center_mm": [
+        106.1,
+        117.025
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 0,
+        "B.Cu": 36
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "pad": "A12",
+      "center_mm": [
+        106.1,
+        122.97500000000001
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 48,
+        "B.Cu": 48
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 32,
+        "B.Cu": 32
+      }
+    },
+    {
+      "pad": "B1",
+      "center_mm": [
+        104.75,
+        122.97500000000001
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 36,
+        "B.Cu": 48
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 24,
+        "B.Cu": 32
+      }
+    },
+    {
+      "pad": "B12",
+      "center_mm": [
+        104.75,
+        117.025
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 24,
+        "B.Cu": 48
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 16,
+        "B.Cu": 32
+      }
+    },
+    {
+      "pad": "SH",
+      "center_mm": [
+        105.11999999999999,
+        115.67500000000001
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 0,
+        "B.Cu": 12
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 0,
+        "B.Cu": 9
+      }
+    },
+    {
+      "pad": "SH",
+      "center_mm": [
+        101.74,
+        115.67500000000001
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 15,
+        "B.Cu": 15
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 12,
+        "B.Cu": 12
+      }
+    },
+    {
+      "pad": "SH",
+      "center_mm": [
+        105.11999999999999,
+        124.325
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 0,
+        "B.Cu": 12
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 0,
+        "B.Cu": 9
+      }
+    },
+    {
+      "pad": "SH",
+      "center_mm": [
+        101.74,
+        124.325
+      ],
+      "samples_per_contour": 64,
+      "mid_annulus_in_fill": {
+        "F.Cu": 15,
+        "B.Cu": 15
+      },
+      "outside_pad_in_fill": {
+        "F.Cu": 12,
+        "B.Cu": 12
+      }
+    }
+  ],
+  "limitations": [
+    "Saved zone polygons are not complete copper geometry: tracks, pad annuli and plated barrels are separate.",
+    "Contour sample counts are not thermal spoke counts or connectivity tests.",
+    "A low count does not establish disconnection; DRC and visual review remain necessary.",
+    "No ESD transient, return inductance, impedance, shield current or compliance simulation."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "STATIC_ATTACHMENT_VERIFIED",
+  "source_sha256": "fe117405e0318b0a53be2a3bc17509d891eebf9e9c107481fa43225a910f859e",
+  "local_step_sha256": "53663ee39fbd5268124838e569bccdf4f2ea8243b8b475872ec463d23cfe9f19",
+  "active_board_sha256": "e958559edcb852f1ea75dc0d8107d31c27ea1b365f3a87d40e78bda5aa94c1f8",
+  "source_board_sha256": "093023d0717c4ed2c7de4d535ba89cbe0d599d711ca785796086066fb41a2958",
+  "local_model_bounds_xyz_mm": [
+    -6.25,
+    32.75,
+    -14.0,
+    -2.0,
+    0.0,
+    14.0
+  ],
+  "model_dimensions_mm": [
+    39.0,
+    12.0,
+    14.0
+  ],
+  "model_volume_mm3": 5161.214541547925,
+  "enclosure_roundtrip_matches": true,
+  "model_origin_enclosure_mm": [
+    19.25,
+    41.5,
+    7.6
+  ],
+  "model_path": "${KIPRJMOD}/3dmodels/SNES_CONN.step",
+  "board_xy_bounds_mm": [
+    110.5,
+    149.5,
+    141,
+    153
+  ],
+  "board_and_library_only_model_record_added": true,
+  "tracks": 161,
+  "vias": 32,
+  "usb_and_power_audits_unchanged": true,
+  "limitations": [
+    "Approximate solid envelope only; no mating cavity or solder pins.",
+    "Model projects past provisional F.CrtYd toward front; courtyard not revised without measured connector.",
+    "KiCad 3D Viewer and actual DRC/ERC not run here."
+  ]
+}

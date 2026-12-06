@@ -1,0 +1,8 @@
+Project pin,Original Fiverr pad,Mirrored local X mm,Active net,Aligned absolute X mm,Aligned absolute Y mm
+1,7,0.0,5V,116.75,139.0
+2,6,4.0,SNES_CLK,120.75,139.0
+3,5,8.0,SNES_LATCH,124.75,139.0
+4,4,12.0,SNES_DATA,128.75,139.0
+5,3,18.5,NC,135.25,139.0
+6,2,22.5,NC,139.25,139.0
+7,1,26.5,GND,143.25,139.0

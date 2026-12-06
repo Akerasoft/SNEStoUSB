@@ -1,0 +1,23 @@
+{
+  "previous_candidate_bead_center_mm": [
+    125,
+    119.5
+  ],
+  "rotation_deg": 90,
+  "MCU_courtyard_bounds_mm": [
+    120.85,
+    114.85,
+    131.15,
+    125.15
+  ],
+  "bead_courtyard_bounds_mm": [
+    124.25,
+    118.0,
+    125.75,
+    121.0
+  ],
+  "overlap_mm2": 4.5,
+  "decision": "REJECT",
+  "corrected_search": "Two bounded runs stopped before full search; no accepted new route. No assertion of impossibility.",
+  "layout_changes_adopted": false
+}

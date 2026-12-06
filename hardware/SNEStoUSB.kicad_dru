@@ -1,7 +1,18 @@
 (version 1)
+# v0.37 explicit project-wide constraints; validate with Windows KiCad.
+(rule "Project copper clearance" (constraint clearance (min 0.20mm)))
+(rule "Project hole clearance" (constraint hole_clearance (min 0.25mm)))
+(rule "Project annular ring" (constraint annular_width (min 0.125mm)))
 
-# Copyright (c) Akerasoft 2026; CC-BY-4.0
-# User-approved local exception; fabricator approval pending.
-(rule "J1 locating hole to ground contact clearance"
-    (condition "(A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'J1' && B.Reference == 'J1' && A.Pad_Type == 'NPTH' && (B.Pad_Number == 'A1' || B.Pad_Number == 'A12' || B.Pad_Number == 'B1' || B.Pad_Number == 'B12')) || (B.Type == 'Pad' && A.Type == 'Pad' && B.Reference == 'J1' && A.Reference == 'J1' && B.Pad_Type == 'NPTH' && (A.Pad_Number == 'A1' || A.Pad_Number == 'A12' || A.Pad_Number == 'B1' || A.Pad_Number == 'B12'))")
-    (constraint hole_clearance (min 0.18mm)))
+# v0.79: change physical front-zone connection style, not DRC severity.
+# SMD MCU ground: direct front pour connection.
+(rule "v0.79 U1 pad 3 solid front ground"
+    (layer F.Cu)
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('U1') && A.NetName == '/GND' && A.Pad_Number == '3'")
+    (constraint zone_connection solid))
+# Retain validated back-layer thermal connections on these PTH pads.
+# Both affected SH slots share x=105.12 mm; the other SH slots do not.
+(rule "v0.79 J1 selected PTH pads no front pour connection"
+    (layer F.Cu)
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('J1') && A.NetName == '/GND' && (A.Pad_Number == 'A1' || (A.Pad_Number == 'SH' && A.Position_X > 105.10mm && A.Position_X < 105.14mm))")
+    (constraint zone_connection none))

@@ -1,0 +1,7 @@
+.....................................................................
+----------------------------------------------------------------------
+Ran 69 tests in 0.647s
+
+OK
+Experimental firmware workspace: /tmp/tmp5x6g3_yc/candidate
+Experimental firmware workspace: /tmp/tmp4if1dqfz/candidate

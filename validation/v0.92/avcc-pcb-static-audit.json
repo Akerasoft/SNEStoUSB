@@ -1,0 +1,215 @@
+{
+  "status": "STATIC_CANDIDATE_ONLY",
+  "source_board_sha256": "d882c3f8420c1f3444d2bb98e8639b995628456c06535e13858559b1a1609c22",
+  "candidate_board_sha256": "60fd9ba8791c10424ba860f769ee8cff2330d552a874dbada36de14c185b6764",
+  "route_search": {
+    "via_candidates": 38,
+    "bead_candidates": 644,
+    "complete_routes": 0,
+    "grid_routes": 304
+  },
+  "route": {
+    "feed": [
+      [
+        123.5871,
+        118.1504
+      ],
+      [
+        124.0,
+        115.8375
+      ]
+    ],
+    "fb": [
+      119.0,
+      119.5,
+      270
+    ],
+    "input": [
+      [
+        120.75,
+        119.775
+      ],
+      [
+        119.0,
+        118.7
+      ]
+    ],
+    "output": [
+      [
+        119.0,
+        120.3
+      ],
+      [
+        117.65,
+        120.3
+      ]
+    ],
+    "avcc": [
+      [
+        121.75,
+        115.3
+      ],
+      [
+        121.5,
+        116.25
+      ]
+    ],
+    "bottom": [
+      [
+        121.5,
+        116.25
+      ],
+      [
+        121.4,
+        118.3
+      ],
+      [
+        120.9,
+        118.7
+      ],
+      [
+        117.65,
+        120.3
+      ]
+    ],
+    "vias": [
+      [
+        121.5,
+        116.25
+      ],
+      [
+        117.65,
+        120.3
+      ]
+    ]
+  },
+  "minimum_screened_copper_clearance_mm": [
+    0.2231444832707589,
+    "b01b59c8-1043-5a0d-a483-513076e094b4",
+    "4d4829e3-ce12-4a89-a11a-7239c3c2e93c"
+  ],
+  "minimum_screened_hole_clearance_mm": [
+    1.6089608666950659,
+    "4d4829e3-ce12-4a89-a11a-7239c3c2e93c"
+  ],
+  "minimum_opposite_layer_USB_centerline_to_new_copper_mm": [
+    2.684272709001211,
+    "958c74bb-fc74-5e1b-b817-ac15c23240a8",
+    "USB_DM"
+  ],
+  "minimum_same_layer_oscillator_copper_clearance_mm": [
+    0.2231444832707589,
+    "b01b59c8-1043-5a0d-a483-513076e094b4",
+    "4d4829e3-ce12-4a89-a11a-7239c3c2e93c"
+  ],
+  "courtyard_gap_mm": [
+    1.0999999999999943,
+    "U1"
+  ],
+  "reference_label": {
+    "position": [
+      116.75,
+      119.5
+    ],
+    "screened_clearance_mm": 0.4399999999999977
+  },
+  "VBUS_paths": {
+    "U1.4": {
+      "planar_mm": 19.482832879001407,
+      "trace_ohms_20C": 0.03838674729531248,
+      "drop_mV_at_100mA": 3.838674729531248
+    },
+    "U1.31": {
+      "planar_mm": 24.88755185802102,
+      "trace_ohms_20C": 0.0490355878894037,
+      "drop_mV_at_100mA": 4.90355878894037
+    },
+    "J3.2": {
+      "planar_mm": 60.83235745911959,
+      "trace_ohms_20C": 0.11985712486802533,
+      "drop_mV_at_100mA": 11.985712486802532
+    },
+    "R5.2": {
+      "planar_mm": 42.404659536853764,
+      "trace_ohms_20C": 0.08354929490461242,
+      "drop_mV_at_100mA": 8.354929490461242
+    },
+    "R6.2": {
+      "planar_mm": 45.404659536853764,
+      "trace_ohms_20C": 0.08946015204746957,
+      "drop_mV_at_100mA": 8.946015204746956
+    },
+    "C2.1": {
+      "planar_mm": 29.126231634791147,
+      "trace_ohms_20C": 0.05738699810100564,
+      "drop_mV_at_100mA": 5.738699810100564
+    },
+    "C3.1": {
+      "planar_mm": 25.945351699348677,
+      "trace_ohms_20C": 0.05111975580534527,
+      "drop_mV_at_100mA": 5.111975580534527
+    },
+    "C5.1": {
+      "planar_mm": 13.187508337349085,
+      "trace_ohms_20C": 0.02598315928410265,
+      "drop_mV_at_100mA": 2.598315928410265
+    },
+    "J2.1": {
+      "planar_mm": 40.961676149759306,
+      "trace_ohms_20C": 0.08070620535106861,
+      "drop_mV_at_100mA": 8.07062053510686
+    },
+    "D1.5": {
+      "planar_mm": 10.762167766752224,
+      "trace_ohms_20C": 0.021204545405578097,
+      "drop_mV_at_100mA": 2.1204545405578097
+    },
+    "J1.A4": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "J1.A9": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "J1.B4": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "J1.B9": {
+      "planar_mm": 0.0,
+      "trace_ohms_20C": 0.0,
+      "drop_mV_at_100mA": 0.0
+    },
+    "FB1.1": {
+      "planar_mm": 22.638130786358516,
+      "trace_ohms_20C": 0.0446035856864938,
+      "drop_mV_at_100mA": 4.46035856864938
+    }
+  },
+  "filtered_paths": {
+    "U1.32": {
+      "planar_mm": 10.194010501721529,
+      "trace_ohms_20C": 0.020085113262820472,
+      "drop_mV_at_100mA": 2.008511326282047
+    },
+    "C4.1": {
+      "planar_mm": 8.647593271476076,
+      "trace_ohms_20C": 0.017038229485742573,
+      "drop_mV_at_100mA": 1.7038229485742573
+    }
+  },
+  "C4_direct_path": {
+    "planar_mm": 1.5464172302454526,
+    "trace_ohms_20C": 0.0030468837770778975,
+    "drop_mV_at_100mA": 0.3046883777077897
+  },
+  "USB_endpoint_audit_unchanged": true,
+  "limitations": [
+    "Static copper/endpoint graph screen; actual DRC, ERC, refill, schematic parity, noise coupling, solderability, mechanical fit and filter characterization remain pending.",
+    "No electrical ground reference continuity or impedance guarantee."
+  ]
+}

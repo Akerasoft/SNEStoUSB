@@ -1,0 +1,18 @@
+** Drc report for SNEStoUSB.kicad_pcb **
+** Created on 2026-12-05T04:47:24 **
+** Report includes: Errors, Warnings **
+
+** Found 1 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(126.0000 mm, 120.0000 mm): Footprint U1
+    @(120.0000 mm, 124.0000 mm): Footprint C3
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **

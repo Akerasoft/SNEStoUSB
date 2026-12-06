@@ -16,9 +16,19 @@ function Native([string]$Exe, [string[]]$ArgsList) {
 Push-Location (Join-Path $root 'hardware')
 try {
 Check 'Schematic ERC' { Native $KiCadCli @('sch','erc','--exit-code-violations','-o',(Join-Path $out 'erc.rpt'),(Join-Path $root 'hardware/SNEStoUSB.kicad_sch')) }
-Check 'PCB DRC' { Native $KiCadCli @('pcb','drc','--exit-code-violations','-o',(Join-Path $out 'drc.rpt'),(Join-Path $root 'hardware/SNEStoUSB.kicad_pcb')) }
+Check 'PCB DRC' { Native $KiCadCli @('pcb','drc','--schematic-parity','--refill-zones','--exit-code-violations','-o',(Join-Path $out 'drc.rpt'),(Join-Path $root 'hardware/SNEStoUSB.kicad_pcb')) }
 } finally { Pop-Location }
-Check 'Firmware build' { & (Join-Path $root 'firmware/build.ps1') -FetchLufa:$FetchLufa }
+Check 'Firmware build' { & (Join-Path $root 'firmware/build.ps1') -FetchLufa:$FetchLufa -BuildLog (Join-Path $out "firmware-build.log") }
+$log = Join-Path $out 'firmware-build.log'
+$buildPassed = @($results | Where-Object { $_.Check -eq 'Firmware build' -and $_.Status -eq 'PASS' }).Count -eq 1
+if (Test-Path $log) {
+    $warnings = @(Select-String -Path $log -Pattern '(?i)\bwarning\s*:' -AllMatches | ForEach-Object { $_.Matches }).Count
+    $errors = @(Select-String -Path $log -Pattern '(?i)\b(?:fatal\s+)?error\s*:' -AllMatches | ForEach-Object { $_.Matches }).Count
+    $results += [pscustomobject]@{Check='Compiler/linker warnings'; Status=$(if ($buildPassed -and $warnings -eq 0) {'PASS'} else {'FAIL'}); Detail="Count: $warnings; build must pass"}
+    $results += [pscustomobject]@{Check='Compiler/linker errors'; Status=$(if ($buildPassed -and $errors -eq 0) {'PASS'} else {'FAIL'}); Detail="Count: $errors; build must pass"}
+} else {
+    $results += [pscustomobject]@{Check='Compiler/linker diagnostics'; Status='FAIL'; Detail='Build log missing'}
+}
 $results | Export-Csv -NoTypeInformation (Join-Path $out 'summary.csv')
 $results | Format-Table -AutoSize
 Write-Host "Reports: $out"

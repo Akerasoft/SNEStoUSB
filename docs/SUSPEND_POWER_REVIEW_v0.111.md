@@ -1,0 +1,29 @@
+# v0.111 — Verified enclosure and isolated USB idle-sleep experiment
+
+## Accepted mechanical baseline
+The owner confirmed the close-fitting rounded opening. The native FreeCAD file and screenshot are archived in `validation/v0.111/`. The archived audit records valid BREP solids and zero symmetric-difference volume for base and lid versus v0.110. PCB reference has 109 valid solids and matching nominal bounds/volume. Retain the v0.110 geometry, macro and print exports; no new case geometry. Physical fit, print strength of the 0.9 mm rail, measured flange dimensions and plug engagement remain open. Active hardware and firmware remain the electrically validated v0.108 baseline.
+
+## Isolated firmware experiment (not release firmware)
+The bundled LUFA USB interrupt implementation freezes USB clock and turns off the auto PLL on suspend; for USB Series 2 without `NO_LIMITED_CONTROLLER_CONNECT`, it sets `DEVICE_STATE_Unattached` rather than `DEVICE_STATE_Suspended`. The candidate only enters AVR Idle sleep from the main loop when state is Unattached, FRZCLK is set, and the wake interrupt is enabled. It checks with interrupts masked, arms sleep, then enables interrupts immediately before sleep. It does not add remote wake, alter PLL or oscillator handling, change the HID descriptor or switch controller power. On wake, LUFA handles clock restoration; the next iteration evaluates the state again. Idle mode is a conservative experiment, not a prediction of current compliance. Startup, reset, disconnect, and actual bus resume timing must be tested; inspect the compiled AVR instruction sequence to ensure SEI immediately precedes SLEEP. The host test uses the real helper but mocks registers and sleep; it covers 24 state/clock/wake combinations and simulated resume/re-entry, not AVR interrupt timing or power.
+
+### Build on Windows (from extracted project root)
+Requires Python 3 and the same AVR-GCC/make setup used for active firmware. Run:
+
+```powershell
+python .\tools\prepare_suspend_candidate.py
+powershell.exe -ExecutionPolicy Bypass -File .\suspend-candidate-v0.111\build.ps1 -BuildLog "$PWD\suspend-candidate-v0.111-build.log"
+```
+
+The preparation script checks selected baseline hashes and creates a new independent directory with source/LUFA/build scripts, no inherited application binaries. It refuses an existing destination; use `--output` with a new path for a repeat. If your Python executable is `py`, substitute `py -3`. Upload the candidate build log and `suspend-candidate-v0.111/snestousb.lss` (and `.map` if available). Do not flash or replace the active firmware based on compilation alone. Candidate AVR compile/link, actual AVR disassembly verification and device tests are pending; AVR-GCC and PowerShell are not installed in the local environment. All inherited active firmware build reports relate to the baseline, not this candidate.
+
+### Hardware test plan (when a prototype is available)
+1. Use a current-limited, single USB power source and a suitable USB protocol/current measurement fixture; do not combine active ISP power and VBUS. Establish known-good active baseline enumeration and all 12 SNES button inputs first.
+2. Measure total bus current before configuration, while configured and idle/active, during confirmed host suspend and after resume. Confirm actual USB suspend (application idle alone is not suspend). Test with no controller and with each supported controller connected, all relevant cable orientations, repeated suspend/resume and reconnect, host reset and power cycle. Compare candidate with baseline under identical conditions. The 100 mA descriptor is not a measured consumption result. USB 2.0 suspend target is at most 2.5 mA total bus current per the 2008 ECN; include all board and controller loads. Capture one-second average current and settling/transients in accordance with applicable compliance procedures. No remote wake is advertised or added; host-initiated resume must work.
+3. If candidate fails enumeration, resume, timing or current target, retain the baseline and review deeper sleep/clock and controller power switching as separate candidates. Controller 5 V remains hardwired on this PCB, so CPU idle alone cannot guarantee the current budget. A hardware load switch would require GPIO/back-power analysis, inrush, default-off behavior, fresh schematic/PCB validation and new physical testing; do not modify the board or claim compliant operation yet.
+
+## Supply voltage gate
+At 16 MHz the existing design requires MCU VCC of at least 4.5 V. USB low-power supply may be 4.4 V before board loss; that is already a 100 mV shortfall before PCB traces. Prior v0.108 audit models 3.839 mV VCC, 4.904 mV UVCC and 8.957 mV J2 trace-only drop at a hypothetical 100 mA along each respective path. These are separate sensitivity calculations, not simultaneous branch-current estimates. At 4.4 V input, a 3.839 mV trace drop gives 4.396 V at VCC (104 mV below 4.5 V); at 4.75 V input, the same screen gives 4.746 V. The proposed 4.3 V BOD with tolerance is not a guarantee of safe 16 MHz operation. Measure VCC/UVCC/AVCC/UCAP and connector supply with suitable probes across supported cables, ports, active load and transient events. Do not count operation below rated voltage as a pass. Before production resolve voltage envelope or a revised architecture, including USB PLL and SNES timing if CPU frequency changes. No fuse, clock, voltage or hardware changes authorized in this revision.
+
+References: Microchip ATmega8U2/16U2/32U2 datasheet https://ww1.microchip.com/downloads/en/DeviceDoc/doc7799.pdf ; Microchip product page https://www.microchip.com/en-us/product/ATMEGA16U2 ; USB-IF suspend current ECN summary https://compliance.usb.org/index.asp?UpdateFile=Electrical ; existing detailed `docs/POWER_SUPPLY_REVIEW_v0.87.md`. Firmware and wiring details derived from packaged source.
+
+Fabrication remains on hold. GitHub publication deferred per owner instruction.

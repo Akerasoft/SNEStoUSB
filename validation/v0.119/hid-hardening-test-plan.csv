@@ -1,0 +1,9 @@
+ID,Test,Status,Evidence
+H01,Descriptor and source audit,PASS_STATIC,Input-only two-byte descriptor and unchanged source
+H02,Unsupported SetReport,PASS_HOST_MOCK,All 65536 lengths each for output and feature; no callback or stream activity
+H03,Unsupported report type or ID,PARTIAL_HOST_MOCK,All GetReport values; actual STALL and recovery pending
+H04,Valid GetReport,PASS_HOST_MOCK,All wLength values; modeled truncation
+H05,Configured interrupt IN,PARTIAL_HOST_MOCK,Guard and send tests plus exhaustive original mapping; actual USB pending
+H06,Fresh binary stack audit,NOT_RUN,Windows build required
+H07,Runtime stack watermark,NOT_RUN,Authorized fixture required
+H08,Enumeration and reconnect,NOT_RUN,Authorized fixture required

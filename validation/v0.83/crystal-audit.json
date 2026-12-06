@@ -1,0 +1,223 @@
+{
+  "board_sha256": "ef2034d4e1b9a923e73a7529224a5b31f064f5aad9e755c6729674ff01eb23a1",
+  "status": "SCREEN_ONLY",
+  "values": {
+    "C7": "18pF_TBD",
+    "Y1": "16MHz",
+    "U1": "ATmega16U2-AU",
+    "C6": "18pF_TBD"
+  },
+  "pads": {
+    "C7.1": {
+      "center_mm": [
+        116.2,
+        110.5
+      ],
+      "size_mm": [
+        0.9,
+        0.95
+      ],
+      "net": "XTAL2"
+    },
+    "C7.2": {
+      "center_mm": [
+        117.8,
+        110.5
+      ],
+      "size_mm": [
+        0.9,
+        0.95
+      ],
+      "net": "GND"
+    },
+    "Y1.1": {
+      "center_mm": [
+        115.35,
+        115.0
+      ],
+      "size_mm": [
+        1.6,
+        1.3
+      ],
+      "net": "XTAL1"
+    },
+    "Y1.2": {
+      "center_mm": [
+        118.65,
+        115.0
+      ],
+      "size_mm": [
+        1.6,
+        1.3
+      ],
+      "net": "GND"
+    },
+    "Y1.3": {
+      "center_mm": [
+        118.65,
+        113.0
+      ],
+      "size_mm": [
+        1.6,
+        1.3
+      ],
+      "net": "XTAL2"
+    },
+    "Y1.4": {
+      "center_mm": [
+        115.35,
+        113.0
+      ],
+      "size_mm": [
+        1.6,
+        1.3
+      ],
+      "net": "GND"
+    },
+    "U1.1": {
+      "center_mm": [
+        121.8375,
+        117.2
+      ],
+      "size_mm": [
+        1.475,
+        0.55
+      ],
+      "net": "XTAL1"
+    },
+    "U1.2": {
+      "center_mm": [
+        121.8375,
+        118.0
+      ],
+      "size_mm": [
+        1.475,
+        0.55
+      ],
+      "net": "XTAL2"
+    },
+    "U1.3": {
+      "center_mm": [
+        121.8375,
+        118.8
+      ],
+      "size_mm": [
+        1.475,
+        0.55
+      ],
+      "net": "GND"
+    },
+    "C6.1": {
+      "center_mm": [
+        111.2,
+        114.0
+      ],
+      "size_mm": [
+        0.9,
+        0.95
+      ],
+      "net": "XTAL1"
+    },
+    "C6.2": {
+      "center_mm": [
+        112.8,
+        114.0
+      ],
+      "size_mm": [
+        0.9,
+        0.95
+      ],
+      "net": "GND"
+    }
+  },
+  "oscillator_nets": {
+    "XTAL1": {
+      "MCU_to_crystal_mm": 6.87161514712456,
+      "crystal_to_cap_mm": 4.503752274855083,
+      "MCU_to_cap_mm": 11.375367421979643,
+      "total_by_layer_mm": {
+        "F.Cu": 11.375367421979643,
+        "B.Cu": 0.0
+      },
+      "opposite_ground_covered_mm": {
+        "F.Cu": 9.645211228844373,
+        "B.Cu": 0.0
+      },
+      "signal_vias_mm": []
+    },
+    "XTAL2": {
+      "MCU_to_crystal_mm": 7.302636507061913,
+      "crystal_to_cap_mm": 3.5003571246374294,
+      "MCU_to_cap_mm": 10.802993631699342,
+      "total_by_layer_mm": {
+        "F.Cu": 5.700360717722487,
+        "B.Cu": 5.102632913976856
+      },
+      "opposite_ground_covered_mm": {
+        "F.Cu": 4.102926956940502,
+        "B.Cu": 1.337583385217234
+      },
+      "signal_vias_mm": [
+        [
+          120.7375,
+          118.0
+        ],
+        [
+          117.87218,
+          113.77782
+        ]
+      ]
+    }
+  },
+  "ground_pad_screen": {
+    "U1.3": {
+      "nearest_ground_via_mm": [
+        122.9375,
+        118.8
+      ],
+      "center_distance_mm": 1.0999999999999943,
+      "pad_center_in_top_fill": true
+    },
+    "Y1.2": {
+      "nearest_ground_via_mm": [
+        119.95,
+        115.0
+      ],
+      "center_distance_mm": 1.2999999999999972,
+      "pad_center_in_top_fill": true
+    },
+    "Y1.4": {
+      "nearest_ground_via_mm": [
+        112.7,
+        110.0
+      ],
+      "center_distance_mm": 4.002811511925081,
+      "pad_center_in_top_fill": true
+    },
+    "C6.2": {
+      "nearest_ground_via_mm": [
+        109.7,
+        114.0
+      ],
+      "center_distance_mm": 3.0999999999999943,
+      "pad_center_in_top_fill": true
+    },
+    "C7.2": {
+      "nearest_ground_via_mm": [
+        120.8209,
+        112.6163
+      ],
+      "center_distance_mm": 3.688436321803586,
+      "pad_center_in_top_fill": true
+    }
+  },
+  "unrelated_trace_centerline_under_Y1_mm": {
+    "B.Cu:USB_DM": 3.7432519043971038
+  },
+  "limitations": [
+    "Planar centerline lengths exclude via barrels and pad interiors; graph assumes segment endpoint joins.",
+    "Opposite-layer projection and nearest-via distance do not establish electrical return path or parasitic capacitance.",
+    "Body screen assumes the current unrotated 5 x 3.2 mm footprint; excludes pads/vias and trace width.",
+    "No startup, frequency, drive level, negative resistance or assembly approval."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "SCREEN_ONLY",
+  "board_sha256": "adf000f3ca45d9b7dd786ab4f382894f93be6cb39d1591eafd789c77773059cd",
+  "local_ground_connections": {
+    "C6.2": {
+      "via_mm": [
+        113.2,
+        112.8
+      ],
+      "direct_trace_mm": 1.2649110640673562,
+      "via_size_mm": 0.6,
+      "via_drill_mm": 0.3,
+      "samples_per_layer": 32,
+      "annulus_samples_inside_saved_ground": {
+        "F.Cu": 32,
+        "B.Cu": 32
+      }
+    },
+    "Y1.4": {
+      "via_mm": [
+        115.0,
+        111.6
+      ],
+      "direct_trace_mm": 1.2000000000000028,
+      "via_size_mm": 0.6,
+      "via_drill_mm": 0.3,
+      "samples_per_layer": 32,
+      "annulus_samples_inside_saved_ground": {
+        "F.Cu": 32,
+        "B.Cu": 32
+      }
+    }
+  },
+  "limitations": [
+    "Samples are geometric only; DRC and physical oscillator startup/drive/EMC tests remain required.",
+    "No via-barrel inductance or return-path impedance measurement."
+  ]
+}

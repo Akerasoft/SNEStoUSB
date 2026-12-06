@@ -1,0 +1,409 @@
+{
+  "identity": {
+    "pass": true,
+    "target": "ATmega16U2",
+    "entry": 0,
+    "hex_records": 246,
+    "flash_bytes": 3906,
+    "flash_range": [
+      "0x0000",
+      "0x0F41"
+    ],
+    "text_bytes_matched_to_LSS": 3872,
+    "initialized_data_bytes": 34,
+    "bss_bytes": 16,
+    "static_sram_bytes": 50,
+    "sram_remaining_before_stack": 462,
+    "proposed_boot_start": "0x3000",
+    "application_space_remaining": 8382,
+    "load_segments": [
+      [
+        148,
+        0,
+        0,
+        3872,
+        3872,
+        5
+      ],
+      [
+        4020,
+        8388864,
+        3872,
+        34,
+        34,
+        6
+      ],
+      [
+        0,
+        8388898,
+        8388898,
+        0,
+        16,
+        6
+      ]
+    ],
+    "sha256": {
+      "snestousb.elf": "7a92ca97b281b1d09c26df8f4f76c3656378cce82ebd9d845876bbb0f917edeb",
+      "snestousb.hex": "98e036a159b0933c5b23b04d95d10bdd82e1b56d506565977a56cfde8513ce38",
+      "snestousb.lss": "3ea9b0ef60f64be2b9be5fda1e903e0f906de49e5e3c876ca1c64cfdda3fe8ba",
+      "snestousb.map": "6ab6a71dcc374e6fa86b04266be7cda4e8cf18a986720d74682433431be9c66b",
+      "canonical_flash_0000_0f41.bin": "1decdfaf95e1b9dbc5bb796d779c27ac458783a0a965eaed11a63c2b7cf68687"
+    },
+    "limitations": "LSS proves .text identity; map proves layout, not prior .data identity. No independent rebuild, stack bound, physical readback, actual fuse/bootloader verification or runtime tests."
+  },
+  "functions": [
+    {
+      "name": "main",
+      "size": 64,
+      "frame": 2,
+      "edges": [
+        "snes_init",
+        "USB_Init",
+        "USB_USBTask",
+        "HID_Device_USBTask"
+      ],
+      "address": "0x114"
+    },
+    {
+      "name": "EVENT_USB_Device_ConfigurationChanged",
+      "size": 18,
+      "frame": 2,
+      "edges": [
+        "HID_Device_ConfigureEndpoints"
+      ],
+      "address": "0x154"
+    },
+    {
+      "name": "EVENT_USB_Device_ControlRequest",
+      "size": 6,
+      "frame": 2,
+      "edges": [
+        "HID_Device_ProcessControlRequest"
+      ],
+      "address": "0x166"
+    },
+    {
+      "name": "EVENT_USB_Device_StartOfFrame",
+      "size": 24,
+      "frame": 2,
+      "edges": [],
+      "address": "0x16c"
+    },
+    {
+      "name": "CALLBACK_HID_Device_CreateHIDReport",
+      "size": 54,
+      "frame": 8,
+      "edges": [
+        "snes_read_buttons",
+        "gamepad_map"
+      ],
+      "address": "0x184"
+    },
+    {
+      "name": "snes_init",
+      "size": 16,
+      "frame": 2,
+      "edges": [],
+      "address": "0x1ba"
+    },
+    {
+      "name": "snes_read_buttons",
+      "size": 74,
+      "frame": 2,
+      "edges": [],
+      "address": "0x1ca"
+    },
+    {
+      "name": "gamepad_map",
+      "size": 202,
+      "frame": 18,
+      "edges": [
+        "__mulhi3"
+      ],
+      "address": "0x214"
+    },
+    {
+      "name": "CALLBACK_USB_GetDescriptor",
+      "size": 76,
+      "frame": 2,
+      "edges": [],
+      "address": "0x2de"
+    },
+    {
+      "name": "Endpoint_ConfigureEndpoint_Prv",
+      "size": 104,
+      "frame": 2,
+      "edges": [],
+      "address": "0x32a"
+    },
+    {
+      "name": "Endpoint_ConfigureEndpointTable",
+      "size": 148,
+      "frame": 8,
+      "edges": [
+        "Endpoint_ConfigureEndpoint_Prv"
+      ],
+      "address": "0x392"
+    },
+    {
+      "name": "Endpoint_ClearStatusStage",
+      "size": 62,
+      "frame": 2,
+      "edges": [],
+      "address": "0x426"
+    },
+    {
+      "name": "Endpoint_WaitUntilReady",
+      "size": 98,
+      "frame": 2,
+      "edges": [],
+      "address": "0x464"
+    },
+    {
+      "name": "Endpoint_Write_Stream_LE",
+      "size": 154,
+      "frame": 11,
+      "edges": [
+        "Endpoint_WaitUntilReady",
+        "USB_USBTask"
+      ],
+      "address": "0x4c6"
+    },
+    {
+      "name": "Endpoint_Write_Control_Stream_LE",
+      "size": 178,
+      "frame": 2,
+      "edges": [],
+      "address": "0x560"
+    },
+    {
+      "name": "Endpoint_Write_Control_PStream_LE",
+      "size": 180,
+      "frame": 2,
+      "edges": [],
+      "address": "0x612"
+    },
+    {
+      "name": "USB_Device_ProcessControlRequest",
+      "size": 690,
+      "frame": 47,
+      "edges": [
+        "EVENT_USB_Device_ConfigurationChanged",
+        "EVENT_USB_Device_ControlRequest",
+        "CALLBACK_USB_GetDescriptor",
+        "Endpoint_ClearStatusStage",
+        "Endpoint_Write_Control_Stream_LE",
+        "Endpoint_Write_Control_PStream_LE"
+      ],
+      "address": "0x6c6"
+    },
+    {
+      "name": "USB_ResetInterface",
+      "size": 122,
+      "frame": 2,
+      "edges": [
+        "Endpoint_ConfigureEndpoint_Prv",
+        "USB_INT_DisableAllInterrupts",
+        "USB_INT_ClearAllInterrupts"
+      ],
+      "address": "0x978"
+    },
+    {
+      "name": "USB_Init",
+      "size": 42,
+      "frame": 2,
+      "edges": [
+        "USB_ResetInterface"
+      ],
+      "address": "0x9f2"
+    },
+    {
+      "name": "USB_INT_DisableAllInterrupts",
+      "size": 6,
+      "frame": 2,
+      "edges": [],
+      "address": "0xa1c"
+    },
+    {
+      "name": "USB_INT_ClearAllInterrupts",
+      "size": 6,
+      "frame": 2,
+      "edges": [],
+      "address": "0xa22"
+    },
+    {
+      "name": "__vector_11",
+      "size": 342,
+      "frame": 17,
+      "edges": [
+        "EVENT_USB_Device_StartOfFrame",
+        "Endpoint_ConfigureEndpoint_Prv",
+        "USB_Event_Stub"
+      ],
+      "address": "0xa28"
+    },
+    {
+      "name": "USB_Event_Stub",
+      "size": 2,
+      "frame": 2,
+      "edges": [],
+      "address": "0xb7e"
+    },
+    {
+      "name": "USB_USBTask",
+      "size": 50,
+      "frame": 3,
+      "edges": [
+        "USB_Device_ProcessControlRequest"
+      ],
+      "address": "0xb80"
+    },
+    {
+      "name": "HID_Device_ProcessControlRequest",
+      "size": 406,
+      "frame": 15,
+      "edges": [
+        "CALLBACK_HID_Device_CreateHIDReport",
+        "Endpoint_ClearStatusStage",
+        "Endpoint_Write_Control_Stream_LE"
+      ],
+      "address": "0xbb2"
+    },
+    {
+      "name": "HID_Device_ConfigureEndpoints",
+      "size": 48,
+      "frame": 4,
+      "edges": [
+        "Endpoint_ConfigureEndpointTable"
+      ],
+      "address": "0xd48"
+    },
+    {
+      "name": "HID_Device_USBTask",
+      "size": 342,
+      "frame": 19,
+      "edges": [
+        "CALLBACK_HID_Device_CreateHIDReport",
+        "Endpoint_Write_Stream_LE",
+        "memcmp",
+        "memcpy"
+      ],
+      "address": "0xd78"
+    },
+    {
+      "name": "__mulhi3",
+      "size": 34,
+      "frame": 2,
+      "edges": [],
+      "address": "0xece"
+    },
+    {
+      "name": "memcmp",
+      "size": 26,
+      "frame": 2,
+      "edges": [],
+      "address": "0xef0"
+    },
+    {
+      "name": "memcpy",
+      "size": 18,
+      "frame": 2,
+      "edges": [],
+      "address": "0xf0a"
+    }
+  ],
+  "explicit_sei": [
+    "0x148"
+  ],
+  "indirect_calls_or_jumps": [],
+  "stack_pointer_writes": [
+    "0xe4",
+    "0xe6",
+    "0x22e",
+    "0x232",
+    "0x2c6",
+    "0x2ca",
+    "0x6d6",
+    "0x6da",
+    "0x73e",
+    "0x742",
+    "0xd94",
+    "0xd98",
+    "0xeb0",
+    "0xeb4"
+  ],
+  "foreground_screen": {
+    "bytes": 127,
+    "path": [
+      "main",
+      "HID_Device_USBTask",
+      "Endpoint_Write_Stream_LE",
+      "USB_USBTask",
+      "USB_Device_ProcessControlRequest",
+      "EVENT_USB_Device_ControlRequest",
+      "HID_Device_ProcessControlRequest",
+      "CALLBACK_HID_Device_CreateHIDReport",
+      "gamepad_map",
+      "__mulhi3"
+    ]
+  },
+  "interrupt_screen": {
+    "bytes": 19,
+    "path": [
+      "__vector_11",
+      "EVENT_USB_Device_StartOfFrame"
+    ]
+  },
+  "combined_screen": 146,
+  "limitation": "Conservative sum of maximum fixed CFA frames (including 2-byte return addresses), fixed report buffers included in CFA and one ISR. Tail calls charged as full calls. Infeasible paths may inflate result. No runtime stack watermark; conditional static estimate, not certified maximum. No hardware watermark or independent rebuild.",
+  "build": {
+    "units": 14,
+    "diagnostics": 0,
+    "F_CPU": 16000000,
+    "F_USB": 16000000,
+    "sha256": "1f6b2b4cddddb490592ac241f729332f2898d4acc9341c961c8bd20490da90ee"
+  },
+  "static_remaining_after_screen": 316,
+  "negative_controls": [
+    {
+      "name": "bad HEX checksum",
+      "rejected": true,
+      "reason": "HEX length/checksum"
+    },
+    {
+      "name": "valid checksum, modified HEX payload",
+      "rejected": true,
+      "reason": "ELF/HEX flash byte mismatch"
+    },
+    {
+      "name": "missing HEX EOF",
+      "rejected": true,
+      "reason": "missing EOF or data"
+    },
+    {
+      "name": "duplicate HEX record",
+      "rejected": true,
+      "reason": "overlapping HEX records"
+    },
+    {
+      "name": "extra byte in proposed boot area",
+      "rejected": true,
+      "reason": "ELF/HEX flash byte mismatch"
+    },
+    {
+      "name": "modified LSS byte",
+      "rejected": true,
+      "reason": "ELF/LSS .text byte mismatch"
+    },
+    {
+      "name": "modified ELF initialized data",
+      "rejected": true,
+      "reason": "ELF/HEX flash byte mismatch"
+    },
+    {
+      "name": "map size disagreement",
+      "rejected": true,
+      "reason": "ELF/map layout mismatch: text"
+    }
+  ]
+}

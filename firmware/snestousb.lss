@@ -302,8 +302,8 @@ void EVENT_USB_Device_ControlRequest(void) { HID_Device_ProcessControlRequest(&H
 			static inline void HID_Device_MillisecondElapsed(USB_ClassInfo_HID_Device_t* const HIDInterfaceInfo)
 			{
 				if (HIDInterfaceInfo->State.IdleMSRemaining)
-     16c:	80 91 0e 01 	lds	r24, 0x010E	; 0x80010e <__data_start+0xe>
-     170:	90 91 0f 01 	lds	r25, 0x010F	; 0x80010f <__data_start+0xf>
+     16c:	80 91 0e 01 	lds	r24, 0x010E	; 0x80010e <__DATA_REGION_ORIGIN__+0xe>
+     170:	90 91 0f 01 	lds	r25, 0x010F	; 0x80010f <__DATA_REGION_ORIGIN__+0xf>
 
 00000174 <.Loc.45>:
      174:	00 97       	sbiw	r24, 0x00	; 0
@@ -312,8 +312,8 @@ void EVENT_USB_Device_ControlRequest(void) { HID_Device_ProcessControlRequest(&H
 00000178 <.Loc.46>:
 				  HIDInterfaceInfo->State.IdleMSRemaining--;
      178:	01 97       	sbiw	r24, 0x01	; 1
-     17a:	80 93 0e 01 	sts	0x010E, r24	; 0x80010e <__data_start+0xe>
-     17e:	90 93 0f 01 	sts	0x010F, r25	; 0x80010f <__data_start+0xf>
+     17a:	80 93 0e 01 	sts	0x010E, r24	; 0x80010e <__DATA_REGION_ORIGIN__+0xe>
+     17e:	90 93 0f 01 	sts	0x010F, r25	; 0x80010f <__DATA_REGION_ORIGIN__+0xf>
 
 00000182 <.L5>:
 void EVENT_USB_Device_StartOfFrame(void) { HID_Device_MillisecondElapsed(&HID); }
@@ -546,8 +546,6 @@ uint16_t snes_read_buttons(void)
      214:	08 95       	ret
 
 00000216 <gamepad_map>:
-/* Copyright (c) Akerasoft 2026 */
-/* Licensed under the LUFA-style modified MIT terms; see firmware/LICENSE.txt. */
 #include "gamepad.h"
 #include "snes.h"
 GamepadReport gamepad_map(uint16_t p) {
@@ -609,8 +607,6 @@ GamepadReport gamepad_map(uint16_t p) {
      24a:	31 96       	adiw	r30, 0x01	; 1
 
 0000024c <.LBE2>:
-/* Copyright (c) Akerasoft 2026 */
-/* Licensed under the LUFA-style modified MIT terms; see firmware/LICENSE.txt. */
 #include "gamepad.h"
 #include "snes.h"
 GamepadReport gamepad_map(uint16_t p) {

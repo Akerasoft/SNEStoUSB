@@ -1,0 +1,1 @@
+PASS: 24 state/clock/wake combinations plus simulated wake and re-entry

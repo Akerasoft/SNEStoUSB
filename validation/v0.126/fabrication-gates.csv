@@ -1,0 +1,13 @@
+Gate,Status,Evidence or action
+F01 Source identity,PASS_OFFLINE,23 manifest files and 11 historical evidence files verified; active PCB matches v0.108 source hash
+F02 Historical ERC/DRC,PASS_HISTORICAL,"Zero violations, unconnected pads, footprint errors; no ignored checks; repeat on exact export copy"
+F03 BOM footprint inventory,PASS_INVENTORY_ONLY,22 references match footprints; H1-H4 mechanical; aliases J1 Y1 SW1 SW2 documented
+F04 J2 real part/pin mapping,OPEN,Complete connector-measurements.csv and photos/continuity
+F05 Plug/case fit,OPEN,"Actual parts, print, tolerances, rail strength, screws"
+F06 Stackup and impedance,OPEN,"Manufacturer response, target 90 ohm geometry and explicit decision; no automatic reroute"
+F07 BOM purchasing specification,OPEN,"All exact MPNs, current quote and availability, C6/C7 resolve, no substitutes without approval"
+F08 PTH / slot / assembly process,OPEN,"Finished holes, tolerances, land pattern, soldering and through-hole orientation confirmed"
+F09 Export copy DRC/ERC parity,NOT_RUN,"KiCad unavailable locally; on working copy, fill zones and revalidate"
+F10 Gerber drill inspection,NOT_RUN,No fabrication exports in baseline; see export checklist
+F11 Assembly inspection,NOT_RUN,"Verify BOM, centroid, assembly drawings, solder paste and actual part orientation if PCBA"
+F12 Fabrication release,BLOCKED,P16 remains blocked; owner approval after applicable design and CAM gates; separate approval for programming

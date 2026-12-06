@@ -1,0 +1,52 @@
+exec(open('/tmp/route90.py').read().split('cs=[]')[0])
+# bottom obstacles: all plated pads, all vias, B.Cu tracks, and USB top projections (guard against coverage regression)
+bo=[]; allvias=[]
+for f in children(r,'footprint'):
+ ref=next(x[2] for x in f if isinstance(x,list) and x[:2] in (['property','Reference'],['fp_text','reference']))
+ for pad in children(f,'pad'):
+  if pad[2] in ('thru_hole','np_thru_hole'):
+   k=ref+'.'+pad[1]
+   if k in pads:bo.append((pads[k][1],pads[k][2],k))
+for t in children(r,'via'):
+ g=Point(*pt(get(t,'at'))).buffer(float(get(t,'size')[0])/2);bo.append((net(t),g,str(get(t,'at'))));allvias.append(Point(*pt(get(t,'at'))))
+for t in children(r,'segment'):
+ n=net(t);g=LineString([pt(get(t,'start')),pt(get(t,'end'))]);w=float(get(t,'width')[0]);l=get(t,'layer')[0]
+ if l=='B.Cu':bo.append((n,g.buffer(w/2),get(t,'uuid')[0]))
+ elif n in ('USB_DP','USB_DM','MCU_DP','MCU_DM'):bo.append(('PROJECTION',g.buffer(.31),n))
+exec('def findpath'+open('/tmp/route84.py').read().split('def findpath')[1].split('# route signals')[0].replace('box(108,108,124,121)','box(119,110,139,127)').replace('.125+.225','.125+.215'))
+# via positions in chip body, AVCC pad to via, exact short straight path preferred
+av=pads['U1.32'][0]; viachoices=[]
+for x in [120+i*.25 for i in range(24)]:
+ for y in [113+i*.25 for i in range(28)]:
+  p=(x,y);g=Point(*p).buffer(.3);a=min([av,pads["C4.1"][0]],key=lambda a:math.dist(a,p));l=LineString([a,p]).buffer(.125)
+  if any(g.distance(o)<.22 or l.distance(o)<.22 for n,o,k in obs if n!='AVCC'):continue
+  if any(g.distance(o)<.22 for n,o,k in bo if n!='AVCC'):continue
+  if any(g.distance(pads[k][2])<.15 for k in ("U1.32","C4.1")):continue
+  viachoices.append((math.dist(a,p),p,g,l,a))
+print('AVCC via candidates',len(viachoices),flush=True)
+# top bead near right side, direct output to nearby via, direct or routed input to R5
+c5=pads['R5.2'][0] if pads['R5.2'][1]=='5V' else pads['R5.1'][0]; print('5V source',c5,flush=True)
+cs=[]
+for i in range(131*2,137*2):
+ for j in range(115*2,123*2):
+  x,y=i/2,j/2
+  for a in (0,90,180,270):
+   def tr(g):return translate(rotate(g,-a,origin=(0,0)),x,y)
+   yard=tr(box(-1.5,-.75,1.5,.75)); ga=tr(box(-1.25,-.475,-.35,.475));gb=tr(box(.35,-.475,1.25,.475));pa=tr(Point(-.8,0)).coords[0];pb=tr(Point(.8,0)).coords[0]
+   if any(yard.distance(z)<.15 for k,z in yards):continue
+   if any(ga.distance(z)<.22 or gb.distance(z)<.22 for n,z,k in obs):continue
+   if any(ga.distance(z)<.18 or gb.distance(z)<.18 for k,z in silks):continue
+   # output via extends outward from pad by 1mm
+   v=(round(pb[0]+(pb[0]-pa[0])/1.6*1.3,5),round(pb[1]+(pb[1]-pa[1])/1.6*1.3,5));vg=Point(*v).buffer(.3);vl=LineString([pb,v]).buffer(.125)
+   if vg.distance(yard)<.1:continue
+   if any(vg.distance(z)<.22 or vl.distance(z)<.22 for n,z,k in obs):continue
+   if any(vg.distance(z)<.22 for n,z,k in bo):continue
+   cs.append((math.dist(pa,c5)+math.dist(v,av),x,y,a,pa,pb,ga,gb,v,vg,vl))
+print('bead candidates',len(cs),flush=True)
+for _,x,y,a,pa,pb,ga,gb,v,vg,vl in sorted(cs,key=lambda v:v[0])[:30]:
+ o=obs+[('5V',ga,'FB1.1'),('AVCC',gb,'FB1.2'),('AVCC',vg,'outvia'),('AVCC',vl,'outtrace')];q=findpath('5V',c5,pa,o)
+ if not q:continue
+ for _,u,ug,ul,ap in sorted(viachoices)[:10]:
+  b=findpath('AVCC',u,v,bo)
+  if b:
+   print('FOUND',x,y,a,q,u,v,b,flush=True);Path('/tmp/90routeb.json').write_text(json.dumps(dict(feed=[p1,p2],fb=[x,y,a],input=q,output=[pb,v],avcc=[ap,u],bottom=b,vias=[u,v])));sys.exit(0)

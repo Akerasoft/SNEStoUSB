@@ -1,0 +1,19 @@
+ID,Item,Nominal mm or condition,Measured,Instrument/uncertainty,Evidence,Disposition
+M01,J2 flange width,44,,,,PENDING
+M02,J2 flange height,14,,,,PENDING
+M03,J2 body depth,measure actual,,,,PENDING
+M04,Pin centers 1–4,4 pitch,,,,PENDING
+M05,Pin 4–5,6.5,,,,PENDING
+M06,Pin centers 5–7,4 pitch,,,,PENDING
+M07,All terminal diameters / max cross-section,fit 1.3 PTH with tolerance,,,,PENDING
+M08,Pin row to mating face,measure actual,,,,PENDING
+M09,Pin numbering and continuity,confirm 1 through 7; particularly 1 and 7,,,,PENDING
+M10,Actual plug envelope/overmold,clear D opening 45 x 15,,,,PENDING
+M11,Insertion depth and force,full engagement without enclosure interference,,,,PENDING
+M12,USB connector shell and slot dimensions,compare GCT current drawing,,,,PENDING
+M13,USB plug and overmold,clear case opening,,,,PENDING
+M14,Case top rail,0.9; inspect print strength,,,,PENDING
+M15,Lid clearance,1.4 nominal,,,,PENDING
+M16,Terminal floor clearance,2.6 nominal,,,,PENDING
+M17,Mounting hole and screw fit,4 x M3 nominal,,,,PENDING
+M18,PCB thickness,1.6 nominal,,,,PENDING

@@ -1,0 +1,138 @@
+{
+  "status": "STATIC_AND_CAD_VERIFIED",
+  "modelled_footprints": 22,
+  "added_model_instances": {
+    "R_0603": 7,
+    "C_0603": 7,
+    "Crystal_Abracon_ABM3B_5032": 1,
+    "ISP_2x3_2.54mm": 1
+  },
+  "models": {
+    "SNES_CONN": {
+      "valid": true,
+      "solids": 15,
+      "bounds_xyz_mm": [
+        -6.25,
+        32.75,
+        -14.0,
+        0.4,
+        -3.0,
+        14.0
+      ],
+      "sha256": "1e2058f94f8cf487eae261dbee995273cbe808a851d5982768095437a190d71a"
+    },
+    "R_0603": {
+      "valid": true,
+      "solids": 3,
+      "bounds_xyz_mm": [
+        -0.8,
+        0.8,
+        -0.4,
+        0.4,
+        0.0,
+        0.55
+      ],
+      "sha256": "87fb83dce386a32a371adf06d7a85de6f5a7d6e6586a6f4c8cd0a8647a427839"
+    },
+    "C_0603": {
+      "valid": true,
+      "solids": 3,
+      "bounds_xyz_mm": [
+        -0.8,
+        0.8,
+        -0.4,
+        0.4,
+        0.0,
+        1.0
+      ],
+      "sha256": "cb90fce4a974079c923af60bf394951486f8593c2705350f76ea78960cc24c68"
+    },
+    "Crystal_Abracon_ABM3B_5032": {
+      "valid": true,
+      "solids": 6,
+      "bounds_xyz_mm": [
+        -2.5,
+        2.5,
+        -1.6,
+        1.6,
+        0.0,
+        1.1
+      ],
+      "sha256": "66dc8d5d3870e3236e671283aa0d6a2855f0a866d40799df86d09d3555466c0d"
+    },
+    "ISP_2x3_2.54mm": {
+      "valid": true,
+      "solids": 7,
+      "bounds_xyz_mm": [
+        -2.54,
+        2.54,
+        -3.81,
+        3.81,
+        -3.0,
+        8.5
+      ],
+      "sha256": "5b25b2b347fa63989adbc275222af3fe34fc4288dc248066b460010730c0c1a6"
+    }
+  },
+  "snes_terminal_x_mm": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    18.5,
+    22.5,
+    26.5
+  ],
+  "snes_terminal_diameter_mm": 0.8,
+  "terminal_through_board_probe": "PASS",
+  "j2_courtyard_local_mm": [
+    -8.5,
+    -1.65,
+    35.5,
+    14.5
+  ],
+  "mounting_courtyard_screen": [
+    {
+      "at": [
+        104.0,
+        104.0
+      ],
+      "radius": 3.45,
+      "courtyard_gap_mm": 30.169711480023143
+    },
+    {
+      "at": [
+        156.0,
+        104.0
+      ],
+      "radius": 3.45,
+      "courtyard_gap_mm": 30.110169844623844
+    },
+    {
+      "at": [
+        104.0,
+        151.0
+      ],
+      "radius": 3.45,
+      "courtyard_gap_mm": 0.7999999999999998
+    },
+    {
+      "at": [
+        156.0,
+        151.0
+      ],
+      "radius": 3.45,
+      "courtyard_gap_mm": 0.2999999999999998
+    }
+  ],
+  "tracks": 161,
+  "vias": 32,
+  "board_sha256": "7ede013e5cd33e6a95838ed466988259c4472b44dda52e52cde2e33c415d24f1",
+  "usb_and_power_audits_unchanged": true,
+  "limitations": [
+    "CAD dimensions and mating geometry provisional; front cavity not plug-fit verified.",
+    "Generic resistor model also represents FB1; capacitor and header sizes approximate.",
+    "STEP colors exported; Windows viewer and DRC/ERC not tested.",
+    "No updated enclosure assembly or full component interference analysis."
+  ]
+}
