@@ -939,3 +939,15 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - Updated synchronized macro comments and output folder only: `enclosure/SNEStoUSB_Enclosure.FCMacro`; new versioned copy `enclosure/SNEStoUSB_Enclosure_v0.113.FCMacro`. Enclosure README and `docs/ENCLOSURE_ABS_FASTENERS_v0.113.md` record the process. No geometry lines or generated STEP/STL files changed; existing v0.112 geometry remains current.
 - Fabrication remains on hold until supplier confirms thread capability and the remaining enclosure fit/inspection gates are closed.
 
+
+
+## v0.131 — ABS enclosure fastener decision checkpoint (2026-12-06)
+
+- Owner confirmed the CNC-machined enclosure bottom/base material is ABS and approved the documented conventional tapped metric machine-screw proposal.
+- Selected specification remains four M3 × 0.5 PCB mounting threads and four M2 × 0.4 lid fastening threads in the ABS base, target internal tolerance class 6H, with existing 2.50 mm and 1.60 mm tap-drill bores respectively. A2 stainless metric machine screws are recommended; self-tapping/thread-forming screws are not selected.
+- Existing effective straight blind-bore depths are 4.00 mm for M3 and 4.50 mm for M2. These are bore depths, not guaranteed fully formed thread engagement. Tap lead/runout must be accounted for by the manufacturer.
+- No enclosure geometry, hole positions, bore diameters, STEP/STL exports, PCB clearance holes or lid clearance holes are changed. Only the eight specified holes in the ABS base are to be tapped; no breakthrough of the enclosure floor is permitted.
+- Manufacturer confirmation remains pending: actual ABS grade suitability, ability to achieve target 6H and adequate usable full-thread engagement in the existing depths, tapping method/depth, safe installation torque, and screw lengths/head style/drive. Supplier-message dispatch/response has not been verified in this checkpoint.
+- If the manufacturer cannot meet the specification within existing geometry, stop and request owner review; do not alter bosses or holes unilaterally.
+- Next action: obtain the manufacturer's written feasibility confirmation and recommended fastener details, then update the fastening specification/BOM if needed. No physical screw-fit, torque, pull-out or stripping test has been completed. No fabrication authorization.
+- Detailed specification: `docs/ENCLOSURE_ABS_FASTENERS_v0.113.md`; source geometry/macro: `enclosure/SNEStoUSB_Enclosure_v0.113.FCMacro`; verification note: `validation/v0.113/fastener-specification.txt`.
