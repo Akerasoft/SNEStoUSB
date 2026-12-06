@@ -1,0 +1,12 @@
+PASS: owner-confirmed enclosure base material recorded as ABS.
+PASS: selected fastener process recorded as conventional tapping for metric machine screws, not self-tapping/thread-forming.
+PASS: four PCB standoff threads specified M3 x 0.5, target 6H, 2.50 mm tap-drill bore.
+PASS: four lid boss threads specified M2 x 0.4, target 6H, 1.60 mm tap-drill bore.
+PASS: macro radius-to-diameter interpretation checked: r=1.25 -> 2.50 mm M3 bore; r=0.80 -> 1.60 mm M2 bore.
+PASS: effective existing straight cylindrical bore depths calculated as 4.00 mm M3 and 4.50 mm M2; 0.10 mm cutter overrun excluded.
+PASS: no geometry, hole location, bore diameter, STEP or STL changes included.
+PASS: synchronized macro output folder advanced to v0.113 to avoid overwriting previous output.
+PENDING: manufacturer confirms ABS grade, target 6H, usable full-thread engagement, tap lead/runout, blind-hole depth and installation torque.
+PENDING: screw lengths, head style and drive selection.
+NOT RUN: FreeCAD macro execution, native FCStd regeneration, physical screw fit, torque, pull-out or stripping tests.
+HOLD: no fabrication authorization.

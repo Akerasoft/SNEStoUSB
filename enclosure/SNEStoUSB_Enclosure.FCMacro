@@ -35,7 +35,7 @@ snes_z = snes_pcb_top - snes_clearance
 if H-lid_t-(snes_z+snes_h) <= 0:
     raise RuntimeError('SNES opening exceeds base height')
 usb_w,usb_h,usb_z,usb_y = 12.0,7.0,7.0,22.5 # provisional
-out = os.path.join(os.path.expanduser('~'),'SNEStoUSB_enclosure_v0.112_output')
+out = os.path.join(os.path.expanduser('~'),'SNEStoUSB_enclosure_v0.113_output')
 os.makedirs(out,exist_ok=True)
 doc=App.newDocument('SNEStoUSB_Enclosure')
 def box(x,y,z,a,b,c): return Part.makeBox(a,b,c,V(x,y,z))
@@ -52,12 +52,14 @@ def snes_profile(xc,y,z,w,h,depth):
 # Openings through front (+Y) and left (-X) walls.
 base=base.cut(snes_profile(snes_cx,D-wall-0.1,snes_z,snes_w,snes_h,wall+0.2))
 base=base.cut(box(-0.1,usb_y-usb_w/2,usb_z,wall+0.2,usb_w,usb_h))
-# PCB standoffs: pilot holes for M3 thread-forming screws; verify with test print.
+# CNC-machined ABS base: four M3 x 0.5 ISO metric coarse internal threads (target class 6H).
+# Existing tap-drill bore: 2.50 mm diameter, 4.00 mm effective blind cylindrical depth.
 for x,y in [(4,4),(56,4),(4,51),(56,45)]:
     x+=pcb_x; y+=pcb_y
     base=base.fuse(cyl(x,y,floor,3.5,standoff)).cut(cyl(x,y,floor,1.25,standoff+0.1))
 # Lid bosses located outside PCB side edges; narrow wall-integrated bosses.
-# Use M2 screws for lid, pilot holes from top, not through floor.
+# CNC-machined ABS base: four M2 x 0.4 ISO metric coarse internal threads (target class 6H).
+# Existing tap-drill bore: 1.60 mm diameter, 4.50 mm effective blind cylindrical depth.
 fix=[(2.8,17),(W-2.8,17),(2.8,43),(W-2.8,43)]
 cover=box(0,0,H-lid_t,W,D,lid_t)
 for x,y in fix:

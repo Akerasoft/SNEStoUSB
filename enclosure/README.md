@@ -1,3 +1,16 @@
+# v0.113 — ABS base fastener thread specification (2026-12-06)
+
+The owner confirmed that the CNC-machined enclosure bottom/base material is ABS and approved the proposed conventional machine-screw thread specification. This is a manufacturing specification update only; no enclosure geometry, hole location, bore diameter, or generated STEP/STL file is changed.
+
+- PCB mounting standoffs: 4 × M3 × 0.5 ISO metric coarse internal threads, target tolerance class 6H, using the existing 2.50 mm diameter tap-drill bores.
+- Lid fastening bosses: 4 × M2 × 0.4 ISO metric coarse internal threads, target tolerance class 6H, using the existing 1.60 mm diameter tap-drill bores.
+- Both sets are blind tapped holes in the ABS base. Do not tap the clearance holes in the PCB or lid. Do not break through the enclosure floor.
+- The current macro geometry provides 4.00 mm effective cylindrical bore depth for M3 and 4.50 mm for M2. The boolean drill cutters extend 0.10 mm beyond the top faces for cleanup; this overrun is not additional thread engagement.
+- Tap lead/chamfer and runout can reduce fully formed thread length. The manufacturer must confirm usable full-thread engagement, 6H feasibility in the specified ABS, tapping depth/process, and safe torque before machining. If the required thread depth cannot be achieved without breakthrough or compromising the bosses, stop and request review rather than changing geometry.
+- Recommended screw type: A2 stainless ISO metric machine screws (not self-tapping/thread-forming). Exact screw lengths, head style and drive remain to be selected after the supplier confirms the mating stack-up and available thread engagement.
+
+The synchronized current macro is `SNEStoUSB_Enclosure.FCMacro`; versioned source is `SNEStoUSB_Enclosure_v0.113.FCMacro`. It writes to `~/SNEStoUSB_enclosure_v0.113_output`. The macro comment/output-path update is not a geometry regeneration. Existing v0.112 STEP/STL exports remain the unchanged geometry baseline. FreeCAD execution and a physical fastener test have not been performed. Supplier confirmation is pending; no fabrication approval is implied.
+
 # v0.112 — Owner-approved laser engraving change (2026-12-06)
 
 The owner approved changing the small centered Akerasoft lid lettering from the previous 0.6 mm recessed cut (provisional CNC-style detail) to a nominal 0.1 mm laser engraving. Preserve the existing text, TrueType font selection, 5 mm nominal font size, centered XY position, lid outline, screw holes and all other enclosure geometry. With a 2.0 mm lid, nominal material beneath the engraving is 1.9 mm.
