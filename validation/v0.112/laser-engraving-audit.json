@@ -1,0 +1,109 @@
+{
+  "release": "SNEStoUSB v0.129 / enclosure v0.112",
+  "date": "2026-12-06",
+  "decision": "Owner approved nominal 0.1 mm laser engraving; manufacturer is not expected to modify CAD.",
+  "source": "v0.111 verified native enclosure / v0.110 generated Lid.step; exact existing Akerasoft glyph pocket retained.",
+  "logo": {
+    "text": "Akerasoft",
+    "nominal_font_size_mm": 5.0,
+    "center_mm": [
+      32.5,
+      30.0
+    ],
+    "glyph_bounds_mm": {
+      "xmin": 16.446334,
+      "xmax": 48.553666,
+      "ymin": 27.412791,
+      "ymax": 32.587209
+    },
+    "glyph_faces": 9,
+    "closed_outline_wires": 13
+  },
+  "engraving": {
+    "previous_depth_mm": 0.6,
+    "new_depth_mm": 0.1,
+    "nominal_lid_thickness_mm": 2.0,
+    "remaining_material_mm": 1.9,
+    "removed_depth_mm": 0.5
+  },
+  "lid": {
+    "old_volume_mm3": 7725.561146,
+    "new_volume_mm3": 7759.89515,
+    "blank_volume_mm3": 7766.76195,
+    "old_solid_count": 1,
+    "new_solid_count": 1,
+    "valid": true,
+    "bbox_mm": {
+      "xmin": -0.0,
+      "xmax": 65.0,
+      "ymin": -0.0,
+      "ymax": 60.0,
+      "zmin": 23.0,
+      "zmax": 25.0
+    },
+    "step_reimport_valid": true,
+    "step_reimport_solids": 1
+  },
+  "assembly": {
+    "source_solid_count": 111,
+    "reimported_solid_count": 111,
+    "valid": true
+  },
+  "unchanged_exports": {
+    "Base.step": {
+      "baseline_source": "enclosure/generated-v0.110/Base.step",
+      "baseline_sha256": "68c4a24ac234a5a6406b9ce84fdb5af36da34926a8882beb576b04321f65351e",
+      "v0.112_sha256": "68c4a24ac234a5a6406b9ce84fdb5af36da34926a8882beb576b04321f65351e",
+      "identical": true
+    },
+    "Base.stl": {
+      "baseline_source": "enclosure/generated-v0.110/Base.stl",
+      "baseline_sha256": "b051983dbcba0360430003d58c27b96c2e403bd5361857922f6846eee0bb06c0",
+      "v0.112_sha256": "b051983dbcba0360430003d58c27b96c2e403bd5361857922f6846eee0bb06c0",
+      "identical": true
+    },
+    "PCB_reference.step": {
+      "baseline_source": "enclosure/generated-v0.110/PCB_reference.step",
+      "baseline_sha256": "960cdc876081483bc8e2e5d4bc8c07f8a8b087027d4b46c9ab4823956c3945c9",
+      "v0.112_sha256": "960cdc876081483bc8e2e5d4bc8c07f8a8b087027d4b46c9ab4823956c3945c9",
+      "identical": true
+    },
+    "SNES_connector_envelope.step": {
+      "baseline_source": "enclosure/generated-v0.107/SNES_connector_envelope.step",
+      "baseline_sha256": "7cbba4e6c1ee6bf1ba17a2003e1928f9ce7e78ee732026fbde1e61a799da8380",
+      "v0.112_sha256": "7cbba4e6c1ee6bf1ba17a2003e1928f9ce7e78ee732026fbde1e61a799da8380",
+      "identical": true
+    }
+  },
+  "laser_dxf": {
+    "units_mm": true,
+    "entity_count": 173,
+    "closed_outline_wires": 13,
+    "all_source_wires_closed": true,
+    "path": "enclosure/generated-v0.112/Akerasoft_logo_laser_reference.dxf"
+  },
+  "mesh": {
+    "lid_watertight": true,
+    "lid_winding_consistent": true,
+    "lid_triangles": 18790,
+    "base_watertight": true
+  },
+  "logo_area_mm2": {
+    "old": 68.668016,
+    "new": 68.668016
+  },
+  "macro": {
+    "path": "enclosure/SNEStoUSB_Enclosure_v0.112.FCMacro",
+    "python_syntax_compile": "PASS",
+    "freecad_execution": "NOT RUN \u2014 FreeCAD unavailable in this environment"
+  },
+  "native_fcstd": {
+    "baseline": "validation/v0.111/verified-enclosure.FCStd",
+    "regenerated": "NO \u2014 run updated macro in FreeCAD"
+  },
+  "limitations": [
+    "Laser legibility and supplier toolpath not validated.",
+    "No physical sample or material response test.",
+    "No fabrication authorization."
+  ]
+}

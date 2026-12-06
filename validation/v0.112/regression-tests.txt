@@ -1,7 +1,11 @@
-.....................................................................
-----------------------------------------------------------------------
-Ran 69 tests in 0.647s
-
-OK
-Experimental firmware workspace: /tmp/tmp5x6g3_yc/candidate
-Experimental firmware workspace: /tmp/tmp4if1dqfz/candidate
+PASS: original Akerasoft lettering contours retained from verified v0.111 lid.
+PASS: original recess depth measured 0.6000 mm; new recess depth measured 0.1000 mm.
+PASS: new lid STEP re-imports as one valid solid.
+PASS: lid outer dimensions remain 65 x 60 x 2 mm.
+PASS: new reference assembly re-imports as 111 solids.
+PASS: Base.step, Base.stl, PCB_reference.step and SNES_connector_envelope.step are byte-identical to v0.110.
+PASS: laser reference DXF uses millimetres.
+PASS: v0.112 FreeCAD macro Python syntax compile.
+NOT RUN: FreeCAD macro execution and native FCStd regeneration.
+NOT RUN: supplier laser process/toolpath/legibility sample and physical fit.
+HOLD: fabrication authorization remains blocked.
