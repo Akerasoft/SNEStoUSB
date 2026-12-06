@@ -1,0 +1,51 @@
+["kicad-cli", "version"]
+10.0.8
+
+
+Exit: 0
+["kicad-cli", "sch", "erc", "--severity-all", "--exit-code-violations", "-o", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\REVIEW_ONLY\\erc.rpt", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\hardware\\SNEStoUSB.kicad_sch"]
+Found 0 violations
+Saved ERC Report to <LOCAL>/SNEStoUSB_v0.127_cam_export_preparation/SNEStoUSB/cam-work-v0.127/REVIEW_ONLY/erc.rpt
+
+
+Exit: 0
+["kicad-cli", "pcb", "drc", "--schematic-parity", "--severity-all", "--exit-code-violations", "-o", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\REVIEW_ONLY\\drc.rpt", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\hardware\\SNEStoUSB.kicad_pcb"]
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to <LOCAL>/SNEStoUSB_v0.127_cam_export_preparation/SNEStoUSB/cam-work-v0.127/REVIEW_ONLY/drc.rpt
+
+
+Exit: 0
+["kicad-cli", "pcb", "export", "gerbers", "--layers", "F.Cu,B.Cu,F.Mask,B.Mask,F.SilkS,B.SilkS,Edge.Cuts,F.Paste,B.Paste", "--no-x2", "--subtract-soldermask", "-o", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\REVIEW_ONLY\\gerbers", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\hardware\\SNEStoUSB.kicad_pcb"]
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-F_Cu.gtl'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-B_Cu.gbl'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-F_Paste.gtp'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-B_Paste.gbp'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-f_silkscreen.gto'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-b_silkscreen.gbo'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-F_Mask.gts'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-B_Mask.gbs'.
+Plotted to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\gerbers\SNEStoUSB-Edge_Cuts.gm1'.
+
+
+Exit: 0
+["kicad-cli", "pcb", "export", "drill", "--format", "excellon", "--drill-origin", "absolute", "--excellon-units", "mm", "--excellon-zeros-format", "decimal", "--excellon-oval-format", "route", "--excellon-separate-th", "--generate-map", "--map-format", "svg", "-o", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\REVIEW_ONLY\\drill", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\hardware\\SNEStoUSB.kicad_pcb"]
+Created file '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\drill\SNEStoUSB-PTH.drl'
+Created file '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\drill\SNEStoUSB-NPTH.drl'
+Created file '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\drill\SNEStoUSB-PTH-drl_map.svg'.
+Created file '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\drill\SNEStoUSB-NPTH-drl_map.svg'.
+Done.
+
+
+Exit: 0
+["kicad-cli", "pcb", "export", "pos", "--format", "csv", "--units", "mm", "--side", "both", "--smd-only", "--exclude-fp-th", "--exclude-dnp", "-o", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\REVIEW_ONLY\\placement-review.csv", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\hardware\\SNEStoUSB.kicad_pcb"]
+Wrote position data to '<LOCAL>\SNEStoUSB_v0.127_cam_export_preparation\SNEStoUSB\cam-work-v0.127\REVIEW_ONLY\placement-review.csv'.
+
+
+Exit: 0
+["kicad-cli", "pcb", "export", "ipcd356", "-o", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\REVIEW_ONLY\\netlist-review.d356", "<LOCAL>\\SNEStoUSB_v0.127_cam_export_preparation\\SNEStoUSB\\cam-work-v0.127\\hardware\\SNEStoUSB.kicad_pcb"]
+Successfully created IPC-D-356 file
+
+
+Exit: 0

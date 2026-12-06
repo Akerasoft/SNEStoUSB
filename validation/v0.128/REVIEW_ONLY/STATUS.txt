@@ -1,0 +1,2 @@
+EXPORT COMMANDS COMPLETED / REVIEW ONLY / NOT FOR FABRICATION
+Visual CAM inspection, source-change review, vendor and BOM approval pending.
