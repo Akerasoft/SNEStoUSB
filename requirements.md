@@ -960,3 +960,11 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - F10 advances to PARTIAL_MANUFACTURER_PREVIEW_REVIEWED; F11 remains partial; F04–F08 open; F12/P16 blocked. Preserve historical v0.128 evidence. See `docs/MANUFACTURER_GERBER_PREVIEW_REVIEW_v0.132.md`, `validation/v0.132/fabrication-gates.csv` and `validation/v0.132/preview-sha256.json`. Original images hashed and prepared in a separate binary Git patch; upload pending at this checkpoint.
 - Next: confirm exact Gerber package identity, collect vendor stackup/90-ohm differential impedance and plated hole/slot capability, complete independent CAM and remaining assembly/fit gates. Separate ABS tapping and laser engraving confirmations remain open.
 - No hardware, firmware, BOM, enclosure geometry or manufacturing outputs changed. No fabrication authorization.
+
+
+## v0.133 — Root repository license guide (2026-12-07)
+
+- Added root `LICENSE` as a component-level licensing guide. The repository is mixed-license; no single blanket license is asserted.
+- Project-owned hardware and mechanical design materials remain under CC BY 4.0 as declared in `COPYRIGHT.txt`; project-owned firmware remains under the modified MIT-style terms in `firmware/LICENSE.txt`.
+- Third-party materials remain under their respective terms and are not relicensed. No licensing scope or substantive license terms were changed by this documentation update.
+- No hardware, firmware, CAD, BOM, or manufacturing files changed.

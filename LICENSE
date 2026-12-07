@@ -1,0 +1,56 @@
+SNEStoUSB — LICENSE AND COMPONENT LICENSING GUIDE
+Copyright (c) Akerasoft 2026
+
+This repository contains components under different licensing terms. There is
+no single blanket license that applies to every file in the repository. The
+component-specific terms below and the notices shipped with each component
+govern.
+
+1. PROJECT-OWNED HARDWARE AND MECHANICAL DESIGN MATERIALS
+
+Project-owned schematic, PCB, design-library, BOM, layout, mechanical-design,
+enclosure-generation macro, and hardware-design documentation materials are
+licensed under the Creative Commons Attribution 4.0 International license
+(CC BY 4.0).
+
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+License deed: https://creativecommons.org/licenses/by/4.0/
+
+The legal code linked above governs this grant. See COPYRIGHT.txt for the
+declared scope, exclusions, and additional notices.
+
+2. PROJECT-OWNED FIRMWARE
+
+Project-owned firmware source code, headers, tests, and firmware build scripts
+are governed by the license text in firmware/LICENSE.txt. That file contains
+the applicable modified MIT-style terms and warranty disclaimer. Read and
+retain that notice when using, copying, modifying, or distributing firmware.
+
+Do not assume that the firmware terms apply to hardware or mechanical files.
+
+3. THIRD-PARTY MATERIALS
+
+Third-party code, libraries, symbols, footprints, models, documentation, and
+other embedded or bundled materials are not relicensed by this guide. They
+remain subject to their respective copyright notices and license terms.
+Preserve those notices and consult the relevant upstream license. In
+particular, third-party Nintendo-related symbols and footprints are excluded
+from the project-owned CC BY 4.0 grant; their upstream licensing status is
+not asserted here.
+
+4. TRADEMARKS, PATENTS, AND IDENTIFIERS
+
+No trademark or patent license is granted by the notices above. No USB vendor
+ID/product ID authorization or right to use another party's marks is granted.
+
+5. FILE-SPECIFIC NOTICES
+
+Where a file or directory contains a more specific license or third-party
+notice, read and follow that notice together with the scope descriptions
+above. COPYRIGHT.txt records the project's existing licensing decisions.
+For project-owned material not clearly covered by the scopes above, this
+guide does not create a new blanket license; contact Akerasoft for
+clarification before redistribution.
+
+This file is a licensing guide for the mixed-license repository. It does not
+replace, modify, or expand the component-specific license texts linked above.
