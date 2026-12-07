@@ -1,0 +1,13 @@
+Info: X scale constrained.
+Info: Y scale constrained.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-F_Cu.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-B_Cu.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-F_Paste.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-B_Paste.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-f_silkscreen.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-b_silkscreen.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-F_Mask.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-B_Mask.gbr'.
+Plotted to 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\rober\source\repos\staging\SNEStoUSB\hardware\gerbers\SNEStoUSB-job.gbrjob'.
+Info: Done.

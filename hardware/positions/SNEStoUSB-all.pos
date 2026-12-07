@@ -1,0 +1,28 @@
+### Footprint positions - created on 2026-12-07T06:28:07 ###
+### Printed by KiCad version 10.0.8
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                       Package                                   PosX       PosY       Rot  Side
+C1        1uF                       C_0603                                128.0000  -112.0000    0.0000  top
+C2        100nF                     C_0603                                123.0000  -112.0000    0.0000  top
+C3        100nF                     C_0603                                118.2500  -124.0000    0.0000  top
+C4        100nF                     C_0603                                121.7500  -114.5000   90.0000  top
+C5        4.7uF                     C_0603                                111.0000  -110.0000    0.0000  top
+C6        18pF_TBD                  C_0603                                112.0000  -114.0000    0.0000  top
+C7        18pF_TBD                  C_0603                                117.0000  -110.5000    0.0000  top
+D1        USBLC6-2SC6               SOT-23-6                              112.0000  -119.0000    0.0000  top
+FB1       BLM18PG221SN1D            R_0603                                119.0000  -119.5000  -90.0000  top
+J1        USB-C_USB2                USB_C_Receptacle_GCT_USB4085_PCBWay   106.1000  -117.0250  -90.0000  top
+J2        SNES_AE_2251832647647315  SNES_CONN                             116.7500  -143.5000    0.0000  top
+J3        AVR_ISP                   ISP_2x3_2.54mm                        139.0000  -107.0000    0.0000  top
+R1        5.1k                      R_0603                                108.0000  -113.7500    0.0000  top
+R2        5.1k                      R_0603                                108.0000  -126.2500    0.0000  top
+R3        22R                       R_0603                                121.5000  -107.0000    0.0000  top
+R4        22R                       R_0603                                120.0000  -110.0000    0.0000  top
+R5        10k                       R_0603                                135.0000  -122.0000    0.0000  top
+R6        10k                       R_0603                                135.0000  -125.0000    0.0000  top
+SW1       RESET                     SW_SPST_B3U-1000P                     145.0000  -116.0000    0.0000  top
+SW2       BOOT                      SW_SPST_B3U-1000P                     145.0000  -125.0000    0.0000  top
+U1        ATmega16U2-AU             TQFP-32_7x7mm_P0.8mm                  126.0000  -120.0000    0.0000  top
+Y1        16MHz                     Crystal_Abracon_ABM3B_5032            117.0000  -114.0000    0.0000  top
+## End
