@@ -1,3 +1,9 @@
+# v0.134 — PCB back-side license attribution (2026-12-07)
+
+The main PCB back-side silkscreen (`B.SilkS`) retains `Copyright (c) Akerasoft 2026` and now adds `Licensed under CC BY 4.0` plus `creativecommons.org/licenses/by/4.0`. See `../docs/PCB_SILKSCREEN_LICENSE_v0.134.md`.
+
+The source-only edit does not change board geometry, footprints, pads, nets or copper. Open and verify in KiCad 10, run DRC, regenerate Gerbers and obtain PCBWay review of the updated bottom-silkscreen preview before production. Owner-confirmed mechanical CAD toolchain: FreeCAD 26.3. No fabrication authorization.
+
 # v0.102 — PCB 3D model refinement
 
 See `docs/PCB_3D_MODELS_v0.102.md` at the project root. Earlier notes below.

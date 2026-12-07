@@ -968,3 +968,12 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - Project-owned hardware and mechanical design materials remain under CC BY 4.0 as declared in `COPYRIGHT.txt`; project-owned firmware remains under the modified MIT-style terms in `firmware/LICENSE.txt`.
 - Third-party materials remain under their respective terms and are not relicensed. No licensing scope or substantive license terms were changed by this documentation update.
 - No hardware, firmware, CAD, BOM, or manufacturing files changed.
+
+
+## v0.134 — PCB silkscreen license attribution (2026-12-07)
+
+- Added `Licensed under CC BY 4.0` and `creativecommons.org/licenses/by/4.0` to the existing back-side `B.SilkS` copyright area, preserving `Copyright (c) Akerasoft 2026`.
+- Attribution text is centered at (130, 131.4) and (130, 132.8) mm, 0.8 mm font height, 0.12 mm stroke, mirrored for the back side.
+- Only two `gr_text` objects on `B.SilkS` changed. No board outline, footprint, pad, net, copper, via, zone, component placement, schematic, BOM, firmware or enclosure geometry changes.
+- Owner-confirmed project toolchain: KiCad 10 and FreeCAD 26.3. KiCad validation and Gerber regeneration have not yet been run in this environment.
+- Previously submitted PCBWay Gerbers/previews predate this silkscreen update. Open in KiCad 10, inspect at manufacturing scale, run DRC, regenerate Gerbers and obtain PCBWay review of the updated bottom silkscreen before production. No fabrication authorization.

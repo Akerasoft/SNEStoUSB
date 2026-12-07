@@ -19,3 +19,8 @@ The linked legal code governs; this notice is not a substitute or modification o
 Scope: project-owned schematic, PCB, design libraries, BOM and layout data, mechanical design and enclosure generation macro, and hardware design documentation, including historical drafts in this release. Third-party material, including Nintendo symbol and footprint files and their embedded copies, is excluded and retains its original terms. Upstream Nintendo library licensing remains unverified. Firmware retains firmware/LICENSE.txt. Patent and trademark rights are not granted by CC BY 4.0.
 
 License notices added to main schematic title block, PCB title block and enclosure macro. No electrical or mechanical geometry changes. KiCad and FreeCAD validation pending.
+
+
+## v0.21 — PCB silkscreen attribution (2026-12-07)
+
+The main PCB back-side silkscreen now carries the existing Akerasoft copyright together with an explicit CC BY 4.0 attribution and license URL. This is an attribution clarification only; the declared license scope is unchanged. Third-party material and firmware retain their separate terms. Updated Gerbers and manufacturer review are required before production.
