@@ -14,3 +14,8 @@ Owner supplied commit 3c78455f58b4144a24fbf08ab66392b2947c3c93 ("new gerbers and
 ## Disposition
 
 Latest exports located and partially inspected. Retain older evidence unchanged. Full visual CAM review, electrical comparison, exact source/export reproducibility, manufacturer confirmation, BOM closure, connector fit and production approval remain outstanding. Submit only the updated exports for PCBWay review, not the earlier v0.128 package. No fabrication authorization or firmware/PCB design change.
+
+
+## Subsequent order identification (v0.139)
+
+Owner identifies PCBWay order W400230ASJ214 as the order for these updated Gerbers. W400230ASJ210 refers to the earlier package. Order association is owner-reported; supplier acceptance, actual uploaded-file identity and production authorization are not verified.
