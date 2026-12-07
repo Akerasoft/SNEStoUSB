@@ -1,0 +1,17 @@
+{
+  "provenance": "Owner-supplied manufacturer Gerber preview images; binary archive upload pending at documentation checkpoint",
+  "files": [
+    {
+      "path": "validation/v0.132/manufacturer-gerber-previews/top.png",
+      "original_filename": "08192652742964ac2bc0b4241af44974cf2728a942002.png",
+      "bytes": 10939,
+      "sha256": "5222a7a2512ff8e71dde88a644c01192f15ce28b73639b06878fc4507d571739"
+    },
+    {
+      "path": "validation/v0.132/manufacturer-gerber-previews/bottom.webp",
+      "original_filename": "081927495bb0f8617ac9e4f59b4d6251fc3f6e1461120.webp",
+      "bytes": 7810,
+      "sha256": "e8d949d977bbed2d973716993659b56e826b353adff777ffbccfc490b64a2b51"
+    }
+  ]
+}

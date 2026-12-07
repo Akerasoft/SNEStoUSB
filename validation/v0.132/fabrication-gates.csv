@@ -1,0 +1,13 @@
+Gate,Status,Evidence or action
+F01 Source identity,PASS_OFFLINE,33 active hashes match baseline
+F02 Historical ERC/DRC,PASS_HISTORICAL,Fresh owner evidence tracked under F09
+F03 BOM footprint inventory,PASS_INVENTORY_ONLY,Previous inventory retained; workbook matches baseline
+F04 J2 real part/pin mapping,OPEN,Actual measurements and continuity
+F05 Plug/case fit,OPEN,Actual fit and mechanical evidence
+F06 Stackup and impedance,OPEN,Vendor confirmed stackup and 90 ohm decision
+F07 BOM purchasing specification,OPEN,Exact MPNs and C6/C7 selection
+F08 PTH / slot / assembly process,OPEN,Vendor finished hole and slot process confirmation
+F09 Export copy DRC/ERC parity,PASS_OWNER_REPORTS_FORMAT_REVIEW_PARTIAL,All zero reported; principal geometry matches; full format equivalence pending
+F10 Gerber drill inspection,PARTIAL_MANUFACTURER_PREVIEW_REVIEWED,Owner identifies top and bottom images as manufacturer Gerber confirmation; coarse visual features consistent; independent full layer review and CAM electrical comparison pending
+F11 Assembly inspection,PARTIAL_OFFLINE,19 centroid records and 74 paste centres match; assembly drawings and physical orientation pending
+F12 Fabrication release,BLOCKED,P16 blocked; no approval

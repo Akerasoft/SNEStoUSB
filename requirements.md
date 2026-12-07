@@ -951,3 +951,12 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - If the manufacturer cannot meet the specification within existing geometry, stop and request owner review; do not alter bosses or holes unilaterally.
 - Next action: obtain the manufacturer's written feasibility confirmation and recommended fastener details, then update the fastening specification/BOM if needed. No physical screw-fit, torque, pull-out or stripping test has been completed. No fabrication authorization.
 - Detailed specification: `docs/ENCLOSURE_ABS_FASTENERS_v0.113.md`; source geometry/macro: `enclosure/SNEStoUSB_Enclosure_v0.113.FCMacro`; verification note: `validation/v0.113/fastener-specification.txt`.
+
+
+## v0.132 — Manufacturer Gerber preview review (2026-12-06 PST)
+
+- Owner supplied front and back images identified as manufacturer Gerber confirmation. Visual review against v0.128 finds no obvious layout discrepancy at 453 × 415 pixel resolution: four mounting holes including relocated H4, seven J2 pads, USB-C footprint/slots, six ISP pads, component markings and bottom copyright appear consistent.
+- This is coarse visual evidence only. No exact submitted Gerber identity, independent layer-by-layer render, electrical CAM/netlist comparison, fabrication stackup/impedance or finished hole/slot tolerances verified by these images.
+- F10 advances to PARTIAL_MANUFACTURER_PREVIEW_REVIEWED; F11 remains partial; F04–F08 open; F12/P16 blocked. Preserve historical v0.128 evidence. See `docs/MANUFACTURER_GERBER_PREVIEW_REVIEW_v0.132.md`, `validation/v0.132/fabrication-gates.csv` and `validation/v0.132/preview-sha256.json`. Original images hashed and prepared in a separate binary Git patch; upload pending at this checkpoint.
+- Next: confirm exact Gerber package identity, collect vendor stackup/90-ohm differential impedance and plated hole/slot capability, complete independent CAM and remaining assembly/fit gates. Separate ABS tapping and laser engraving confirmations remain open.
+- No hardware, firmware, BOM, enclosure geometry or manufacturing outputs changed. No fabrication authorization.
