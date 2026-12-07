@@ -994,3 +994,12 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - `PCB REV A` is the hardware board revision identifier and is distinct from project milestone and firmware version numbers.
 - Only two `gr_text` objects on `B.SilkS` changed; PCB geometry, footprints, pads, nets, copper, vias, zones, component placement and schematic are unchanged.
 - KiCad 10 GUI inspection, DRC, and Gerber regeneration remain required before sending the updated fabrication package to PCBWay. Previously submitted Gerbers do not include these markings.
+
+
+## v0.137 — PCB silkscreen inspection and KiCad 10 DRC checkpoint (2026-12-07)
+
+- Owner reports visual inspection of back-side silkscreen legibility and clearance completed, and KiCad 10 DRC returned 0 errors. These are owner-reported results; the report was not independently inspected in this checkpoint.
+- Active PCB source in `feature/prerelease1` contains the copyright, CC BY 4.0 attribution/URL, GitHub project URL and `PCB REV A` markings.
+- Current branch tree inspection did not locate a new DRC report or regenerated Gerber/drill package after v0.136; the only archived Gerber package found is the v0.128 review-only export and predates the new silkscreen. The owner may identify the exact newer paths/commit if stored elsewhere.
+- F09 updated to owner-reported KiCad 10 DRC pass; F13 records owner-reported silkscreen legibility/clearance pass. F10 remains partial pending located/reviewed new Gerbers and CAM checks. Fabrication release remains blocked.
+- Next: archive the latest DRC report, export fresh Gerbers/drills including updated B.SilkS, verify the exported URL/license/revision markings, and obtain PCBWay review and remaining stackup/impedance/hole/slot confirmations.
