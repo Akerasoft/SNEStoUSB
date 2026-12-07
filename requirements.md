@@ -985,3 +985,12 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - Repositioned the symbols horizontally with pin 1 on the left and pin 2 on the right; moved existing pin labels/wires to the corresponding terminals.
 - Preserved all 13 references, values, 0603 footprints, and pin 1/pin 2 net mappings. Other schematic components and the PCB layout were not changed.
 - Source-level structural checks passed. KiCad 10 GUI inspection and ERC remain pending; do not treat this edit as an ERC-verified schematic until those checks are run.
+
+
+## v0.136 — PCB project URL and revision marking (2026-12-07)
+
+- Added `github.com/Akerasoft/SNEStoUSB` and `PCB REV A` to the main PCB back silkscreen (`B.SilkS`), below the existing copyright and CC BY 4.0 attribution.
+- Both markings are centered at (130, 134.2) and (130, 135.6) mm respectively, with 0.8 mm font height and 0.12 mm stroke, mirrored for the back side.
+- `PCB REV A` is the hardware board revision identifier and is distinct from project milestone and firmware version numbers.
+- Only two `gr_text` objects on `B.SilkS` changed; PCB geometry, footprints, pads, nets, copper, vias, zones, component placement and schematic are unchanged.
+- KiCad 10 GUI inspection, DRC, and Gerber regeneration remain required before sending the updated fabrication package to PCBWay. Previously submitted Gerbers do not include these markings.

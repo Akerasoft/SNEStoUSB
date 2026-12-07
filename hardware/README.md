@@ -23,3 +23,10 @@ Active PCB and connector library now reference the project-local approximate SNE
 # Active hardware — v0.98
 
 Promoted byte-for-byte from the v0.97 combined candidate that passed KiCad ERC, DRC and schematic parity. Open `SNEStoUSB.kicad_pro`; use `BOM_v0.98.csv` (identical to validated v0.96 BOM). Do not use the legacy draft files from `design-candidates/rollback-v0.89`. All local library paths are relative to this project. No Nintendo registration in this active project. The archived historical material is not cleared for public redistribution. Physical fit, voltage envelope, suspend current, USB impedance, VID/PID and fabrication remain open.
+
+
+# v0.136 — PCB project URL and revision marking
+
+The back silkscreen now includes `github.com/Akerasoft/SNEStoUSB` and `PCB REV A` below the existing copyright and CC BY 4.0 attribution. `PCB REV A` is the hardware revision identifier, not the firmware or project milestone version. See `../docs/PCB_SILKSCREEN_URL_REV_v0.136.md`.
+
+Open in KiCad 10, inspect text size/clearance, run DRC and regenerate Gerbers including `B.SilkS` before sending the revised package to PCBWay. The previously submitted Gerbers do not contain these markings; no fabrication authorization is implied.

@@ -1072,6 +1072,8 @@
  (gr_text "Copyright (c) Akerasoft 2026" (at 130 130) (layer "B.SilkS") (tstamp dc80a93e-bc6d-49c2-ba80-a19226f3eacf) (effects (font (size 1 1) (thickness 0.15)) (justify mirror)))
  (gr_text "Licensed under CC BY 4.0" (at 130 131.4) (layer "B.SilkS") (tstamp 4f2b9d71-8c63-4a15-b0e7-2d9c6f31a845) (effects (font (size 0.8 0.8) (thickness 0.12)) (justify mirror)))
  (gr_text "creativecommons.org/licenses/by/4.0" (at 130 132.8) (layer "B.SilkS") (tstamp 5a3c0e82-9d74-4b26-c1f8-3e0d7a42b956) (effects (font (size 0.8 0.8) (thickness 0.12)) (justify mirror)))
+ (gr_text "github.com/Akerasoft/SNEStoUSB" (at 130 134.2) (layer "B.SilkS") (tstamp 6b4d1f93-ae85-4c37-d2a9-4f1e8b53c067) (effects (font (size 0.8 0.8) (thickness 0.12)) (justify mirror)))
+ (gr_text "PCB REV A" (at 130 135.6) (layer "B.SilkS") (tstamp 7c5e20a4-bf96-4d48-e3ba-5a2f9c64d178) (effects (font (size 0.8 0.8) (thickness 0.12)) (justify mirror)))
 
 (footprint "Package_TO_SOT_SMD:SOT-23-6"
 	(layer "F.Cu") (at 112 119)
