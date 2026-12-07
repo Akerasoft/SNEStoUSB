@@ -1,3 +1,11 @@
+# v0.135 — Standard passive schematic symbols (2026-12-07)
+
+The active schematic now uses standard KiCad `Device:R_US` US-style zig-zag resistor symbols for R1–R6 and `Device:C` unpolarized capacitor symbols for C1–C7. The old custom rectangular placeholder symbols are no longer referenced by the active schematic.
+
+Component values, references, 0603 footprints, and pin 1/pin 2 net mappings are preserved. Symbols are horizontal with pin 1 on the left and pin 2 on the right. See `../docs/KICAD_PASSIVE_SYMBOLS_v0.135.md`.
+
+Open in KiCad 10, inspect the schematic, and run ERC. This update has not yet been GUI-validated or ERC-verified. No PCB layout or manufacturing outputs were changed.
+
 # v0.134 — PCB back-side license attribution (2026-12-07)
 
 The main PCB back-side silkscreen (`B.SilkS`) retains `Copyright (c) Akerasoft 2026` and now adds `Licensed under CC BY 4.0` plus `creativecommons.org/licenses/by/4.0`. See `../docs/PCB_SILKSCREEN_LICENSE_v0.134.md`.

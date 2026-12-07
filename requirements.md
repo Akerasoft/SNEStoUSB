@@ -977,3 +977,11 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - Only two `gr_text` objects on `B.SilkS` changed. No board outline, footprint, pad, net, copper, via, zone, component placement, schematic, BOM, firmware or enclosure geometry changes.
 - Owner-confirmed project toolchain: KiCad 10 and FreeCAD 26.3. KiCad validation and Gerber regeneration have not yet been run in this environment.
 - Previously submitted PCBWay Gerbers/previews predate this silkscreen update. Open in KiCad 10, inspect at manufacturing scale, run DRC, regenerate Gerbers and obtain PCBWay review of the updated bottom silkscreen before production. No fabrication authorization.
+
+
+## v0.135 — Standard KiCad passive schematic symbols (2026-12-07)
+
+- Replaced six custom resistor placeholder symbols with standard KiCad `Device:R_US` US-style zig-zag resistors and seven custom capacitor placeholders with standard KiCad `Device:C` unpolarized capacitor symbols in `hardware/SNEStoUSB.kicad_sch`.
+- Repositioned the symbols horizontally with pin 1 on the left and pin 2 on the right; moved existing pin labels/wires to the corresponding terminals.
+- Preserved all 13 references, values, 0603 footprints, and pin 1/pin 2 net mappings. Other schematic components and the PCB layout were not changed.
+- Source-level structural checks passed. KiCad 10 GUI inspection and ERC remain pending; do not treat this edit as an ERC-verified schematic until those checks are run.
