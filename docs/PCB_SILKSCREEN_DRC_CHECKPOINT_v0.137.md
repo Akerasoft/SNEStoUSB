@@ -43,3 +43,6 @@ This does not contradict the owner's report that the files are in GitHub; it mea
 Identify or add the latest DRC report and regenerate/archive the Gerber and drill package from the inspected KiCad 10 PCB. Confirm that the exported bottom-silkscreen Gerber contains the URL, CC BY 4.0 attribution and `PCB REV A`. Then submit that exact updated package to PCBWay for review. Do not authorize production until the remaining fabrication gates are closed.
 
 No PCB geometry, routing, footprint, BOM, firmware or enclosure changes are made by this checkpoint.
+
+
+**Superseding evidence:** Owner exports were subsequently identified in commit `3c78455f58b4144a24fbf08ab66392b2947c3c93` and merged into the development branch. See `PCB_REV_A_CAM_REVIEW_v0.138.md`. The raw current DRC report remains unverified.

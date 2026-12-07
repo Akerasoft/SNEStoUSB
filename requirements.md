@@ -1003,3 +1003,10 @@ Owner REVIEW_ONLY.zip preserved with original outputs under validation/v0.128. R
 - Current branch tree inspection did not locate a new DRC report or regenerated Gerber/drill package after v0.136; the only archived Gerber package found is the v0.128 review-only export and predates the new silkscreen. The owner may identify the exact newer paths/commit if stored elsewhere.
 - F09 updated to owner-reported KiCad 10 DRC pass; F13 records owner-reported silkscreen legibility/clearance pass. F10 remains partial pending located/reviewed new Gerbers and CAM checks. Fabrication release remains blocked.
 - Next: archive the latest DRC report, export fresh Gerbers/drills including updated B.SilkS, verify the exported URL/license/revision markings, and obtain PCBWay review and remaining stackup/impedance/hole/slot confirmations.
+
+
+## v0.138 — PCB REV A owner manufacturing exports located (2026-12-07)
+
+- Owner export commit `3c78455f58b4144a24fbf08ab66392b2947c3c93` merged with v0.137 at `f4b5023f629f1bec0b5f7fa58ddb0fd3192e9cd8`. Latest Gerbers/drills/job and 22-component position file are present under hardware/gerbers and hardware/positions. This supersedes the prior missing-export observation.
+- KiCad 10.0.8 outputs reviewed: 9 layers, exact 60 × 55 mm profile, 1.6 mm nominal thickness, 61 plated round holes, 4 plated slots, 4 NPTH. Drill commands match v0.128. B.Cu, B.Paste and Edge.Cuts non-comment/non-attribute commands match; F.Cu/F.Mask/B.Mask/F.Paste flash coordinates and aperture definitions match, full sequence equivalence not established. Bottom legend stroke bands present at all 5 expected locations; no independent rendered visual review. All 22 placements match source coordinates/rotation; 3 connector rows included; 4 mechanical holes omitted.
+- F09 remains owner-reported zero DRC errors only (raw report, warnings, fresh ERC/parity unverified); F10/F11 advance to current-export partial review. C6/C7 remain TBD; vendor stackup/impedance/slot/assembly, connector fit and full CAM inspection outstanding. No production authorization. See docs/PCB_REV_A_CAM_REVIEW_v0.138.md.

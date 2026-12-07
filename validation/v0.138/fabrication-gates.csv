@@ -1,0 +1,14 @@
+Gate,Status,Evidence or action
+F01 Source identity,PASS_OFFLINE,33 active hashes match baseline
+F02 Historical ERC/DRC,PASS_HISTORICAL,Fresh owner evidence tracked under F09
+F03 BOM footprint inventory,PASS_INVENTORY_ONLY,Previous inventory retained; workbook matches baseline
+F04 J2 real part/pin mapping,OPEN,Actual measurements and continuity
+F05 Plug/case fit,OPEN,Actual fit and mechanical evidence
+F06 Stackup and impedance,OPEN,Vendor confirmed stackup and 90 ohm decision
+F07 BOM purchasing specification,OPEN,Exact MPNs and C6/C7 selection
+F08 PTH / slot / assembly process,OPEN,Vendor finished hole and slot process confirmation
+F09 KiCad 10 DRC on updated PCB,OWNER_REPORTED_PASS_ZERO_ERRORS,Owner reports current PCB checked in KiCad 10 with 0 DRC errors; report file not located in current branch tree during this checkpoint
+F10 Gerber drill inspection,PARTIAL_CURRENT_EXPORT_REVIEWED,Owner export 3c78455 merged; drill and selected CAM checks pass; full visual and electrical comparison pending
+F11 Assembly inspection,PARTIAL_CURRENT_POSITIONS_REVIEWED,22 positions match source; confirm assembly process and orientations
+F12 Fabrication release,BLOCKED,PCBWay final technical confirmation and remaining fabrication gates outstanding
+F13 B.SilkS legibility and clearance,OWNER_REPORTED_PASS,Owner inspected the back-side silkscreen for legibility and clearance
